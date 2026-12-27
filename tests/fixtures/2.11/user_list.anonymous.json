@@ -1,0 +1,70 @@
+{
+  "release": "2.11",
+  "action": "user_list",
+  "case": "anonymous",
+  "user": null,
+  "request": {
+    "path": "/api/3/action/user_list",
+    "body": {
+      "q": "org-"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=user_list",
+      "success": true,
+      "result": [
+        {
+          "id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+          "name": "org-editor",
+          "fullname": "Edgar Editor",
+          "created": "2026-12-24T17:41:02.627171",
+          "about": "Edgar Editor is invented.",
+          "last_active": "2026-12-24T17:41:07.188198",
+          "activity_streams_email_notifications": false,
+          "sysadmin": false,
+          "state": "active",
+          "image_url": null,
+          "display_name": "Edgar Editor",
+          "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+          "number_created_packages": 3,
+          "image_display_url": null
+        },
+        {
+          "id": "34038812-7470-4518-b40b-2f7d5b4fb62d",
+          "name": "org-member",
+          "fullname": "Mona Member",
+          "created": "2026-12-24T17:41:02.736490",
+          "about": "Mona Member is invented.",
+          "last_active": "2026-12-24T17:41:06.723639",
+          "activity_streams_email_notifications": false,
+          "sysadmin": false,
+          "state": "active",
+          "image_url": null,
+          "display_name": "Mona Member",
+          "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+          "number_created_packages": 0,
+          "image_display_url": null
+        },
+        {
+          "id": "59e9aac5-717e-41b3-a225-b88855a9a00f",
+          "name": "org-admin",
+          "fullname": "Olga Admin",
+          "created": "2026-12-24T17:41:02.522506",
+          "about": "Olga Admin is invented.",
+          "last_active": "2026-12-24T17:41:23.874558",
+          "activity_streams_email_notifications": false,
+          "sysadmin": false,
+          "state": "active",
+          "image_url": null,
+          "display_name": "Olga Admin",
+          "email_hash": "071c016209b09036a75c6ede71bb63de",
+          "number_created_packages": 0,
+          "image_display_url": null
+        }
+      ]
+    }
+  }
+}

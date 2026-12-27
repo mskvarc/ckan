@@ -1,0 +1,39 @@
+{
+  "release": "2.12",
+  "action": "file_ownership_transfer",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/file_ownership_transfer",
+    "body": {
+      "id": "218c8a5a-5b8f-47d3-9f5e-998359ffb209",
+      "owner_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+      "owner_type": "package",
+      "force": true,
+      "pin": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=file_ownership_transfer",
+      "success": true,
+      "result": {
+        "name": "renamed.txt",
+        "location": "recorded-file.txt",
+        "storage": "default",
+        "content_type": "text/plain",
+        "size": 18,
+        "hash": "6d47899fba18bcf71d1da5870668fd98",
+        "algorithm": "md5",
+        "created": "2026-12-24T17:41:47.167257+00:00",
+        "storage_data": {},
+        "id": "218c8a5a-5b8f-47d3-9f5e-998359ffb209",
+        "owner_type": "package",
+        "owner_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+        "pinned": true
+      }
+    }
+  }
+}

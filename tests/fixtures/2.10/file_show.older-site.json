@@ -1,0 +1,17 @@
+{
+  "release": "2.10",
+  "action": "file_show",
+  "case": "older-site",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/file_show",
+    "body": {
+      "id": "any"
+    }
+  },
+  "response": {
+    "status": 400,
+    "content_type": "application/json;charset=utf-8",
+    "body": "Bad request - Action name not known: file_show"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "release": "2.11",
+  "action": "package_relationships_list",
+  "case": "after-changed-comment",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationships_list",
+    "body": {
+      "id": "recorded-smallest"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_relationships_list",
+      "success": true,
+      "result": [
+        {
+          "subject": "recorded-smallest",
+          "type": "derives_from",
+          "object": "seeded-dataset",
+          "comment": "Changed"
+        }
+      ]
+    }
+  }
+}

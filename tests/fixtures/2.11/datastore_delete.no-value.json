@@ -1,0 +1,29 @@
+{
+  "release": "2.11",
+  "action": "datastore_delete",
+  "case": "no-value",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_delete",
+    "body": {
+      "resource_id": "f7d4be07-6a9f-47fe-b33d-323c544f9f9e",
+      "filters": {
+        "station": []
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_delete",
+      "error": {
+        "query": [
+          "Query is not a single statement."
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

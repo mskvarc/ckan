@@ -1,0 +1,33 @@
+{
+  "release": "2.11",
+  "action": "resource_view_reorder",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_view_reorder",
+    "body": {
+      "id": "56eeb8aa-adb5-4008-bb28-a3c89e4208fc",
+      "order": [
+        "347d59ab-829a-466a-98cf-ed7e85e3a556",
+        "93bc456b-2599-438d-859f-e781bba52e07",
+        "90759542-2a87-47d7-9822-9407518f82dd"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=resource_view_reorder",
+      "success": true,
+      "result": {
+        "id": "56eeb8aa-adb5-4008-bb28-a3c89e4208fc",
+        "order": [
+          "347d59ab-829a-466a-98cf-ed7e85e3a556",
+          "93bc456b-2599-438d-859f-e781bba52e07",
+          "90759542-2a87-47d7-9822-9407518f82dd"
+        ]
+      }
+    }
+  }
+}

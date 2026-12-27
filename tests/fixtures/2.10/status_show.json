@@ -1,0 +1,35 @@
+{
+  "release": "2.10",
+  "action": "status_show",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/status_show",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=status_show",
+      "success": true,
+      "result": {
+        "site_title": "CKAN",
+        "site_description": "",
+        "site_url": "http://localhost:15510",
+        "error_emails_to": "",
+        "locale_default": "en",
+        "extensions": [
+          "image_view",
+          "text_view",
+          "datatables_view",
+          "activity",
+          "datastore",
+          "datapusher",
+          "envvars"
+        ],
+        "ckan_version": "2.10.11"
+      }
+    }
+  }
+}

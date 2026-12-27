@@ -1,0 +1,179 @@
+{
+  "release": "2.10",
+  "action": "user_activity_list",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_activity_list",
+    "body": {
+      "id": "org-editor",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=user_activity_list",
+      "success": true,
+      "result": [
+        {
+          "id": "ff95dbef-d970-4abc-80eb-ed5f7f934408",
+          "timestamp": "2026-12-24T17:41:55.897809",
+          "user_id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+          "object_id": "9b828e0e-ef4c-40a6-9374-27e8e824cf05",
+          "activity_type": "changed package",
+          "data": {
+            "package": {
+              "author": null,
+              "author_email": null,
+              "creator_user_id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+              "id": "9b828e0e-ef4c-40a6-9374-27e8e824cf05",
+              "isopen": false,
+              "license_id": null,
+              "license_title": null,
+              "maintainer": null,
+              "maintainer_email": null,
+              "metadata_created": "2026-12-24T17:41:55.534480",
+              "metadata_modified": "2026-12-24T17:41:55.814538",
+              "name": "recorded-active",
+              "notes": null,
+              "num_resources": 0,
+              "num_tags": 0,
+              "organization": {
+                "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+                "name": "seeded-organization",
+                "title": "Seeded organisation",
+                "type": "organization",
+                "description": "An invented organisation for tests.",
+                "image_url": "https://example.org/logo.png",
+                "created": "2026-12-24T17:41:03.529706",
+                "is_organization": true,
+                "approval_status": "approved",
+                "state": "active"
+              },
+              "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+              "private": false,
+              "state": "active",
+              "title": "Later",
+              "type": "dataset",
+              "url": null,
+              "version": null,
+              "resources": [],
+              "tags": [],
+              "extras": [],
+              "groups": [],
+              "relationships_as_subject": [],
+              "relationships_as_object": []
+            },
+            "actor": "org-editor"
+          }
+        },
+        {
+          "id": "539717bf-c8e7-4bc8-9fb9-f85bebe2a520",
+          "timestamp": "2026-12-24T17:41:55.769796",
+          "user_id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+          "object_id": "9b828e0e-ef4c-40a6-9374-27e8e824cf05",
+          "activity_type": "changed package",
+          "data": {
+            "package": {
+              "author": null,
+              "author_email": null,
+              "creator_user_id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+              "id": "9b828e0e-ef4c-40a6-9374-27e8e824cf05",
+              "isopen": false,
+              "license_id": null,
+              "license_title": null,
+              "maintainer": null,
+              "maintainer_email": null,
+              "metadata_created": "2026-12-24T17:41:55.534480",
+              "metadata_modified": "2026-12-24T17:41:55.698080",
+              "name": "recorded-active",
+              "notes": null,
+              "num_resources": 0,
+              "num_tags": 0,
+              "organization": {
+                "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+                "name": "seeded-organization",
+                "title": "Seeded organisation",
+                "type": "organization",
+                "description": "An invented organisation for tests.",
+                "image_url": "https://example.org/logo.png",
+                "created": "2026-12-24T17:41:03.529706",
+                "is_organization": true,
+                "approval_status": "approved",
+                "state": "active"
+              },
+              "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+              "private": false,
+              "state": "active",
+              "title": "After",
+              "type": "dataset",
+              "url": null,
+              "version": null,
+              "resources": [],
+              "tags": [],
+              "extras": [],
+              "groups": [],
+              "relationships_as_subject": [],
+              "relationships_as_object": []
+            },
+            "actor": "org-editor"
+          }
+        },
+        {
+          "id": "bd8f5472-a62a-42a3-8d41-b3b60738e320",
+          "timestamp": "2026-12-24T17:41:55.658839",
+          "user_id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+          "object_id": "9b828e0e-ef4c-40a6-9374-27e8e824cf05",
+          "activity_type": "new package",
+          "data": {
+            "package": {
+              "author": null,
+              "author_email": null,
+              "creator_user_id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+              "id": "9b828e0e-ef4c-40a6-9374-27e8e824cf05",
+              "isopen": false,
+              "license_id": null,
+              "license_title": null,
+              "maintainer": null,
+              "maintainer_email": null,
+              "metadata_created": "2026-12-24T17:41:55.534480",
+              "metadata_modified": "2026-12-24T17:41:55.534485",
+              "name": "recorded-active",
+              "notes": null,
+              "num_resources": 0,
+              "num_tags": 0,
+              "organization": {
+                "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+                "name": "seeded-organization",
+                "title": "Seeded organisation",
+                "type": "organization",
+                "description": "An invented organisation for tests.",
+                "image_url": "https://example.org/logo.png",
+                "created": "2026-12-24T17:41:03.529706",
+                "is_organization": true,
+                "approval_status": "approved",
+                "state": "active"
+              },
+              "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+              "private": false,
+              "state": "active",
+              "title": "Before",
+              "type": "dataset",
+              "url": null,
+              "version": null,
+              "resources": [],
+              "tags": [],
+              "extras": [],
+              "groups": [],
+              "relationships_as_subject": [],
+              "relationships_as_object": []
+            },
+            "actor": "org-editor"
+          }
+        }
+      ]
+    }
+  }
+}

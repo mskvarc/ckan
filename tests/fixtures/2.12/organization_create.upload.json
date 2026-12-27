@@ -1,0 +1,62 @@
+{
+  "release": "2.12",
+  "action": "organization_create",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_create",
+    "form": {
+      "name": "recorded-organization-with-logo",
+      "image_upload": {
+        "filename": "logo.png",
+        "media_type": "image/png",
+        "content": "PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015Ä"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_create",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:19.839825",
+        "description": "",
+        "display_name": "recorded-organization-with-logo",
+        "id": "800a14da-1ee7-4eb4-b106-9ef2a0d92b0c",
+        "image_display_url": "http://localhost:15512/file/public-download/groups/2026-12-24-174119.837962logo.png",
+        "image_url": "2026-12-24-174119.837962logo.png",
+        "is_organization": true,
+        "name": "recorded-organization-with-logo",
+        "num_followers": 0,
+        "package_count": 0,
+        "state": "active",
+        "title": "",
+        "type": "organization",
+        "users": [
+          {
+            "about": null,
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:40:54.539183",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "fullname": null,
+            "id": "dbf7eb20-9459-402c-b972-feee95506298",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:03.083657",
+            "name": "site-admin",
+            "number_created_packages": 10,
+            "state": "active",
+            "sysadmin": true
+          }
+        ],
+        "extras": [],
+        "groups": []
+      }
+    }
+  }
+}

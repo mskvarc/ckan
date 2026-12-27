@@ -1,0 +1,21 @@
+{
+  "release": "2.10",
+  "action": "package_relationships_list",
+  "case": "after-patch-of-object",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationships_list",
+    "body": {
+      "id": "453e9358-5f78-46cf-9f7b-e6ae3db0a558"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_relationships_list",
+      "success": true,
+      "result": []
+    }
+  }
+}

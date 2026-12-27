@@ -1,0 +1,35 @@
+{
+  "release": "2.10",
+  "action": "datastore_create",
+  "case": "include-records",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_create",
+    "body": {
+      "resource_id": "482734bc-8b08-44c0-bb9d-c932e493b7b7",
+      "records": [
+        {
+          "station": "Centre",
+          "count": 5
+        }
+      ],
+      "force": true,
+      "include_records": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_create",
+      "success": true,
+      "result": {
+        "__extras": {
+          "include_records": true
+        },
+        "resource_id": "482734bc-8b08-44c0-bb9d-c932e493b7b7",
+        "method": "insert"
+      }
+    }
+  }
+}

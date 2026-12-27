@@ -1,0 +1,82 @@
+{
+  "release": "2.11",
+  "action": "datapusher_status",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datapusher_status",
+    "body": {
+      "resource_id": "4200c2b9-7a68-41ce-8e79-9488f0ff0d27"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datapusher_status",
+      "success": true,
+      "result": {
+        "status": "complete",
+        "job_id": "ebe3e602-d860-422d-8133-38b6ad581d43",
+        "job_url": "http://datapusher:8800/job/ebe3e602-d860-422d-8133-38b6ad581d43",
+        "last_updated": "2026-12-24T17:41:49.050235",
+        "job_key": "[redacted]",
+        "task_info": {
+          "job_id": "ebe3e602-d860-422d-8133-38b6ad581d43",
+          "job_type": "push_to_datastore",
+          "status": "complete",
+          "data": null,
+          "error": null,
+          "requested_timestamp": "2026-12-24T17:41:48.874587",
+          "finished_timestamp": "2026-12-24T17:41:49.036643",
+          "sent_data": {},
+          "aps_job_id": "81d933d265054c049994604c304087fd",
+          "result_url": "http://site-2-11:5000/api/3/action/datapusher_hook",
+          "metadata": {
+            "ckan_url": "http://site-2-11:5000",
+            "ignore_hash": true,
+            "original_url": "http://localhost:15511/dataset/596668e3-21b5-4ac1-bfc0-589e40b8a104/resource/4200c2b9-7a68-41ce-8e79-9488f0ff0d27/download/pushed.csv",
+            "resource_id": "4200c2b9-7a68-41ce-8e79-9488f0ff0d27",
+            "set_url_type": false,
+            "task_created": "2026-12-24 17:41:48.842276"
+          },
+          "logs": [
+            {
+              "timestamp": "2026-12-24T17:41:48",
+              "message": "Fetching from: http://site-2-11:5000/dataset/596668e3-21b5-4ac1-bfc0-589e40b8a104/resource/4200c2b9-7a68-41ce-8e79-9488f0ff0d27/download/pushed.csv",
+              "level": "INFO",
+              "module": "jobs",
+              "funcName": "push_to_datastore",
+              "lineno": 374
+            },
+            {
+              "timestamp": "2026-12-24T17:41:48",
+              "message": "Determined headers and types: [{'id': 'station', 'type': 'text'}, {'id': 'reading', 'type': 'numeric'}]",
+              "level": "INFO",
+              "module": "jobs",
+              "funcName": "push_to_datastore",
+              "lineno": 515
+            },
+            {
+              "timestamp": "2026-12-24T17:41:48",
+              "message": "Saving chunk 0 (last)",
+              "level": "INFO",
+              "module": "jobs",
+              "funcName": "push_to_datastore",
+              "lineno": 525
+            },
+            {
+              "timestamp": "2026-12-24T17:41:49",
+              "message": "Successfully pushed 1 entries to \"4200c2b9-7a68-41ce-8e79-9488f0ff0d27\".",
+              "level": "INFO",
+              "module": "jobs",
+              "funcName": "push_to_datastore",
+              "lineno": 530
+            }
+          ]
+        },
+        "error": {}
+      }
+    }
+  }
+}

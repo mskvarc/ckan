@@ -1,0 +1,30 @@
+{
+  "release": "2.11",
+  "action": "datastore_create",
+  "case": "unknown-argument",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_create",
+    "body": {
+      "resource_id": "c2b2eaec-d13e-4791-9777-0d8ad49b734d",
+      "force": true,
+      "no_such_argument": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_create",
+      "success": true,
+      "result": {
+        "__extras": {
+          "no_such_argument": 1
+        },
+        "delete_fields": false,
+        "resource_id": "c2b2eaec-d13e-4791-9777-0d8ad49b734d",
+        "method": "insert"
+      }
+    }
+  }
+}

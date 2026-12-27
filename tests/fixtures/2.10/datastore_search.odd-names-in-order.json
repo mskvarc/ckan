@@ -1,0 +1,65 @@
+{
+  "release": "2.10",
+  "action": "datastore_search",
+  "case": "odd-names-in-order",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "961e10b0-baf9-4201-ae2d-9df6ccd2eca1",
+      "fields": [
+        "a,b",
+        "$price"
+      ],
+      "sort": [
+        "\"a,b\" desc",
+        "\"$price\" asc"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "fields": [
+          {
+            "id": "a,b",
+            "type": "text"
+          },
+          {
+            "id": "$price",
+            "type": "numeric"
+          }
+        ],
+        "include_total": true,
+        "limit": 100,
+        "records_format": "objects",
+        "resource_id": "961e10b0-baf9-4201-ae2d-9df6ccd2eca1",
+        "sort": [
+          "\"a,b\" desc",
+          "\"$price\" asc"
+        ],
+        "total_estimation_threshold": null,
+        "records": [
+          {
+            "a,b": "second",
+            "$price": 2.5
+          },
+          {
+            "a,b": "first",
+            "$price": 1.5
+          }
+        ],
+        "_links": {
+          "start": "/api/3/action/datastore_search",
+          "next": "/api/3/action/datastore_search?offset=100"
+        },
+        "total": 2,
+        "total_was_estimated": false
+      }
+    }
+  }
+}

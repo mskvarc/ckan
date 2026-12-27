@@ -1,0 +1,52 @@
+{
+  "release": "2.10",
+  "action": "resource_create_default_resource_views",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_create_default_resource_views",
+    "body": {
+      "resource": {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2026-12-24T17:41:19.495773",
+        "datastore_active": false,
+        "description": null,
+        "format": "PNG",
+        "hash": "",
+        "id": "2f07661c-100e-48c9-b503-3683ea30c41e",
+        "last_modified": null,
+        "metadata_modified": "2026-12-24T17:41:19.493599",
+        "mimetype": "image/png",
+        "mimetype_inner": null,
+        "name": "picture",
+        "package_id": "88b74d45-fa69-4e91-b7f5-7e414ca66ed0",
+        "position": 4,
+        "resource_type": null,
+        "size": null,
+        "state": "active",
+        "url": "https://example.org/picture.png",
+        "url_type": null
+      },
+      "create_datastore_views": false
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=resource_create_default_resource_views",
+      "success": true,
+      "result": [
+        {
+          "id": "b3a61624-1cca-4e1f-945e-2dd38a3b0b9c",
+          "resource_id": "2f07661c-100e-48c9-b503-3683ea30c41e",
+          "title": "Image",
+          "description": "",
+          "view_type": "image_view",
+          "package_id": "88b74d45-fa69-4e91-b7f5-7e414ca66ed0"
+        }
+      ]
+    }
+  }
+}

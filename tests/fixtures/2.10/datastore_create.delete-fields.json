@@ -1,0 +1,49 @@
+{
+  "release": "2.10",
+  "action": "datastore_create",
+  "case": "delete-fields",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_create",
+    "body": {
+      "resource_id": "482734bc-8b08-44c0-bb9d-c932e493b7b7",
+      "fields": [
+        {
+          "id": "station",
+          "type": "text"
+        },
+        {
+          "id": "count",
+          "type": "int4"
+        }
+      ],
+      "delete_fields": true,
+      "force": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_create",
+      "success": true,
+      "result": {
+        "__extras": {
+          "delete_fields": true
+        },
+        "resource_id": "482734bc-8b08-44c0-bb9d-c932e493b7b7",
+        "fields": [
+          {
+            "id": "station",
+            "type": "text"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          }
+        ],
+        "method": "insert"
+      }
+    }
+  }
+}

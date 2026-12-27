@@ -1,0 +1,167 @@
+{
+  "release": "2.12",
+  "action": "package_revise",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_revise",
+    "form": {
+      "match__id": "cd870cd1-166a-417c-839f-dc54cad4adc2",
+      "update__resources__-1__upload": {
+        "filename": "third.csv",
+        "media_type": "text/csv",
+        "content": "a,b\n1,2\n"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_revise",
+      "success": true,
+      "result": {
+        "package": {
+          "author": "Ada Author",
+          "author_email": "ada.author@example.org",
+          "creator_user_id": "dbf7eb20-9459-402c-b972-feee95506298",
+          "id": "cd870cd1-166a-417c-839f-dc54cad4adc2",
+          "isopen": true,
+          "license_id": "cc-by",
+          "license_title": "Creative Commons Attribution",
+          "license_url": "http://www.opendefinition.org/licenses/cc-by",
+          "maintainer": "Mika Maintainer",
+          "maintainer_email": "mika.maintainer@example.org",
+          "metadata_created": "2026-12-24T17:41:07.919908",
+          "metadata_modified": "2026-12-24T17:41:08.577612",
+          "name": "recorded-revised",
+          "notes": null,
+          "num_resources": 3,
+          "num_tags": 2,
+          "organization": {
+            "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+            "name": "seeded-organization",
+            "title": "Seeded organisation",
+            "type": "organization",
+            "description": "An invented organisation for tests.",
+            "image_url": "https://example.org/logo.png",
+            "created": "2026-12-24T17:41:03.777294",
+            "is_organization": true,
+            "approval_status": "approved",
+            "state": "active"
+          },
+          "owner_org": "bfeb306b-a459-458b-9e0a-4d4369340746",
+          "private": false,
+          "state": "active",
+          "title": "Revised again",
+          "type": "dataset",
+          "url": "https://example.org/dataset",
+          "version": "1.0",
+          "extras": [
+            {
+              "key": "frequency",
+              "value": "monthly"
+            }
+          ],
+          "groups": [
+            {
+              "description": "An invented group for tests.",
+              "display_name": "Seeded group",
+              "id": "aca434a1-eb11-4d38-bf56-fb4710a96efb",
+              "image_display_url": "https://example.org/logo.png",
+              "name": "seeded-group",
+              "title": "Seeded group"
+            }
+          ],
+          "resources": [
+            {
+              "cache_last_updated": null,
+              "cache_url": null,
+              "created": "2026-12-24T17:41:07.920826",
+              "datastore_active": false,
+              "description": "Changed by its id",
+              "format": "CSV",
+              "hash": "",
+              "id": "83409412-b400-4fdf-9d22-581d4796f4ef",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:08.432373",
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "name": "first",
+              "package_id": "cd870cd1-166a-417c-839f-dc54cad4adc2",
+              "position": 0,
+              "resource_type": null,
+              "size": 12,
+              "state": "active",
+              "url": "https://example.org/first.csv",
+              "url_type": null
+            },
+            {
+              "cache_last_updated": null,
+              "cache_url": null,
+              "created": "2026-12-24T17:41:07.920832",
+              "datastore_active": false,
+              "description": null,
+              "format": "JSON",
+              "hash": "",
+              "id": "831cdba3-bc7f-41de-a059-87d25ec9efce",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:07.915918",
+              "mimetype": null,
+              "mimetype_inner": null,
+              "name": "second",
+              "package_id": "cd870cd1-166a-417c-839f-dc54cad4adc2",
+              "portal_field": "kept",
+              "position": 1,
+              "resource_type": null,
+              "size": null,
+              "state": "active",
+              "url": "https://example.org/second.json",
+              "url_type": null
+            },
+            {
+              "cache_last_updated": null,
+              "cache_url": null,
+              "created": "2026-12-24T17:41:08.438512",
+              "datastore_active": false,
+              "description": null,
+              "format": "CSV",
+              "hash": "",
+              "id": "e53cc6ea-c3e9-44e5-a174-139172108a6d",
+              "last_modified": "2026-12-24T17:41:08.564612",
+              "metadata_modified": "2026-12-24T17:41:08.571834",
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "name": "third",
+              "package_id": "cd870cd1-166a-417c-839f-dc54cad4adc2",
+              "position": 2,
+              "resource_type": null,
+              "size": 8,
+              "state": "active",
+              "url": "http://localhost:15512/dataset/cd870cd1-166a-417c-839f-dc54cad4adc2/resource/e53cc6ea-c3e9-44e5-a174-139172108a6d/download/third.csv",
+              "url_type": "upload"
+            }
+          ],
+          "tags": [
+            {
+              "display_name": "air quality",
+              "id": "2b38bcaf-3096-4fb7-93e2-00a10d1f7be0",
+              "name": "air quality",
+              "state": "active",
+              "vocabulary_id": null
+            },
+            {
+              "display_name": "recorded",
+              "id": "529a133a-c955-4020-9118-2b268953baa7",
+              "name": "recorded",
+              "state": "active",
+              "vocabulary_id": null
+            }
+          ],
+          "relationships_as_subject": [],
+          "relationships_as_object": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "release": "2.11",
+  "action": "user_patch",
+  "case": "with-token",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_patch",
+    "body": {
+      "id": "a721b300-fd9b-4161-b508-50199a779995",
+      "with_apitoken": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=user_patch",
+      "success": true,
+      "result": {
+        "id": "a721b300-fd9b-4161-b508-50199a779995",
+        "name": "recorded-user",
+        "fullname": "Rita Updated",
+        "created": "2026-12-24T17:41:25.009777",
+        "about": "Patched.",
+        "last_active": null,
+        "activity_streams_email_notifications": false,
+        "sysadmin": false,
+        "state": "active",
+        "image_url": "2026-12-24-174125.398493logo.png",
+        "display_name": "Rita Updated",
+        "email_hash": "130a0beb155c9cf6c1d9dab30fab88ba",
+        "number_created_packages": 0,
+        "apikey": null,
+        "email": "recorded-user@example.org",
+        "image_display_url": "http://localhost:15511/uploads/user/2026-12-24-174125.398493logo.png"
+      }
+    }
+  }
+}

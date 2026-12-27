@@ -1,0 +1,31 @@
+{
+  "release": "2.11",
+  "action": "member_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/member_create",
+    "body": {
+      "id": "seeded-group",
+      "object": "recorded-member",
+      "object_type": "package",
+      "capacity": "public"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=member_create",
+      "success": true,
+      "result": {
+        "id": "61fe7944-590f-43b9-a723-7a9008e5cd54",
+        "table_name": "package",
+        "table_id": "e8b42087-935e-4c3d-b5bc-eca13a8ad98b",
+        "capacity": "public",
+        "group_id": "72a782ee-21ad-4f32-80c1-c03de3c08e48",
+        "state": "active"
+      }
+    }
+  }
+}

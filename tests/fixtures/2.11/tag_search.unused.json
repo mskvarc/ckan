@@ -1,0 +1,30 @@
+{
+  "release": "2.11",
+  "action": "tag_search",
+  "case": "unused",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_search",
+    "body": {
+      "query": "recorded-unused"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=tag_search",
+      "success": true,
+      "result": {
+        "count": 1,
+        "results": [
+          {
+            "id": "ac8ff155-4eeb-4bd5-ab90-f6d817efffe8",
+            "name": "recorded-unused",
+            "vocabulary_id": null
+          }
+        ]
+      }
+    }
+  }
+}

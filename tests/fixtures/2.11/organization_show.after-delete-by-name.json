@@ -1,0 +1,75 @@
+{
+  "release": "2.11",
+  "action": "organization_show",
+  "case": "after-delete-by-name",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_show",
+    "body": {
+      "id": "a97818bb-263a-40a1-9bae-41a829371816"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_show",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:22.731323",
+        "description": "",
+        "display_name": "recorded-organization-deleted-by-name",
+        "id": "a97818bb-263a-40a1-9bae-41a829371816",
+        "image_display_url": "",
+        "image_url": "",
+        "is_organization": true,
+        "name": "recorded-organization-deleted-by-name",
+        "num_followers": 0,
+        "package_count": 0,
+        "state": "deleted",
+        "title": "",
+        "type": "organization",
+        "users": [
+          {
+            "about": "Edgar Editor is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "editor",
+            "created": "2026-12-24T17:41:02.627171",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "fullname": "Edgar Editor",
+            "id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:07.188198",
+            "name": "org-editor",
+            "number_created_packages": 3,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": null,
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:40:49.263460",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "fullname": null,
+            "id": "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:02.458169",
+            "name": "site-admin",
+            "number_created_packages": 11,
+            "state": "active",
+            "sysadmin": true
+          }
+        ],
+        "extras": [],
+        "tags": [],
+        "groups": []
+      }
+    }
+  }
+}

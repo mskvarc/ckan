@@ -1,0 +1,25 @@
+{
+  "release": "2.11",
+  "action": "follow_group",
+  "case": "again",
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/follow_group",
+    "body": {
+      "id": "seeded-parent-group"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=follow_group",
+      "success": true,
+      "result": {
+        "follower_id": "0700a91d-cb5a-463c-93e0-94906ee859af",
+        "object_id": "1fd3abfa-d931-4e45-b553-a728240582f2",
+        "datetime": "2026-12-24T17:41:28.793810"
+      }
+    }
+  }
+}

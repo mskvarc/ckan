@@ -1,0 +1,55 @@
+{
+  "release": "2.12",
+  "action": "datastore_info",
+  "case": "fields-only",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_info",
+    "body": {
+      "id": "51902edd-55db-44cb-8900-5a2eaa0e8423",
+      "include_meta": false,
+      "include_fields_schema": false
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_info",
+      "success": true,
+      "result": {
+        "fields": [
+          {
+            "id": "station",
+            "type": "text",
+            "info": {
+              "label": "Station",
+              "notes": "Name of the station",
+              "type_override": "text"
+            }
+          },
+          {
+            "id": "reading",
+            "type": "numeric"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          },
+          {
+            "id": "measured",
+            "type": "timestamp"
+          },
+          {
+            "id": "details",
+            "type": "nested"
+          },
+          {
+            "id": "labels",
+            "type": "_text"
+          }
+        ]
+      }
+    }
+  }
+}

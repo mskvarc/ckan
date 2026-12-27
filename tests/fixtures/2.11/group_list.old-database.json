@@ -1,0 +1,36 @@
+{
+  "release": "2.11",
+  "action": "group_list",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_list",
+    "body": {
+      "groups": [
+        "recorded-old-group-shown"
+      ],
+      "all_fields": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=group_list",
+      "success": true,
+      "result": [
+        {
+          "created": null,
+          "display_name": "recorded-old-group-shown",
+          "id": "4804766c-1aec-4997-9224-ac9ea20c16c7",
+          "is_organization": false,
+          "name": "recorded-old-group-shown",
+          "num_followers": 0,
+          "package_count": 0,
+          "state": "active",
+          "type": "group"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "release": "2.12",
+  "action": "resource_search",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_search",
+    "body": {
+      "query": "name:link",
+      "order_by": "name",
+      "limit": 5,
+      "offset": 0
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=resource_search",
+      "success": true,
+      "result": {
+        "count": 1,
+        "results": [
+          {
+            "id": "b58beaed-bddb-43ea-97a6-71e9c10ec58e",
+            "package_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+            "url": "https://example.org/data.csv",
+            "format": "CSV",
+            "description": "A file kept elsewhere.",
+            "hash": "",
+            "position": 0,
+            "name": "link",
+            "resource_type": null,
+            "mimetype": "text/csv",
+            "mimetype_inner": null,
+            "size": null,
+            "created": "2026-12-24T17:41:04.855481",
+            "last_modified": null,
+            "metadata_modified": "2026-12-24T17:41:04.848026",
+            "cache_url": null,
+            "cache_last_updated": null,
+            "url_type": null,
+            "state": "active"
+          }
+        ]
+      }
+    }
+  }
+}

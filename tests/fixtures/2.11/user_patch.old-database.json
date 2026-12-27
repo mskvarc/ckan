@@ -1,0 +1,27 @@
+{
+  "release": "2.11",
+  "action": "user_patch",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_patch",
+    "body": {
+      "id": "recorded-old-user",
+      "about": "Patched."
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=user_patch",
+      "error": {
+        "email": [
+          "Missing value"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

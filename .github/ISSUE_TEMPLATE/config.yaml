@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a Security Vulnerability
+    url: https://github.com/mskvarc/ckan/security/policy
+    about: Please don't open a public issue for a vulnerability. Report it privately, as the security policy describes.
+  - name: Discussions
+    url: https://github.com/mskvarc/ckan/discussions
+    about: Ask a question, share an idea or show what you've built.
+  - name: Documentation
+    url: https://docs.rs/ckan
+    about: The API reference on docs.rs.

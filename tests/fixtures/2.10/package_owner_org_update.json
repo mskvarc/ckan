@@ -1,0 +1,22 @@
+{
+  "release": "2.10",
+  "action": "package_owner_org_update",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_owner_org_update",
+    "body": {
+      "id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+      "organization_id": "461ccdfd-5c47-47c6-b71f-f5f0e0648d7b"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_owner_org_update",
+      "success": true,
+      "result": null
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "release": "2.12",
+  "action": "organization_purge",
+  "case": "with-dataset",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_purge",
+    "body": {
+      "id": "97c9eb44-69ab-41ba-8bf9-5a91265a307e"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_purge",
+      "error": {
+        "message": "Organization cannot be purged while it still has datasets",
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

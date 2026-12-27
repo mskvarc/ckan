@@ -1,0 +1,34 @@
+{
+  "release": "2.11",
+  "action": "member_roles_list",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/member_roles_list",
+    "body": {
+      "group_type": "organization"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=member_roles_list",
+      "success": true,
+      "result": [
+        {
+          "text": "Admin",
+          "value": "admin"
+        },
+        {
+          "text": "Editor",
+          "value": "editor"
+        },
+        {
+          "text": "Member",
+          "value": "member"
+        }
+      ]
+    }
+  }
+}

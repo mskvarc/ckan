@@ -1,0 +1,37 @@
+{
+  "release": "2.12",
+  "action": "organization_patch",
+  "case": "extra-id-by-admin",
+  "user": "org-admin",
+  "request": {
+    "path": "/api/3/action/organization_patch",
+    "body": {
+      "id": "6e8c2b8b-ae7c-4e91-8763-513679c4873a",
+      "extras": [
+        {
+          "id": "a7e66535-d312-4ed3-b621-3709fa01e53b",
+          "key": "region",
+          "value": "north"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_patch",
+      "error": {
+        "extras": [
+          {
+            "id": [
+              "The input field id was not expected."
+            ]
+          }
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "release": "2.12",
+  "action": "file_owner_scan",
+  "case": "own",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/file_owner_scan",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=file_owner_scan",
+      "success": true,
+      "result": {
+        "count": 0,
+        "results": []
+      }
+    }
+  }
+}

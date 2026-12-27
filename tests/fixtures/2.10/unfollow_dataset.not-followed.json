@@ -1,0 +1,24 @@
+{
+  "release": "2.10",
+  "action": "unfollow_dataset",
+  "case": "not-followed",
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/unfollow_dataset",
+    "body": {
+      "id": "seeded-related-dataset"
+    }
+  },
+  "response": {
+    "status": 404,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=unfollow_dataset",
+      "error": {
+        "__type": "Not Found Error",
+        "message": "Not found: You are not following seeded-related-dataset."
+      },
+      "success": false
+    }
+  }
+}

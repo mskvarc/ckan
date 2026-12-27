@@ -1,0 +1,27 @@
+{
+  "release": "2.11",
+  "action": "tag_show",
+  "case": "vocabulary",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_show",
+    "body": {
+      "id": "alpha",
+      "vocabulary_id": "seeded-vocabulary"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=tag_show",
+      "success": true,
+      "result": {
+        "id": "b189ce2c-56e3-4d88-baf5-ba1842aaa78a",
+        "name": "alpha",
+        "vocabulary_id": "d6f8529c-9152-4a49-8eaf-71714c0d0032",
+        "display_name": "alpha"
+      }
+    }
+  }
+}

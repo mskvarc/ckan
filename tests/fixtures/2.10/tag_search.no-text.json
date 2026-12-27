@@ -1,0 +1,24 @@
+{
+  "release": "2.10",
+  "action": "tag_search",
+  "case": "no-text",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_search",
+    "body": {
+      "query": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=tag_search",
+      "success": true,
+      "result": {
+        "count": 0,
+        "results": []
+      }
+    }
+  }
+}

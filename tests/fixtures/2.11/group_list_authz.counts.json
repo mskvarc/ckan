@@ -1,0 +1,87 @@
+{
+  "release": "2.11",
+  "action": "group_list_authz",
+  "case": "counts",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_list_authz",
+    "body": {
+      "include_dataset_count": true,
+      "include_member_count": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=group_list_authz",
+      "success": true,
+      "result": [
+        {
+          "id": "219f1288-0c1b-4853-b5f1-fe080757e47d",
+          "name": "recorded-group-id",
+          "title": "",
+          "type": "group",
+          "description": "",
+          "image_url": "",
+          "created": "2026-12-24T17:41:19.688923",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "recorded-group-id",
+          "package_count": 0,
+          "member_count": 1,
+          "image_display_url": ""
+        },
+        {
+          "id": "9ca2c7ec-268a-4970-932a-bc5ae7aa4f8a",
+          "name": "recorded-group-with-logo",
+          "title": "",
+          "type": "group",
+          "description": "",
+          "image_url": "2026-12-24-174119.402541logo.png",
+          "created": "2026-12-24T17:41:19.409012",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "recorded-group-with-logo",
+          "package_count": 0,
+          "member_count": 1,
+          "image_display_url": "http://localhost:15511/uploads/group/2026-12-24-174119.402541logo.png"
+        },
+        {
+          "id": "72a782ee-21ad-4f32-80c1-c03de3c08e48",
+          "name": "seeded-group",
+          "title": "Seeded group",
+          "type": "group",
+          "description": "An invented group for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.266995",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "Seeded group",
+          "package_count": 3,
+          "member_count": 2,
+          "image_display_url": "https://example.org/logo.png"
+        },
+        {
+          "id": "1fd3abfa-d931-4e45-b553-a728240582f2",
+          "name": "seeded-parent-group",
+          "title": "Seeded parent group",
+          "type": "group",
+          "description": "",
+          "image_url": "",
+          "created": "2026-12-24T17:41:03.202405",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "Seeded parent group",
+          "package_count": 0,
+          "member_count": 1,
+          "image_display_url": ""
+        }
+      ]
+    }
+  }
+}

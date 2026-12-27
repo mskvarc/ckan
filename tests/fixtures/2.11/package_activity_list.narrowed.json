@@ -1,0 +1,83 @@
+{
+  "release": "2.11",
+  "action": "package_activity_list",
+  "case": "narrowed",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_activity_list",
+    "body": {
+      "id": "e88b09fa-c73a-47fe-bca3-dfe4e0cf69ff",
+      "limit": 1,
+      "offset": 0,
+      "include_hidden_activity": true,
+      "activity_types": [
+        "changed package"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_activity_list",
+      "success": true,
+      "result": [
+        {
+          "id": "544837ec-ee05-4072-9590-a3de01cde9f2",
+          "timestamp": "2026-12-24T17:41:49.935879",
+          "user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+          "object_id": "e88b09fa-c73a-47fe-bca3-dfe4e0cf69ff",
+          "activity_type": "changed package",
+          "data": {
+            "package": {
+              "author": null,
+              "author_email": null,
+              "creator_user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+              "id": "e88b09fa-c73a-47fe-bca3-dfe4e0cf69ff",
+              "isopen": false,
+              "license_id": null,
+              "license_title": null,
+              "maintainer": null,
+              "maintainer_email": null,
+              "metadata_created": "2026-12-24T17:41:49.529073",
+              "metadata_modified": "2026-12-24T17:41:49.879805",
+              "name": "recorded-active",
+              "notes": null,
+              "num_resources": 0,
+              "num_tags": 0,
+              "organization": {
+                "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+                "name": "seeded-organization",
+                "title": "Seeded organisation",
+                "type": "organization",
+                "description": "An invented organisation for tests.",
+                "image_url": "https://example.org/logo.png",
+                "created": "2026-12-24T17:41:03.130887",
+                "is_organization": true,
+                "approval_status": "approved",
+                "state": "active"
+              },
+              "owner_org": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+              "private": false,
+              "state": "active",
+              "title": "Later",
+              "type": "dataset",
+              "url": null,
+              "version": null,
+              "resources": [],
+              "tags": [],
+              "extras": [],
+              "groups": [],
+              "relationships_as_subject": [],
+              "relationships_as_object": []
+            },
+            "actor": "org-editor"
+          },
+          "permission_labels": [
+            "public"
+          ]
+        }
+      ]
+    }
+  }
+}

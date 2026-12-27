@@ -1,0 +1,23 @@
+{
+  "release": "2.11",
+  "action": "datastore_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_delete",
+    "body": {
+      "resource_id": "d6a06cb4-0147-4961-b585-860e32f7e23f"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_delete",
+      "success": true,
+      "result": {
+        "resource_id": "d6a06cb4-0147-4961-b585-860e32f7e23f"
+      }
+    }
+  }
+}

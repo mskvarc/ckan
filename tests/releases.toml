@@ -1,0 +1,39 @@
+# The supported CKAN releases, oldest first. The action lists, the test sites and the recorded answers are generated
+# from this file. CONTRIBUTING.md explains how to add a release.
+
+[[release]]
+name = "2.10"
+version = "2.10.11"
+tag = "ckan-2.10.11"
+image = "ckan/ckan-base:2.10.11"
+solr-image = "ckan/ckan-solr:2.10-solr9"
+port = 15510
+plugins = ["image_view", "text_view", "datatables_view", "activity", "datastore", "datapusher", "envvars"]
+
+[release.environment]
+# In this Alpine image, uwsgi's Python support is a separate plugin, and the image's default options don't load it.
+UWSGI_OPTS = "--plugins http,python3 --socket /tmp/uwsgi.sock --wsgi-file /srv/app/wsgi.py --module wsgi:application --http [::]:5000 --master --enable-threads --lazy-apps -p 2 -L -b 32768 --vacuum --harakiri 60"
+
+[[release]]
+name = "2.11"
+version = "2.11.8"
+tag = "ckan-2.11.8"
+image = "ckan/ckan-base:2.11.8"
+solr-image = "ckan/ckan-solr:2.11-solr9"
+port = 15511
+plugins = ["image_view", "text_view", "datatables_view", "activity", "tabledesigner", "datastore", "datapusher", "envvars"]
+
+[[release]]
+name = "2.12"
+version = "2.12.2"
+tag = "ckan-2.12.2"
+image = "ckan/ckan-base:2.12.2"
+solr-image = "ckan/ckan-solr:2.12-solr9"
+port = 15512
+plugins = ["image_view", "text_view", "datatables_view", "activity", "tabledesigner", "datastore", "datapusher", "envvars"]
+
+[release.environment]
+# The file actions need a storage. Without one, file_create answers "Storage default is not configured".
+CKAN__FILES__STORAGE__DEFAULT__TYPE = "ckan:fs"
+CKAN__FILES__STORAGE__DEFAULT__PATH = "/var/lib/ckan/files"
+CKAN__FILES__STORAGE__DEFAULT__INITIALIZE = "true"

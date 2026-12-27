@@ -1,0 +1,43 @@
+{
+  "release": "2.10",
+  "action": "resource_patch",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_patch",
+    "body": {
+      "id": "db4ba360-b389-45f8-88ff-3ae11dc77941",
+      "description": "Patched."
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=resource_patch",
+      "success": true,
+      "result": {
+        "cache_last_updated": "2025-01-01T00:00:00",
+        "cache_url": "https://example.org/cache/created.csv",
+        "created": "2026-12-24T17:41:16.032595",
+        "datastore_active": false,
+        "description": "Patched.",
+        "format": "CSV",
+        "hash": "0123456789abcdef",
+        "id": "db4ba360-b389-45f8-88ff-3ae11dc77941",
+        "last_modified": "2026-12-24T17:41:16.933426",
+        "metadata_modified": "2026-12-24T17:41:17.247639",
+        "mimetype": "text/csv",
+        "mimetype_inner": null,
+        "name": "updated",
+        "package_id": "88b74d45-fa69-4e91-b7f5-7e414ca66ed0",
+        "position": 0,
+        "resource_type": null,
+        "size": 26,
+        "state": "active",
+        "url": "http://localhost:15510/dataset/88b74d45-fa69-4e91-b7f5-7e414ca66ed0/resource/db4ba360-b389-45f8-88ff-3ae11dc77941/download/recorded.csv",
+        "url_type": "upload"
+      }
+    }
+  }
+}

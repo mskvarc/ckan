@@ -1,0 +1,43 @@
+{
+  "release": "2.11",
+  "action": "api_token_list",
+  "case": null,
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/api_token_list",
+    "body": {
+      "user_id": "org-editor"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=api_token_list",
+      "success": true,
+      "result": [
+        {
+          "id": "I15luO-yF5FQJidZtIynmy2Q9AkibbhMQjkCbfX9_BI",
+          "name": "recorded",
+          "user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+          "created_at": "2026-12-24T17:41:25.616050",
+          "last_access": null
+        },
+        {
+          "id": "jq7-6Nld5c4OKiAXilUznk6YSELPLLzUOJWfE8nrZmI",
+          "name": "recorded",
+          "user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+          "created_at": "2026-12-24T17:41:26.811186",
+          "last_access": null
+        },
+        {
+          "id": "sM4PVuR7BEM_bVbk2jqBuVHr56GSVQTZ5BB8gttX-0I",
+          "name": "seed",
+          "user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+          "created_at": "2026-12-24T17:41:02.657266",
+          "last_access": "2026-12-24T17:41:28.427879"
+        }
+      ]
+    }
+  }
+}

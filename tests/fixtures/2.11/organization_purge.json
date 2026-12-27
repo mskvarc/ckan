@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "organization_purge",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_purge",
+    "body": {
+      "id": "24fff4ce-0e67-4681-9a90-ef8379765523"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_purge",
+      "success": true,
+      "result": null
+    }
+  }
+}

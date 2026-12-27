@@ -1,0 +1,43 @@
+{
+  "release": "2.10",
+  "action": "user_patch",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_patch",
+    "form": {
+      "id": "189319f2-18c0-419c-ad4d-402a8adc4b67",
+      "image_upload": {
+        "filename": "logo.png",
+        "media_type": "image/png",
+        "content": "PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015Ä"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=user_patch",
+      "success": true,
+      "result": {
+        "id": "189319f2-18c0-419c-ad4d-402a8adc4b67",
+        "name": "recorded-user",
+        "fullname": "Rita Updated",
+        "created": "2026-12-24T17:41:26.070594",
+        "about": "Patched.",
+        "last_active": null,
+        "activity_streams_email_notifications": false,
+        "sysadmin": false,
+        "state": "active",
+        "image_url": "2026-12-24-174126.546573logo.png",
+        "display_name": "Rita Updated",
+        "email_hash": "130a0beb155c9cf6c1d9dab30fab88ba",
+        "number_created_packages": 0,
+        "apikey": null,
+        "email": "recorded-user@example.org",
+        "image_display_url": "http://localhost:15510/uploads/user/2026-12-24-174126.546573logo.png"
+      }
+    }
+  }
+}

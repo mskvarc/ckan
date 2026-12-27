@@ -1,0 +1,22 @@
+{
+  "release": "2.12",
+  "action": "package_collaborator_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_collaborator_delete",
+    "body": {
+      "id": "seeded-dataset",
+      "user_id": "outsider"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_collaborator_delete",
+      "success": true,
+      "result": null
+    }
+  }
+}

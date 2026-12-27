@@ -1,0 +1,96 @@
+{
+  "release": "2.12",
+  "action": "package_patch",
+  "case": "null-extra",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_patch",
+    "body": {
+      "id": "d58b3a80-e0f2-4478-a650-85301bdba3eb",
+      "extras": [
+        {
+          "key": "empty",
+          "value": null
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_patch",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "dbf7eb20-9459-402c-b972-feee95506298",
+        "id": "d58b3a80-e0f2-4478-a650-85301bdba3eb",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:57.702938",
+        "metadata_modified": "2026-12-24T17:41:57.812024",
+        "name": "recorded-odd",
+        "notes": null,
+        "num_resources": 1,
+        "num_tags": 0,
+        "organization": {
+          "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.777294",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "bfeb306b-a459-458b-9e0a-4d4369340746",
+        "private": false,
+        "state": "active",
+        "title": "recorded-odd",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "extras": [
+          {
+            "key": "empty",
+            "value": ""
+          }
+        ],
+        "resources": [
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "created": "2026-12-24T17:41:57.703744",
+            "datastore_active": false,
+            "description": null,
+            "format": "CSV",
+            "hash": "",
+            "id": "3d03f050-9ba2-4903-8cfc-c61758ba6c78",
+            "last_modified": null,
+            "metadata_modified": "2026-12-24T17:41:57.702255",
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": null,
+            "package_id": "d58b3a80-e0f2-4478-a650-85301bdba3eb",
+            "position": 0,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "http://a.csv",
+            "url_type": null
+          }
+        ],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

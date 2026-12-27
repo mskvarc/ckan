@@ -1,0 +1,24 @@
+{
+  "release": "2.11",
+  "action": "tag_list",
+  "case": "unknown-vocabulary",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_list",
+    "body": {
+      "vocabulary_id": "no-such-vocabulary"
+    }
+  },
+  "response": {
+    "status": 404,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=tag_list",
+      "error": {
+        "__type": "Not Found Error",
+        "message": "Not found: could not find vocabulary 'no-such-vocabulary'"
+      },
+      "success": false
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "release": "2.12",
+  "action": "resource_update",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_update",
+    "body": {
+      "id": "27c52104-efd5-4010-ba52-1d2aacf89fb0",
+      "url": "https://example.org/updated.csv",
+      "name": "updated"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=resource_update",
+      "success": true,
+      "result": {
+        "cache_last_updated": "2025-01-01T00:00:00",
+        "cache_url": "https://example.org/cache/created.csv",
+        "created": "2026-12-24T17:41:13.723592",
+        "datastore_active": false,
+        "description": null,
+        "format": "CSV",
+        "hash": "0123456789abcdef",
+        "id": "27c52104-efd5-4010-ba52-1d2aacf89fb0",
+        "last_modified": "2025-01-02T00:00:00",
+        "metadata_modified": "2026-12-24T17:41:13.933121",
+        "mimetype": "text/csv",
+        "mimetype_inner": null,
+        "name": "updated",
+        "package_id": "cbbea2c6-49eb-44c5-b067-9fb52bbb9309",
+        "position": 0,
+        "resource_type": null,
+        "size": 1024,
+        "state": "active",
+        "url": "https://example.org/updated.csv",
+        "url_type": null
+      }
+    }
+  }
+}

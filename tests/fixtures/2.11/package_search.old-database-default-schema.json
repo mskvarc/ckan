@@ -1,0 +1,105 @@
+{
+  "release": "2.11",
+  "action": "package_search",
+  "case": "old-database-default-schema",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_search",
+    "body": {
+      "fq_list": [
+        "name:recorded-old"
+      ],
+      "use_default_schema": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_search",
+      "success": true,
+      "result": {
+        "count": 1,
+        "facets": {},
+        "results": [
+          {
+            "id": "8ef3679a-b6b5-49e6-98b7-b7236bc44bbb",
+            "name": "recorded-old",
+            "title": "recorded-old",
+            "version": null,
+            "url": null,
+            "author": null,
+            "author_email": null,
+            "maintainer": null,
+            "maintainer_email": null,
+            "notes": null,
+            "license_id": null,
+            "type": "dataset",
+            "owner_org": "90404361-5628-41cc-8f9e-7d402f88602d",
+            "creator_user_id": "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+            "metadata_created": "2026-12-24T17:41:53.173010",
+            "metadata_modified": "2026-12-24T17:41:53.173014",
+            "private": null,
+            "state": "active",
+            "resources": [
+              {
+                "id": "a484eb7d-44bc-4664-a9d1-baf049736aab",
+                "package_id": "8ef3679a-b6b5-49e6-98b7-b7236bc44bbb",
+                "url": "https://example.org/old.csv",
+                "format": null,
+                "description": null,
+                "hash": null,
+                "position": null,
+                "name": "recorded-old-resource",
+                "resource_type": null,
+                "mimetype": null,
+                "mimetype_inner": null,
+                "size": null,
+                "created": null,
+                "last_modified": null,
+                "metadata_modified": null,
+                "cache_url": null,
+                "cache_last_updated": null,
+                "url_type": null,
+                "state": "active",
+                "datastore_active": false
+              }
+            ],
+            "num_resources": 1,
+            "tags": [],
+            "num_tags": 0,
+            "extras": [
+              {
+                "id": "22ee5e93-5841-48b9-ab28-304437cf35b9",
+                "package_id": "8ef3679a-b6b5-49e6-98b7-b7236bc44bbb",
+                "key": "empty",
+                "value": null,
+                "state": "active"
+              }
+            ],
+            "groups": [],
+            "organization": {
+              "id": "90404361-5628-41cc-8f9e-7d402f88602d",
+              "name": "recorded-old-organization",
+              "title": null,
+              "type": "organization",
+              "description": null,
+              "image_url": null,
+              "created": null,
+              "is_organization": null,
+              "approval_status": null,
+              "state": "active"
+            },
+            "relationships_as_subject": [],
+            "relationships_as_object": [],
+            "isopen": false,
+            "license_title": null,
+            "validated_data_dict": "{\"author\": null, \"author_email\": null, \"creator_user_id\": \"a80822a8-59e0-4255-9c1b-ac9fd51667e8\", \"id\": \"8ef3679a-b6b5-49e6-98b7-b7236bc44bbb\", \"isopen\": false, \"license_id\": null, \"license_title\": null, \"maintainer\": null, \"maintainer_email\": null, \"metadata_created\": \"2026-12-24T17:41:53.173010\", \"metadata_modified\": \"2026-12-24T17:41:53.173014\", \"name\": \"recorded-old\", \"notes\": null, \"num_resources\": 1, \"num_tags\": 0, \"organization\": {\"id\": \"90404361-5628-41cc-8f9e-7d402f88602d\", \"name\": \"recorded-old-organization\", \"title\": null, \"type\": \"organization\", \"description\": null, \"image_url\": null, \"created\": null, \"is_organization\": null, \"approval_status\": null, \"state\": \"active\"}, \"owner_org\": \"90404361-5628-41cc-8f9e-7d402f88602d\", \"private\": null, \"state\": \"active\", \"title\": \"recorded-old\", \"type\": \"dataset\", \"url\": null, \"version\": null, \"extras\": [{\"key\": \"empty\", \"value\": null}], \"resources\": [{\"cache_last_updated\": null, \"cache_url\": null, \"datastore_active\": false, \"description\": null, \"id\": \"a484eb7d-44bc-4664-a9d1-baf049736aab\", \"last_modified\": null, \"metadata_modified\": null, \"mimetype\": null, \"mimetype_inner\": null, \"name\": \"recorded-old-resource\", \"package_id\": \"8ef3679a-b6b5-49e6-98b7-b7236bc44bbb\", \"position\": null, \"resource_type\": null, \"size\": null, \"state\": \"active\", \"url\": \"https://example.org/old.csv\", \"url_type\": null}], \"tags\": [], \"groups\": [], \"relationships_as_subject\": [], \"relationships_as_object\": []}"
+          }
+        ],
+        "sort": "score desc, metadata_modified desc",
+        "search_facets": {}
+      }
+    }
+  }
+}

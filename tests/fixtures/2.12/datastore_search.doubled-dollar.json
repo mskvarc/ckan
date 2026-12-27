@@ -1,0 +1,70 @@
+{
+  "release": "2.12",
+  "action": "datastore_search",
+  "case": "doubled-dollar",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "42cf3edd-9c90-4a8b-a48e-f090796ec1d1",
+      "filters": {
+        "$$price": 1.5
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "filters": {
+          "$$price": 1.5
+        },
+        "include_next_page": false,
+        "include_total": true,
+        "limit": 100,
+        "records_format": "objects",
+        "resource_id": "42cf3edd-9c90-4a8b-a48e-f090796ec1d1",
+        "filterops": {
+          "op": "eq",
+          "field": "$price",
+          "value": 1.5
+        },
+        "records": [
+          {
+            "_id": 1,
+            "$price": 1.5,
+            "total": 7,
+            "records": "x",
+            "a,b": "first"
+          }
+        ],
+        "fields": [
+          {
+            "id": "_id",
+            "type": "int"
+          },
+          {
+            "id": "$price",
+            "type": "numeric"
+          },
+          {
+            "id": "total",
+            "type": "int4"
+          },
+          {
+            "id": "records",
+            "type": "text"
+          },
+          {
+            "id": "a,b",
+            "type": "text"
+          }
+        ],
+        "total": 1
+      }
+    }
+  }
+}

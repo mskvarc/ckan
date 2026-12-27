@@ -1,0 +1,459 @@
+{
+  "release": "2.10",
+  "action": "group_followee_list",
+  "case": null,
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/group_followee_list",
+    "body": {
+      "id": "outsider"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=group_followee_list",
+      "success": true,
+      "result": [
+        {
+          "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+          "name": "seeded-group",
+          "title": "Seeded group",
+          "type": "group",
+          "description": "An invented group for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.705050",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "Seeded group",
+          "extras": [
+            {
+              "id": "d96b5209-5ddb-4513-a4ee-9cbd265ddd2b",
+              "group_id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+              "key": "region",
+              "value": "north",
+              "state": "active"
+            }
+          ],
+          "packages": [
+            {
+              "author": "Ada Author",
+              "author_email": "ada.author@example.org",
+              "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+              "id": "92751cd5-b58e-48fc-9197-aa458e0902fd",
+              "isopen": true,
+              "license_id": "cc-by",
+              "license_title": "Creative Commons Attribution",
+              "license_url": "http://www.opendefinition.org/licenses/cc-by",
+              "maintainer": "Mika Maintainer",
+              "maintainer_email": "mika.maintainer@example.org",
+              "metadata_created": "2026-12-24T17:41:09.824275",
+              "metadata_modified": "2026-12-24T17:41:14.661181",
+              "name": "recorded-patched",
+              "notes": "Changed",
+              "num_resources": 0,
+              "num_tags": 2,
+              "organization": {
+                "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+                "name": "seeded-organization",
+                "title": "Seeded organisation",
+                "type": "organization",
+                "description": "An invented organisation for tests.",
+                "image_url": "https://example.org/logo.png",
+                "created": "2026-12-24T17:41:03.529706",
+                "is_organization": true,
+                "approval_status": "approved",
+                "state": "active"
+              },
+              "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+              "private": false,
+              "state": "active",
+              "title": "Kept",
+              "type": "dataset",
+              "url": "https://example.org/dataset",
+              "version": "1.0",
+              "extras": [
+                {
+                  "key": "frequency",
+                  "value": "monthly"
+                }
+              ],
+              "groups": [
+                {
+                  "description": "An invented group for tests.",
+                  "display_name": "Seeded group",
+                  "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+                  "image_display_url": "https://example.org/logo.png",
+                  "name": "seeded-group",
+                  "title": "Seeded group"
+                }
+              ],
+              "tags": [
+                {
+                  "display_name": "air quality",
+                  "id": "0ae1b534-dbb2-4ff3-9392-fe94198956e1",
+                  "name": "air quality",
+                  "state": "active",
+                  "vocabulary_id": null
+                },
+                {
+                  "display_name": "recorded",
+                  "id": "cde286b6-670a-42b1-a791-5bcc4b5f3533",
+                  "name": "recorded",
+                  "state": "active",
+                  "vocabulary_id": null
+                }
+              ],
+              "resources": [],
+              "relationships_as_subject": [],
+              "relationships_as_object": []
+            },
+            {
+              "author": "Ada Author",
+              "author_email": "ada.author@example.org",
+              "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+              "id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+              "isopen": true,
+              "license_id": "cc-by",
+              "license_title": "Creative Commons Attribution",
+              "license_url": "http://www.opendefinition.org/licenses/cc-by",
+              "maintainer": "Mika Maintainer",
+              "maintainer_email": "mika.maintainer@example.org",
+              "metadata_created": "2026-12-24T17:41:08.158742",
+              "metadata_modified": "2026-12-24T17:41:09.211917",
+              "name": "recorded-revised",
+              "notes": null,
+              "num_resources": 3,
+              "num_tags": 2,
+              "organization": {
+                "id": "461ccdfd-5c47-47c6-b71f-f5f0e0648d7b",
+                "name": "seeded-parent-organization",
+                "title": "Seeded parent organisation",
+                "type": "organization",
+                "description": "",
+                "image_url": "",
+                "created": "2026-12-24T17:41:03.395769",
+                "is_organization": true,
+                "approval_status": "approved",
+                "state": "active"
+              },
+              "owner_org": "461ccdfd-5c47-47c6-b71f-f5f0e0648d7b",
+              "private": false,
+              "state": "active",
+              "title": "Revised again",
+              "type": "dataset",
+              "url": "https://example.org/dataset",
+              "version": "1.0",
+              "extras": [
+                {
+                  "key": "frequency",
+                  "value": "monthly"
+                }
+              ],
+              "groups": [
+                {
+                  "description": "An invented group for tests.",
+                  "display_name": "Seeded group",
+                  "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+                  "image_display_url": "https://example.org/logo.png",
+                  "name": "seeded-group",
+                  "title": "Seeded group"
+                }
+              ],
+              "resources": [
+                {
+                  "cache_last_updated": null,
+                  "cache_url": null,
+                  "created": "2026-12-24T17:41:08.159480",
+                  "datastore_active": false,
+                  "description": null,
+                  "format": "JSON",
+                  "hash": "",
+                  "id": "c4cea698-a695-4bff-bee7-b7c4614ddae8",
+                  "last_modified": null,
+                  "metadata_modified": "2026-12-24T17:41:08.408860",
+                  "mimetype": null,
+                  "mimetype_inner": null,
+                  "name": "second",
+                  "package_id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+                  "portal_field": "kept",
+                  "position": 0,
+                  "resource_type": null,
+                  "size": null,
+                  "state": "active",
+                  "url": "https://example.org/second.json",
+                  "url_type": null
+                },
+                {
+                  "cache_last_updated": null,
+                  "cache_url": null,
+                  "created": "2026-12-24T17:41:08.159477",
+                  "datastore_active": false,
+                  "description": "Changed by its id",
+                  "format": "CSV",
+                  "hash": "",
+                  "id": "cd217dc3-8451-4288-af59-396d5ea359c1",
+                  "last_modified": null,
+                  "metadata_modified": "2026-12-24T17:41:08.717592",
+                  "mimetype": "text/csv",
+                  "mimetype_inner": null,
+                  "name": "first",
+                  "package_id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+                  "position": 1,
+                  "resource_type": null,
+                  "size": 12,
+                  "state": "active",
+                  "url": "https://example.org/first.csv",
+                  "url_type": null
+                },
+                {
+                  "cache_last_updated": null,
+                  "cache_url": null,
+                  "created": "2026-12-24T17:41:08.723941",
+                  "datastore_active": false,
+                  "description": null,
+                  "format": "CSV",
+                  "hash": "",
+                  "id": "2f7e5243-af06-47a5-bb57-32c38a8f82d9",
+                  "last_modified": "2026-12-24T17:41:09.024844",
+                  "metadata_modified": "2026-12-24T17:41:09.033176",
+                  "mimetype": "text/csv",
+                  "mimetype_inner": null,
+                  "name": "third",
+                  "package_id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+                  "position": 2,
+                  "resource_type": null,
+                  "size": 8,
+                  "state": "active",
+                  "url": "http://localhost:15510/dataset/cfceb03e-9f95-427b-aa92-a6fe613ba73e/resource/2f7e5243-af06-47a5-bb57-32c38a8f82d9/download/third.csv",
+                  "url_type": "upload"
+                }
+              ],
+              "tags": [
+                {
+                  "display_name": "air quality",
+                  "id": "0ae1b534-dbb2-4ff3-9392-fe94198956e1",
+                  "name": "air quality",
+                  "state": "active",
+                  "vocabulary_id": null
+                },
+                {
+                  "display_name": "recorded",
+                  "id": "cde286b6-670a-42b1-a791-5bcc4b5f3533",
+                  "name": "recorded",
+                  "state": "active",
+                  "vocabulary_id": null
+                }
+              ],
+              "relationships_as_subject": [],
+              "relationships_as_object": []
+            },
+            {
+              "author": "Ada Author",
+              "author_email": "ada.author@example.org",
+              "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+              "id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+              "isopen": true,
+              "license_id": "cc-by",
+              "license_title": "Creative Commons Attribution",
+              "license_url": "http://www.opendefinition.org/licenses/cc-by",
+              "maintainer": "Mika Maintainer",
+              "maintainer_email": "mika.maintainer@example.org",
+              "metadata_created": "2026-12-24T17:41:03.956356",
+              "metadata_modified": "2026-12-24T17:41:05.698774",
+              "name": "seeded-dataset",
+              "notes": "An invented dataset for tests.\n\nIt has a link, a file and a table.",
+              "num_resources": 3,
+              "num_tags": 2,
+              "organization": {
+                "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+                "name": "seeded-organization",
+                "title": "Seeded organisation",
+                "type": "organization",
+                "description": "An invented organisation for tests.",
+                "image_url": "https://example.org/logo.png",
+                "created": "2026-12-24T17:41:03.529706",
+                "is_organization": true,
+                "approval_status": "approved",
+                "state": "active"
+              },
+              "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+              "private": false,
+              "state": "active",
+              "title": "Seeded dataset",
+              "type": "dataset",
+              "url": "https://example.org/seeded",
+              "version": "1.0",
+              "extras": [
+                {
+                  "key": "contact",
+                  "value": "example.org"
+                },
+                {
+                  "key": "frequency",
+                  "value": "yearly"
+                }
+              ],
+              "groups": [
+                {
+                  "description": "An invented group for tests.",
+                  "display_name": "Seeded group",
+                  "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+                  "image_display_url": "https://example.org/logo.png",
+                  "name": "seeded-group",
+                  "title": "Seeded group"
+                }
+              ],
+              "resources": [
+                {
+                  "cache_last_updated": null,
+                  "cache_url": null,
+                  "created": "2026-12-24T17:41:05.059268",
+                  "datastore_active": false,
+                  "description": "A file kept elsewhere.",
+                  "format": "CSV",
+                  "hash": "",
+                  "id": "5c3f77d4-2379-46b0-8551-343f63a2a9c6",
+                  "last_modified": null,
+                  "metadata_modified": "2026-12-24T17:41:05.277058",
+                  "mimetype": "text/csv",
+                  "mimetype_inner": null,
+                  "name": "link",
+                  "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+                  "position": 0,
+                  "resource_type": null,
+                  "size": null,
+                  "state": "active",
+                  "url": "https://example.org/data.csv",
+                  "url_type": null
+                },
+                {
+                  "cache_last_updated": null,
+                  "cache_url": null,
+                  "created": "2026-12-24T17:41:05.282447",
+                  "datastore_active": false,
+                  "description": null,
+                  "format": "CSV",
+                  "hash": "",
+                  "id": "86487100-d0ce-40ab-b10b-f78832c0f0aa",
+                  "last_modified": "2026-12-24T17:41:05.268567",
+                  "metadata_modified": "2026-12-24T17:41:05.525907",
+                  "mimetype": "text/csv",
+                  "mimetype_inner": null,
+                  "name": "file",
+                  "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+                  "position": 1,
+                  "resource_type": null,
+                  "size": 37,
+                  "state": "active",
+                  "url": "http://localhost:15510/dataset/296ebd4b-6013-44d8-b8a9-3ba7442d5fff/resource/86487100-d0ce-40ab-b10b-f78832c0f0aa/download/readings.csv",
+                  "url_type": "upload"
+                },
+                {
+                  "cache_last_updated": null,
+                  "cache_url": null,
+                  "created": "2026-12-24T17:41:05.531696",
+                  "datastore_active": true,
+                  "description": null,
+                  "format": "",
+                  "hash": "",
+                  "id": "b2f9a417-35ab-4154-8cb6-70d0689c8768",
+                  "last_modified": null,
+                  "metadata_modified": "2026-12-24T17:41:05.702423",
+                  "mimetype": null,
+                  "mimetype_inner": null,
+                  "name": "table",
+                  "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+                  "position": 2,
+                  "resource_type": null,
+                  "size": null,
+                  "state": "active",
+                  "url": "http://localhost:15510/datastore/dump/b2f9a417-35ab-4154-8cb6-70d0689c8768",
+                  "url_type": "datastore"
+                }
+              ],
+              "tags": [
+                {
+                  "display_name": "seeded",
+                  "id": "8d6035cc-b61c-4521-b914-aff976613f86",
+                  "name": "seeded",
+                  "state": "active",
+                  "vocabulary_id": null
+                },
+                {
+                  "display_name": "water quality",
+                  "id": "b0e0a249-f1a3-42d3-89a5-62e8c8416030",
+                  "name": "water quality",
+                  "state": "active",
+                  "vocabulary_id": null
+                }
+              ],
+              "relationships_as_subject": [],
+              "relationships_as_object": []
+            }
+          ],
+          "package_count": 3,
+          "tags": [],
+          "groups": [
+            {
+              "id": "5b8001ac-9563-430d-ba13-f6393d57de23",
+              "name": "seeded-parent-group",
+              "title": "Seeded parent group",
+              "type": "group",
+              "description": "",
+              "image_url": "",
+              "created": "2026-12-24T17:41:03.624578",
+              "is_organization": false,
+              "approval_status": "approved",
+              "state": "active",
+              "capacity": "public",
+              "display_name": "Seeded parent group",
+              "package_count": 0,
+              "groups": [],
+              "image_display_url": ""
+            }
+          ],
+          "users": [
+            {
+              "id": "ba042f20-27ff-4be2-bb7d-ac796f698f39",
+              "name": "org-member",
+              "fullname": "Mona Member",
+              "created": "2026-12-24T17:41:03.115788",
+              "about": "Mona Member is invented.",
+              "last_active": "2026-12-24T17:41:06.742461",
+              "activity_streams_email_notifications": false,
+              "sysadmin": false,
+              "state": "active",
+              "image_url": null,
+              "capacity": "member",
+              "display_name": "Mona Member",
+              "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+              "number_created_packages": 0,
+              "image_display_url": null
+            },
+            {
+              "id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+              "name": "site-admin",
+              "fullname": null,
+              "created": "2026-12-24T17:40:50.030809",
+              "about": null,
+              "last_active": "2026-12-24T17:41:02.785583",
+              "activity_streams_email_notifications": false,
+              "sysadmin": true,
+              "state": "active",
+              "image_url": null,
+              "capacity": "admin",
+              "display_name": "site-admin",
+              "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+              "number_created_packages": 13,
+              "image_display_url": null
+            }
+          ],
+          "image_display_url": "https://example.org/logo.png"
+        }
+      ]
+    }
+  }
+}

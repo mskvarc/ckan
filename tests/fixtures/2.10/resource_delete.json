@@ -1,0 +1,21 @@
+{
+  "release": "2.10",
+  "action": "resource_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_delete",
+    "body": {
+      "id": "db4ba360-b389-45f8-88ff-3ae11dc77941"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=resource_delete",
+      "success": true,
+      "result": null
+    }
+  }
+}

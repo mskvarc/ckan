@@ -1,0 +1,19 @@
+{
+  "release": "2.12",
+  "action": "dashboard_new_activities_count",
+  "case": null,
+  "user": "collaborator",
+  "request": {
+    "path": "/api/3/action/dashboard_new_activities_count",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=dashboard_new_activities_count",
+      "success": true,
+      "result": 4
+    }
+  }
+}

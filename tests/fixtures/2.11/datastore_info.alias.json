@@ -1,0 +1,106 @@
+{
+  "release": "2.11",
+  "action": "datastore_info",
+  "case": "alias",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_info",
+    "body": {
+      "id": "seeded_readings"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_info",
+      "success": true,
+      "result": {
+        "meta": {
+          "id": "3d2aa48d-fdce-4731-83a4-b5aefceac6c9",
+          "count": 4,
+          "table_type": "BASE TABLE",
+          "size": 8192,
+          "db_size": 8018967,
+          "idx_size": 65536,
+          "aliases": [
+            "seeded_readings"
+          ]
+        },
+        "fields": [
+          {
+            "id": "station",
+            "type": "text",
+            "info": {
+              "label": "Station",
+              "notes": "Name of the station",
+              "type_override": "text"
+            },
+            "schema": {
+              "native_type": "text",
+              "notnull": false,
+              "index_name": "bb1405a8bbdf9a304b54048a326a1920d8663f1e",
+              "is_index": true,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "reading",
+            "type": "numeric",
+            "schema": {
+              "native_type": "numeric",
+              "notnull": false,
+              "index_name": null,
+              "is_index": false,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "count",
+            "type": "int4",
+            "schema": {
+              "native_type": "integer",
+              "notnull": false,
+              "index_name": "87326b937c3a31fb2ffdaacd3283b6f70e4ad78d",
+              "is_index": true,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "measured",
+            "type": "timestamp",
+            "schema": {
+              "native_type": "timestamp without time zone",
+              "notnull": false,
+              "index_name": null,
+              "is_index": false,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "details",
+            "type": "nested",
+            "schema": {
+              "native_type": "nested",
+              "notnull": false,
+              "index_name": null,
+              "is_index": false,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "labels",
+            "type": "_text",
+            "schema": {
+              "native_type": "text[]",
+              "notnull": false,
+              "index_name": null,
+              "is_index": false,
+              "uniquekey": false
+            }
+          }
+        ]
+      }
+    }
+  }
+}

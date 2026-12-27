@@ -1,0 +1,21 @@
+{
+  "release": "2.10",
+  "action": "help_show",
+  "case": "plugin",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/help_show",
+    "body": {
+      "name": "datapusher_hook"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=help_show",
+      "success": true,
+      "result": " Update datapusher task. This action is typically called by the\n    datapusher whenever the status of a job changes.\n\n    :param metadata: metadata produced by datapuser service must have\n       resource_id property.\n    :type metadata: dict\n    :param status: status of the job from the datapusher service\n    :type status: string\n    "
+    }
+  }
+}

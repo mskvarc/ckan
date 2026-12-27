@@ -1,0 +1,30 @@
+{
+  "release": "2.11",
+  "action": "package_create",
+  "case": "integrity",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "name": "recorded-malformed",
+      "tags": "not a list"
+    }
+  },
+  "response": {
+    "status": 400,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_create",
+      "error": {
+        "__type": "Integrity Error",
+        "message": "Only lists of dicts can be placed against subschema ('tags',), not <class 'str'>",
+        "data": {
+          "name": "recorded-malformed",
+          "tags": "not a list",
+          "type": "dataset"
+        }
+      },
+      "success": false
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "release": "2.11",
+  "action": "datastore_records_delete",
+  "case": "unknown-argument",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_records_delete",
+    "body": {
+      "resource_id": "312d0932-0d3a-4c9a-b5bd-37f3f5b7563b",
+      "filters": {
+        "station": "x"
+      },
+      "no_such_argument": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_records_delete",
+      "success": true,
+      "result": {
+        "resource_id": "312d0932-0d3a-4c9a-b5bd-37f3f5b7563b",
+        "filters": {
+          "station": "x"
+        }
+      }
+    }
+  }
+}

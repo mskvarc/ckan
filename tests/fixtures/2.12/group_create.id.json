@@ -1,0 +1,58 @@
+{
+  "release": "2.12",
+  "action": "group_create",
+  "case": "id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_create",
+    "body": {
+      "name": "recorded-group-id",
+      "id": "5e8e9a28-6ade-440c-87bd-7f3bf3ffbea3"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=group_create",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:17.744344",
+        "description": "",
+        "display_name": "recorded-group-id",
+        "id": "5e8e9a28-6ade-440c-87bd-7f3bf3ffbea3",
+        "image_display_url": "",
+        "image_url": "",
+        "is_organization": false,
+        "name": "recorded-group-id",
+        "num_followers": 0,
+        "package_count": 0,
+        "state": "active",
+        "title": "",
+        "type": "group",
+        "users": [
+          {
+            "about": null,
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:40:54.539183",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "fullname": null,
+            "id": "dbf7eb20-9459-402c-b972-feee95506298",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:03.083657",
+            "name": "site-admin",
+            "number_created_packages": 10,
+            "state": "active",
+            "sysadmin": true
+          }
+        ],
+        "extras": [],
+        "groups": []
+      }
+    }
+  }
+}

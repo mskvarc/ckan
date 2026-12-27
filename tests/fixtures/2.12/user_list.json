@@ -1,0 +1,77 @@
+{
+  "release": "2.12",
+  "action": "user_list",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_list",
+    "body": {
+      "q": "org-",
+      "order_by": "name"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=user_list",
+      "success": true,
+      "result": [
+        {
+          "id": "d83c68c5-ba7e-4f87-8891-7808033f9bf0",
+          "name": "org-admin",
+          "fullname": "Olga Admin",
+          "created": "2026-12-24T17:41:03.181150",
+          "about": "Olga Admin is invented.",
+          "last_active": "2026-12-24T17:41:22.074553",
+          "activity_streams_email_notifications": false,
+          "sysadmin": false,
+          "state": "active",
+          "image_url": null,
+          "display_name": "Olga Admin",
+          "email_hash": "071c016209b09036a75c6ede71bb63de",
+          "number_created_packages": 0,
+          "apikey": null,
+          "email": "org-admin@example.org",
+          "image_display_url": null
+        },
+        {
+          "id": "52e0b3a1-fa6f-45ec-9c41-7abf253ea5f1",
+          "name": "org-editor",
+          "fullname": "Edgar Editor",
+          "created": "2026-12-24T17:41:03.288159",
+          "about": "Edgar Editor is invented.",
+          "last_active": "2026-12-24T17:41:07.069772",
+          "activity_streams_email_notifications": false,
+          "sysadmin": false,
+          "state": "active",
+          "image_url": null,
+          "display_name": "Edgar Editor",
+          "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+          "number_created_packages": 2,
+          "apikey": null,
+          "email": "org-editor@example.org",
+          "image_display_url": null
+        },
+        {
+          "id": "7752bf8f-aab9-4411-b280-d100e71197dc",
+          "name": "org-member",
+          "fullname": "Mona Member",
+          "created": "2026-12-24T17:41:03.387694",
+          "about": "Mona Member is invented.",
+          "last_active": "2026-12-24T17:41:06.722922",
+          "activity_streams_email_notifications": false,
+          "sysadmin": false,
+          "state": "active",
+          "image_url": null,
+          "display_name": "Mona Member",
+          "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+          "number_created_packages": 0,
+          "apikey": null,
+          "email": "org-member@example.org",
+          "image_display_url": null
+        }
+      ]
+    }
+  }
+}

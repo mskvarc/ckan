@@ -1,0 +1,21 @@
+{
+  "release": "2.10",
+  "action": "api_token_revoke",
+  "case": null,
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/api_token_revoke",
+    "body": {
+      "jti": "CIBnqJAGMpJ0uaTmp84jBp3vY9zdCjuDGju3QIb5lrE"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=api_token_revoke",
+      "success": true,
+      "result": null
+    }
+  }
+}

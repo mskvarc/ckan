@@ -1,0 +1,24 @@
+{
+  "release": "2.10",
+  "action": "follow_dataset",
+  "case": "again",
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/follow_dataset",
+    "body": {
+      "id": "seeded-related-dataset"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=follow_dataset",
+      "error": {
+        "message": "You are already following seeded-related-dataset",
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

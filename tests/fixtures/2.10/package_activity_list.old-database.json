@@ -1,0 +1,30 @@
+{
+  "release": "2.10",
+  "action": "package_activity_list",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_activity_list",
+    "body": {
+      "id": "f9b11fef-2807-4efc-9380-2459cc8e0989"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_activity_list",
+      "success": true,
+      "result": [
+        {
+          "id": "eb077763-02e5-45df-acf2-cf8c6da3e581",
+          "timestamp": null,
+          "user_id": null,
+          "object_id": "f9b11fef-2807-4efc-9380-2459cc8e0989",
+          "activity_type": null,
+          "data": {}
+        }
+      ]
+    }
+  }
+}

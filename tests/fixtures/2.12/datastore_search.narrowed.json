@@ -1,0 +1,96 @@
+{
+  "release": "2.12",
+  "action": "datastore_search",
+  "case": "narrowed",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "51902edd-55db-44cb-8900-5a2eaa0e8423",
+      "filters": {
+        "station": [
+          "North",
+          "South"
+        ]
+      },
+      "q": {
+        "station": "nort:*"
+      },
+      "plain": false,
+      "language": "english",
+      "distinct": true,
+      "limit": 2,
+      "offset": 0,
+      "fields": [
+        "station",
+        "count"
+      ],
+      "sort": [
+        "\"station\" asc",
+        "\"count\" desc nulls last"
+      ],
+      "include_total": false
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "distinct": true,
+        "fields": [
+          {
+            "id": "station",
+            "type": "text",
+            "info": {
+              "label": "Station",
+              "notes": "Name of the station",
+              "type_override": "text"
+            }
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          }
+        ],
+        "filters": {
+          "station": [
+            "North",
+            "South"
+          ]
+        },
+        "include_next_page": false,
+        "include_total": false,
+        "language": "english",
+        "limit": 2,
+        "offset": 0,
+        "plain": false,
+        "q": {
+          "station": "nort:*"
+        },
+        "records_format": "objects",
+        "resource_id": "51902edd-55db-44cb-8900-5a2eaa0e8423",
+        "sort": [
+          "\"station\" asc",
+          "\"count\" desc nulls last"
+        ],
+        "filterops": {
+          "op": "in",
+          "field": "station",
+          "value": [
+            "North",
+            "South"
+          ]
+        },
+        "records": [
+          {
+            "station": "North",
+            "count": 1
+          }
+        ]
+      }
+    }
+  }
+}

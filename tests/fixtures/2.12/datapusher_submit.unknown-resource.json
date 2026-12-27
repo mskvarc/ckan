@@ -1,0 +1,21 @@
+{
+  "release": "2.12",
+  "action": "datapusher_submit",
+  "case": "unknown-resource",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datapusher_submit",
+    "body": {
+      "resource_id": "no-such-resource"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datapusher_submit",
+      "success": true,
+      "result": false
+    }
+  }
+}

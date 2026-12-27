@@ -1,0 +1,27 @@
+{
+  "release": "2.11",
+  "action": "group_create",
+  "case": "id-by-user",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/group_create",
+    "body": {
+      "name": "recorded-group-id-by-user",
+      "id": "4d87c7c3-627f-4db8-95c6-9104ff6a7207"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=group_create",
+      "error": {
+        "id": [
+          "The input field id was not expected."
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

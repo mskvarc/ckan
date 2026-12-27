@@ -1,0 +1,106 @@
+{
+  "release": "2.12",
+  "action": "package_update",
+  "case": "metadata-modified",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_update",
+    "body": {
+      "author": null,
+      "author_email": null,
+      "creator_user_id": "dbf7eb20-9459-402c-b972-feee95506298",
+      "id": "7f143fb2-e040-4809-aa5b-99d9933ac7b6",
+      "isopen": false,
+      "license_id": null,
+      "license_title": null,
+      "maintainer": null,
+      "maintainer_email": null,
+      "metadata_created": "2026-12-24T17:41:09.860991",
+      "metadata_modified": "2020-01-02T00:00:00",
+      "name": "recorded-metadata-modified",
+      "notes": null,
+      "num_resources": 0,
+      "num_tags": 0,
+      "organization": {
+        "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+        "name": "seeded-organization",
+        "title": "Seeded organisation",
+        "type": "organization",
+        "description": "An invented organisation for tests.",
+        "image_url": "https://example.org/logo.png",
+        "created": "2026-12-24T17:41:03.777294",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active"
+      },
+      "owner_org": "bfeb306b-a459-458b-9e0a-4d4369340746",
+      "private": false,
+      "state": "active",
+      "title": "Updated",
+      "type": "dataset",
+      "url": null,
+      "version": null,
+      "extras": [],
+      "resources": [],
+      "tags": [],
+      "groups": [],
+      "relationships_as_subject": [],
+      "relationships_as_object": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_update",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "dbf7eb20-9459-402c-b972-feee95506298",
+        "id": "7f143fb2-e040-4809-aa5b-99d9933ac7b6",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:09.860991",
+        "metadata_modified": "2020-01-02T00:00:00",
+        "name": "recorded-metadata-modified",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.777294",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "bfeb306b-a459-458b-9e0a-4d4369340746",
+        "private": false,
+        "state": "active",
+        "title": "Updated",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "extras": [],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      "changed_entities": {
+        "packages": [
+          "7f143fb2-e040-4809-aa5b-99d9933ac7b6"
+        ]
+      }
+    }
+  }
+}

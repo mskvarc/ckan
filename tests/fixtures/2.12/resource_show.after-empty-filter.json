@@ -1,0 +1,42 @@
+{
+  "release": "2.12",
+  "action": "resource_show",
+  "case": "after-empty-filter",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_show",
+    "body": {
+      "id": "fc70a905-cf3f-4094-9ef5-a6634bd203cb"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=resource_show",
+      "success": true,
+      "result": {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2026-12-24T17:41:51.588519",
+        "datastore_active": true,
+        "description": null,
+        "format": "",
+        "hash": "",
+        "id": "fc70a905-cf3f-4094-9ef5-a6634bd203cb",
+        "last_modified": "2026-12-24T17:41:51.573350",
+        "metadata_modified": "2026-12-24T17:41:51.697693",
+        "mimetype": null,
+        "mimetype_inner": null,
+        "name": "cleared",
+        "package_id": "f847d841-e639-43f8-b995-01df6859ed74",
+        "position": 8,
+        "resource_type": null,
+        "size": null,
+        "state": "active",
+        "url": "http://localhost:15512/datastore/dump/fc70a905-cf3f-4094-9ef5-a6634bd203cb",
+        "url_type": "datastore"
+      }
+    }
+  }
+}

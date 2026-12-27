@@ -1,0 +1,50 @@
+{
+  "release": "2.11",
+  "action": "resource_view_list",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_view_list",
+    "body": {
+      "id": "56eeb8aa-adb5-4008-bb28-a3c89e4208fc"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=resource_view_list",
+      "success": true,
+      "result": [
+        {
+          "id": "90759542-2a87-47d7-9822-9407518f82dd",
+          "resource_id": "56eeb8aa-adb5-4008-bb28-a3c89e4208fc",
+          "title": "Recorded view",
+          "description": "The file as text.",
+          "view_type": "text_view",
+          "package_id": "b8a742c4-4e8b-403e-b744-df6ce44f794e"
+        },
+        {
+          "id": "93bc456b-2599-438d-859f-e781bba52e07",
+          "resource_id": "56eeb8aa-adb5-4008-bb28-a3c89e4208fc",
+          "title": "Table",
+          "description": null,
+          "view_type": "datatables_view",
+          "date_format": "llll",
+          "ellipsis_length": 40,
+          "filterable": true,
+          "responsive": true,
+          "package_id": "b8a742c4-4e8b-403e-b744-df6ce44f794e"
+        },
+        {
+          "id": "347d59ab-829a-466a-98cf-ed7e85e3a556",
+          "resource_id": "56eeb8aa-adb5-4008-bb28-a3c89e4208fc",
+          "title": "Recorded view",
+          "description": "The file as text.",
+          "view_type": "text_view",
+          "package_id": "b8a742c4-4e8b-403e-b744-df6ce44f794e"
+        }
+      ]
+    }
+  }
+}

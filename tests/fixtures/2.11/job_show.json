@@ -1,0 +1,26 @@
+{
+  "release": "2.11",
+  "action": "job_show",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/job_show",
+    "body": {
+      "id": "ab41f883-7bd9-47bf-902a-e7686711acb7"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=job_show",
+      "success": true,
+      "result": {
+        "id": "ab41f883-7bd9-47bf-902a-e7686711acb7",
+        "title": "A test job",
+        "created": "2026-12-24T17:41:36",
+        "queue": "default"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "release": "2.12",
+  "action": "job_cancel",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/job_cancel",
+    "body": {
+      "id": "0aeb07c5-22c7-4fa1-91c8-7b3a96100aab"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=job_cancel",
+      "success": true,
+      "result": null
+    }
+  }
+}

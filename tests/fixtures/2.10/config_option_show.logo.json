@@ -1,0 +1,21 @@
+{
+  "release": "2.10",
+  "action": "config_option_show",
+  "case": "logo",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/config_option_show",
+    "body": {
+      "key": "ckan.site_logo"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=config_option_show",
+      "success": true,
+      "result": "/base/images/ckan-logo.png"
+    }
+  }
+}

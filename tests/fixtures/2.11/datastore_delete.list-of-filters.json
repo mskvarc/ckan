@@ -1,0 +1,31 @@
+{
+  "release": "2.11",
+  "action": "datastore_delete",
+  "case": "list-of-filters",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_delete",
+    "body": {
+      "resource_id": "d6a06cb4-0147-4961-b585-860e32f7e23f",
+      "filters": [
+        {
+          "station": "East"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_delete",
+      "error": {
+        "filters": [
+          "filters must be either a dict or null."
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

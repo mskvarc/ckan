@@ -1,0 +1,56 @@
+{
+  "release": "2.10",
+  "action": "resource_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_create",
+    "body": {
+      "package_id": "88b74d45-fa69-4e91-b7f5-7e414ca66ed0",
+      "url": "https://example.org/created.csv",
+      "name": "created",
+      "description": "A link.",
+      "format": "csv",
+      "hash": "0123456789abcdef",
+      "size": 1024,
+      "mimetype": "text/csv",
+      "mimetype_inner": "text/csv",
+      "resource_type": "file",
+      "cache_url": "https://example.org/cache/created.csv",
+      "cache_last_updated": "2025-01-01T00:00:00",
+      "last_modified": "2025-01-02T00:00:00",
+      "portal_field": "kept"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=resource_create",
+      "success": true,
+      "result": {
+        "cache_last_updated": "2025-01-01T00:00:00",
+        "cache_url": "https://example.org/cache/created.csv",
+        "created": "2026-12-24T17:41:16.032595",
+        "datastore_active": false,
+        "description": "A link.",
+        "format": "CSV",
+        "hash": "0123456789abcdef",
+        "id": "db4ba360-b389-45f8-88ff-3ae11dc77941",
+        "last_modified": "2025-01-02T00:00:00",
+        "metadata_modified": "2026-12-24T17:41:16.029636",
+        "mimetype": "text/csv",
+        "mimetype_inner": "text/csv",
+        "name": "created",
+        "package_id": "88b74d45-fa69-4e91-b7f5-7e414ca66ed0",
+        "portal_field": "kept",
+        "position": 0,
+        "resource_type": "file",
+        "size": 1024,
+        "state": "active",
+        "url": "https://example.org/created.csv",
+        "url_type": null
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "release": "2.11",
+  "action": "task_status_update_many",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/task_status_update_many",
+    "body": {
+      "data": [
+        {
+          "entity_id": "b50b3313-b078-413c-9056-352848ac3a93",
+          "entity_type": "resource",
+          "task_type": "recorded-task",
+          "key": "first",
+          "value": "1",
+          "state": "pending",
+          "error": "none",
+          "last_updated": "2025-01-01T00:00:00"
+        },
+        {
+          "entity_id": "b50b3313-b078-413c-9056-352848ac3a93",
+          "entity_type": "resource",
+          "task_type": "recorded-task",
+          "key": "second",
+          "value": "1",
+          "state": "pending",
+          "error": "none",
+          "last_updated": "2025-01-01T00:00:00"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=task_status_update_many",
+      "success": true,
+      "result": {
+        "results": [
+          {
+            "id": "576bcc5d-fdf7-4430-89c8-59ec925a7f47",
+            "entity_id": "b50b3313-b078-413c-9056-352848ac3a93",
+            "entity_type": "resource",
+            "task_type": "recorded-task",
+            "key": "first",
+            "value": "1",
+            "state": "pending",
+            "error": "none",
+            "last_updated": "2025-01-01T00:00:00"
+          },
+          {
+            "id": "6b52e1eb-5cf8-4385-8107-f6215b4c8dc8",
+            "entity_id": "b50b3313-b078-413c-9056-352848ac3a93",
+            "entity_type": "resource",
+            "task_type": "recorded-task",
+            "key": "second",
+            "value": "1",
+            "state": "pending",
+            "error": "none",
+            "last_updated": "2025-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  }
+}

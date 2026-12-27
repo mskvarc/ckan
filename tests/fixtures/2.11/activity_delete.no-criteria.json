@@ -1,0 +1,15 @@
+{
+  "release": "2.11",
+  "action": "activity_delete",
+  "case": "no-criteria",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/activity_delete",
+    "body": {}
+  },
+  "response": {
+    "status": 400,
+    "content_type": "application/json;charset=utf-8",
+    "body": "Bad request - Action name not known: activity_delete"
+  }
+}

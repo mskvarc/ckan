@@ -1,0 +1,83 @@
+{
+  "release": "2.10",
+  "action": "organization_show",
+  "case": "old-database-without-state",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_show",
+    "body": {
+      "id": "recorded-old-organization-shown"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=organization_show",
+      "success": true,
+      "result": {
+        "created": null,
+        "display_name": "recorded-old-organization-shown",
+        "id": "25cc2b5a-add4-4491-9ec0-c8fbff5ac29a",
+        "is_organization": true,
+        "name": "recorded-old-organization-shown",
+        "num_followers": 0,
+        "package_count": 0,
+        "state": null,
+        "type": "organization",
+        "extras": [
+          {
+            "group_id": "25cc2b5a-add4-4491-9ec0-c8fbff5ac29a",
+            "id": "3a8cccdb-5973-4e61-8a29-a504e534118c",
+            "key": "region",
+            "state": "active",
+            "value": "north"
+          }
+        ],
+        "groups": [
+          {
+            "capacity": "public",
+            "name": "recorded-old-parent-organization"
+          }
+        ],
+        "users": [
+          {
+            "about": "Mona Member is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "member",
+            "created": "2026-12-24T17:41:03.115788",
+            "display_name": "Mona Member",
+            "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+            "fullname": "Mona Member",
+            "id": "ba042f20-27ff-4be2-bb7d-ac796f698f39",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:06.742461",
+            "name": "org-member",
+            "number_created_packages": 0,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": null,
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:40:50.030809",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "fullname": null,
+            "id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:02.785583",
+            "name": "site-admin",
+            "number_created_packages": 16,
+            "state": "active",
+            "sysadmin": true
+          }
+        ],
+        "tags": []
+      }
+    }
+  }
+}

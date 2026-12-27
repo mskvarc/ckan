@@ -1,0 +1,49 @@
+{
+  "release": "2.12",
+  "action": "resource_search",
+  "case": "several-terms",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_search",
+    "body": {
+      "query": [
+        "name:file",
+        "format:csv"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=resource_search",
+      "success": true,
+      "result": {
+        "count": 1,
+        "results": [
+          {
+            "id": "0ddb0d6f-a1ad-41d8-b7cc-9d0693937628",
+            "package_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+            "url": "http://localhost:15512/dataset/56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd/resource/0ddb0d6f-a1ad-41d8-b7cc-9d0693937628/download/readings.csv",
+            "format": "CSV",
+            "description": null,
+            "hash": "",
+            "position": 1,
+            "name": "file",
+            "resource_type": null,
+            "mimetype": "text/csv",
+            "mimetype_inner": null,
+            "size": 37,
+            "created": "2026-12-24T17:41:05.029355",
+            "last_modified": "2026-12-24T17:41:05.018910",
+            "metadata_modified": "2026-12-24T17:41:05.024946",
+            "cache_url": null,
+            "cache_last_updated": null,
+            "url_type": "upload",
+            "state": "active"
+          }
+        ]
+      }
+    }
+  }
+}

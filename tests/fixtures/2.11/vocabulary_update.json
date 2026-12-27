@@ -1,0 +1,38 @@
+{
+  "release": "2.11",
+  "action": "vocabulary_update",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_update",
+    "body": {
+      "id": "675d5f6b-7df3-4c90-93b9-7c17a800eeb4",
+      "name": "recorded-vocabulary-renamed",
+      "tags": [
+        {
+          "name": "one"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=vocabulary_update",
+      "success": true,
+      "result": {
+        "id": "675d5f6b-7df3-4c90-93b9-7c17a800eeb4",
+        "name": "recorded-vocabulary-renamed",
+        "tags": [
+          {
+            "id": "15c337b6-9a4f-49f0-aaf4-64a5f596ddc2",
+            "name": "one",
+            "vocabulary_id": "675d5f6b-7df3-4c90-93b9-7c17a800eeb4",
+            "display_name": "one"
+          }
+        ]
+      }
+    }
+  }
+}

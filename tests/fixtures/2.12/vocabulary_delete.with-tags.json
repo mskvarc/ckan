@@ -1,0 +1,24 @@
+{
+  "release": "2.12",
+  "action": "vocabulary_delete",
+  "case": "with-tags",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_delete",
+    "body": {
+      "id": "6f82680f-2cf1-4085-bef8-c6c72731b4d4"
+    }
+  },
+  "response": {
+    "status": 500,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=vocabulary_delete",
+      "error": {
+        "__type": "Internal Server Error",
+        "message": "Internal Server Error"
+      },
+      "success": false
+    }
+  }
+}

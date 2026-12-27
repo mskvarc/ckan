@@ -1,0 +1,76 @@
+{
+  "release": "2.11",
+  "action": "package_update",
+  "case": "related",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_update",
+    "body": {
+      "id": "7dd6cff8-723e-4a43-bad8-74e362d1199d",
+      "name": "recorded-subject",
+      "title": "Updated",
+      "owner_org": "seeded-organization",
+      "resources": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_update",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+        "id": "7dd6cff8-723e-4a43-bad8-74e362d1199d",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:14.042036",
+        "metadata_modified": "2026-12-24T17:41:14.759014",
+        "name": "recorded-subject",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.130887",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+        "private": false,
+        "state": "active",
+        "title": "Updated",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "relationships_as_subject": [
+          {
+            "__extras": {
+              "subject_package_id": "7dd6cff8-723e-4a43-bad8-74e362d1199d",
+              "object_package_id": "b260eb8f-313e-4902-ab4e-ae9f125d0c86"
+            },
+            "comment": "",
+            "id": "b0fd49ec-5dd2-42cf-b12f-94cc2ede0e21",
+            "type": "derives_from"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "extras": [],
+        "groups": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

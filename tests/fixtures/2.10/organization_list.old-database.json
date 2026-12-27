@@ -1,0 +1,36 @@
+{
+  "release": "2.10",
+  "action": "organization_list",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_list",
+    "body": {
+      "organizations": [
+        "recorded-old-organization-shown"
+      ],
+      "all_fields": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=organization_list",
+      "success": true,
+      "result": [
+        {
+          "created": null,
+          "display_name": "recorded-old-organization-shown",
+          "id": "25cc2b5a-add4-4491-9ec0-c8fbff5ac29a",
+          "is_organization": true,
+          "name": "recorded-old-organization-shown",
+          "num_followers": 0,
+          "package_count": 0,
+          "state": "active",
+          "type": "organization"
+        }
+      ]
+    }
+  }
+}

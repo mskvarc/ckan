@@ -1,0 +1,40 @@
+{
+  "release": "2.12",
+  "action": "file_create",
+  "case": "unnamed",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/file_create",
+    "form": {
+      "storage": "default",
+      "upload": {
+        "filename": "Übersicht 2025 (neu).TXT",
+        "media_type": "text/plain",
+        "content": "An invented file.\n"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=file_create",
+      "success": true,
+      "result": {
+        "name": "ubersicht-2025-neu.txt",
+        "location": "ubersicht-2025-neu.txt",
+        "storage": "default",
+        "content_type": "text/plain",
+        "size": 18,
+        "hash": "6d47899fba18bcf71d1da5870668fd98",
+        "algorithm": "md5",
+        "created": "2026-12-24T17:41:47.446383+00:00",
+        "storage_data": {},
+        "id": "24338a2d-c8dd-4555-b99f-51a66a4058a3",
+        "owner_type": "user",
+        "owner_id": "dbf7eb20-9459-402c-b972-feee95506298",
+        "pinned": false
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "release": "2.12",
+  "action": "datastore_search",
+  "case": "after-empty-filter",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "fc70a905-cf3f-4094-9ef5-a6634bd203cb"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "include_next_page": false,
+        "include_total": true,
+        "limit": 100,
+        "records_format": "objects",
+        "resource_id": "fc70a905-cf3f-4094-9ef5-a6634bd203cb",
+        "records": [],
+        "fields": [
+          {
+            "id": "_id",
+            "type": "int"
+          },
+          {
+            "id": "station",
+            "type": "text"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          }
+        ],
+        "total": 0
+      }
+    }
+  }
+}

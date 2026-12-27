@@ -1,0 +1,4 @@
+CREATE ROLE ckan LOGIN PASSWORD 'ckan';
+CREATE ROLE datastore_ro LOGIN PASSWORD 'datastore';
+CREATE DATABASE ckan OWNER ckan ENCODING 'utf-8';
+CREATE DATABASE datastore OWNER ckan ENCODING 'utf-8';

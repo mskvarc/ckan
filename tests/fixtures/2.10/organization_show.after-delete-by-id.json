@@ -1,0 +1,40 @@
+{
+  "release": "2.10",
+  "action": "organization_show",
+  "case": "after-delete-by-id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_show",
+    "body": {
+      "id": "a750dec3-659d-410a-9b96-2a5ec4929cdc"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=organization_show",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:23.720723",
+        "description": "",
+        "display_name": "recorded-organization-deleted-by-id",
+        "id": "a750dec3-659d-410a-9b96-2a5ec4929cdc",
+        "image_display_url": "",
+        "image_url": "",
+        "is_organization": true,
+        "name": "recorded-organization-deleted-by-id",
+        "num_followers": 0,
+        "package_count": 0,
+        "state": "deleted",
+        "title": "",
+        "type": "organization",
+        "extras": [],
+        "tags": [],
+        "groups": [],
+        "users": []
+      }
+    }
+  }
+}

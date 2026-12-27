@@ -1,0 +1,187 @@
+{
+  "release": "2.10",
+  "action": "dataset_followee_list",
+  "case": null,
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/dataset_followee_list",
+    "body": {
+      "id": "outsider"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=dataset_followee_list",
+      "success": true,
+      "result": [
+        {
+          "id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+          "name": "seeded-dataset",
+          "title": "Seeded dataset",
+          "version": "1.0",
+          "url": "https://example.org/seeded",
+          "author": "Ada Author",
+          "author_email": "ada.author@example.org",
+          "maintainer": "Mika Maintainer",
+          "maintainer_email": "mika.maintainer@example.org",
+          "notes": "An invented dataset for tests.\n\nIt has a link, a file and a table.",
+          "license_id": "cc-by",
+          "type": "dataset",
+          "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+          "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+          "metadata_created": "2026-12-24T17:41:03.956356",
+          "metadata_modified": "2026-12-24T17:41:05.698774",
+          "private": false,
+          "state": "active",
+          "resources": [
+            {
+              "id": "5c3f77d4-2379-46b0-8551-343f63a2a9c6",
+              "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+              "url": "https://example.org/data.csv",
+              "format": "CSV",
+              "description": "A file kept elsewhere.",
+              "hash": "",
+              "position": 0,
+              "name": "link",
+              "resource_type": null,
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "size": null,
+              "created": "2026-12-24T17:41:05.059268",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:05.277058",
+              "cache_url": null,
+              "cache_last_updated": null,
+              "url_type": null,
+              "state": "active",
+              "datastore_active": false
+            },
+            {
+              "id": "86487100-d0ce-40ab-b10b-f78832c0f0aa",
+              "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+              "url": "http://localhost:15510/dataset/296ebd4b-6013-44d8-b8a9-3ba7442d5fff/resource/86487100-d0ce-40ab-b10b-f78832c0f0aa/download/readings.csv",
+              "format": "CSV",
+              "description": null,
+              "hash": "",
+              "position": 1,
+              "name": "file",
+              "resource_type": null,
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "size": 37,
+              "created": "2026-12-24T17:41:05.282447",
+              "last_modified": "2026-12-24T17:41:05.268567",
+              "metadata_modified": "2026-12-24T17:41:05.525907",
+              "cache_url": null,
+              "cache_last_updated": null,
+              "url_type": "upload",
+              "state": "active",
+              "datastore_active": false
+            },
+            {
+              "id": "b2f9a417-35ab-4154-8cb6-70d0689c8768",
+              "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+              "url": "http://_datastore_only_resource",
+              "format": "",
+              "description": null,
+              "hash": "",
+              "position": 2,
+              "name": "table",
+              "resource_type": null,
+              "mimetype": null,
+              "mimetype_inner": null,
+              "size": null,
+              "created": "2026-12-24T17:41:05.531696",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:05.702423",
+              "cache_url": null,
+              "cache_last_updated": null,
+              "url_type": "datastore",
+              "state": "active",
+              "datastore_active": true
+            }
+          ],
+          "num_resources": 3,
+          "tags": [
+            {
+              "id": "8d6035cc-b61c-4521-b914-aff976613f86",
+              "name": "seeded",
+              "vocabulary_id": null,
+              "state": "active",
+              "display_name": "seeded"
+            },
+            {
+              "id": "b0e0a249-f1a3-42d3-89a5-62e8c8416030",
+              "name": "water quality",
+              "vocabulary_id": null,
+              "state": "active",
+              "display_name": "water quality"
+            }
+          ],
+          "num_tags": 2,
+          "extras": [
+            {
+              "id": "054e70fb-279a-4a93-af87-f1fc9cd1f3f9",
+              "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+              "key": "contact",
+              "value": "example.org",
+              "state": "active"
+            },
+            {
+              "id": "3e804f8a-173e-40aa-bdf6-2705704c3319",
+              "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+              "key": "frequency",
+              "value": "yearly",
+              "state": "active"
+            }
+          ],
+          "groups": [
+            {
+              "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+              "name": "seeded-group",
+              "title": "Seeded group",
+              "type": "group",
+              "description": "An invented group for tests.",
+              "image_url": "https://example.org/logo.png",
+              "created": "2026-12-24T17:41:03.705050",
+              "is_organization": false,
+              "approval_status": "approved",
+              "state": "active",
+              "capacity": "public",
+              "display_name": "Seeded group",
+              "image_display_url": "https://example.org/logo.png"
+            }
+          ],
+          "organization": {
+            "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+            "name": "seeded-organization",
+            "title": "Seeded organisation",
+            "type": "organization",
+            "description": "An invented organisation for tests.",
+            "image_url": "https://example.org/logo.png",
+            "created": "2026-12-24T17:41:03.529706",
+            "is_organization": true,
+            "approval_status": "approved",
+            "state": "active"
+          },
+          "relationships_as_subject": [
+            {
+              "id": "66f7b1ce-96cc-49c5-8d9c-567e92a27c69",
+              "subject_package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+              "object_package_id": "4970c2c5-d3d7-4c58-a777-1cd60c20eb9f",
+              "type": "depends_on",
+              "comment": "Seeded",
+              "state": "active"
+            }
+          ],
+          "relationships_as_object": [],
+          "isopen": true,
+          "license_url": "http://www.opendefinition.org/licenses/cc-by",
+          "license_title": "Creative Commons Attribution"
+        }
+      ]
+    }
+  }
+}

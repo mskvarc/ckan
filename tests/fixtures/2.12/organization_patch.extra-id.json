@@ -1,0 +1,86 @@
+{
+  "release": "2.12",
+  "action": "organization_patch",
+  "case": "extra-id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_patch",
+    "body": {
+      "id": "6e8c2b8b-ae7c-4e91-8763-513679c4873a",
+      "extras": [
+        {
+          "id": "a7e66535-d312-4ed3-b621-3709fa01e53b",
+          "key": "region",
+          "value": "north"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_patch",
+      "success": true,
+      "result": {
+        "id": "6e8c2b8b-ae7c-4e91-8763-513679c4873a",
+        "name": "recorded-managed",
+        "title": "",
+        "type": "organization",
+        "description": "",
+        "image_url": "",
+        "created": "2026-12-24T17:41:21.935308",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active",
+        "extras": [
+          {
+            "key": "region",
+            "value": "north"
+          }
+        ],
+        "display_name": "recorded-managed",
+        "packages": [],
+        "package_count": 0,
+        "groups": [],
+        "users": [
+          {
+            "id": "d83c68c5-ba7e-4f87-8891-7808033f9bf0",
+            "name": "org-admin",
+            "fullname": "Olga Admin",
+            "created": "2026-12-24T17:41:03.181150",
+            "about": "Olga Admin is invented.",
+            "last_active": null,
+            "activity_streams_email_notifications": false,
+            "sysadmin": false,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "Olga Admin",
+            "email_hash": "071c016209b09036a75c6ede71bb63de",
+            "number_created_packages": 0,
+            "image_display_url": null
+          },
+          {
+            "id": "dbf7eb20-9459-402c-b972-feee95506298",
+            "name": "site-admin",
+            "fullname": null,
+            "created": "2026-12-24T17:40:54.539183",
+            "about": null,
+            "last_active": "2026-12-24T17:41:03.083657",
+            "activity_streams_email_notifications": false,
+            "sysadmin": true,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "number_created_packages": 10,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": ""
+      }
+    }
+  }
+}

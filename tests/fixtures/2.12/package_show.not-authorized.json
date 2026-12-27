@@ -1,0 +1,24 @@
+{
+  "release": "2.12",
+  "action": "package_show",
+  "case": "not-authorized",
+  "user": null,
+  "request": {
+    "path": "/api/3/action/package_show",
+    "body": {
+      "id": "seeded-private-dataset"
+    }
+  },
+  "response": {
+    "status": 403,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_show",
+      "error": {
+        "__type": "Authorization Error",
+        "message": "Access denied: User  not authorized to read package fad061be-34a9-4169-87df-d3243ee767e0"
+      },
+      "success": false
+    }
+  }
+}

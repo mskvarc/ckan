@@ -1,0 +1,27 @@
+{
+  "release": "2.12",
+  "action": "user_autocomplete",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_autocomplete",
+    "body": {
+      "q": "recorded-old-user"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=user_autocomplete",
+      "success": true,
+      "result": [
+        {
+          "id": "44aa58c4-ee68-4dd5-864b-bbe4c2e023d9",
+          "name": "recorded-old-user",
+          "fullname": null
+        }
+      ]
+    }
+  }
+}

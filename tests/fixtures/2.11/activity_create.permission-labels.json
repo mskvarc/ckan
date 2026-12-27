@@ -1,0 +1,45 @@
+{
+  "release": "2.11",
+  "action": "activity_create",
+  "case": "permission-labels",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/activity_create",
+    "body": {
+      "user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+      "object_id": "e88b09fa-c73a-47fe-bca3-dfe4e0cf69ff",
+      "activity_type": "changed package",
+      "data": {
+        "package": {
+          "title": "Invented"
+        }
+      },
+      "permission_labels": [
+        "public"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=activity_create",
+      "success": true,
+      "result": {
+        "id": "7ff0b015-36fa-456f-aa75-3f540b2918b0",
+        "timestamp": "2026-12-24T17:41:50.927448",
+        "user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+        "object_id": "e88b09fa-c73a-47fe-bca3-dfe4e0cf69ff",
+        "activity_type": "changed package",
+        "data": {
+          "package": {
+            "title": "Invented"
+          }
+        },
+        "permission_labels": [
+          "public"
+        ]
+      }
+    }
+  }
+}

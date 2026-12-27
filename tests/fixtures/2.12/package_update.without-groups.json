@@ -1,0 +1,79 @@
+{
+  "release": "2.12",
+  "action": "package_update",
+  "case": "without-groups",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_update",
+    "body": {
+      "id": "2ed32407-5741-4bd5-8bd2-59b9ccfa4cb4",
+      "name": "recorded-listless",
+      "owner_org": "seeded-organization",
+      "resources": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_update",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "dbf7eb20-9459-402c-b972-feee95506298",
+        "id": "2ed32407-5741-4bd5-8bd2-59b9ccfa4cb4",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:09.636545",
+        "metadata_modified": "2026-12-24T17:41:09.754914",
+        "name": "recorded-listless",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.777294",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "bfeb306b-a459-458b-9e0a-4d4369340746",
+        "private": false,
+        "state": "active",
+        "title": "recorded-listless",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "groups": [
+          {
+            "description": "An invented group for tests.",
+            "display_name": "Seeded group",
+            "id": "aca434a1-eb11-4d38-bf56-fb4710a96efb",
+            "image_display_url": "https://example.org/logo.png",
+            "name": "seeded-group",
+            "title": "Seeded group"
+          }
+        ],
+        "extras": [],
+        "resources": [],
+        "tags": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      "changed_entities": {
+        "packages": [
+          "2ed32407-5741-4bd5-8bd2-59b9ccfa4cb4"
+        ]
+      }
+    }
+  }
+}

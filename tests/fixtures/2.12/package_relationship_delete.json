@@ -1,0 +1,23 @@
+{
+  "release": "2.12",
+  "action": "package_relationship_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationship_delete",
+    "body": {
+      "subject": "recorded-smallest",
+      "object": "seeded-dataset",
+      "type": "derives_from"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_relationship_delete",
+      "success": true,
+      "result": null
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "release": "2.10",
+  "action": "package_search",
+  "case": "search-connection",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_search",
+    "body": {
+      "q": "seeded"
+    }
+  },
+  "response": {
+    "status": 500,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_search",
+      "error": {
+        "__type": "Search Connection Error",
+        "message": "Unable to connect to the search server"
+      },
+      "success": false
+    }
+  }
+}

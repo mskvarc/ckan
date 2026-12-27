@@ -1,0 +1,24 @@
+{
+  "release": "2.11",
+  "action": "format_autocomplete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/format_autocomplete",
+    "body": {
+      "q": "cs",
+      "limit": 5
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=format_autocomplete",
+      "success": true,
+      "result": [
+        "csv"
+      ]
+    }
+  }
+}

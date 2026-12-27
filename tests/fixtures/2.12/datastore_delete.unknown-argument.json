@@ -1,0 +1,28 @@
+{
+  "release": "2.12",
+  "action": "datastore_delete",
+  "case": "unknown-argument",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_delete",
+    "body": {
+      "resource_id": "e6945142-b690-4c7d-9838-fa6d09097dab",
+      "filters": {},
+      "no_such_argument": 1
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_delete",
+      "error": {
+        "__extras": [
+          "invalid value \"no_such_argument\""
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

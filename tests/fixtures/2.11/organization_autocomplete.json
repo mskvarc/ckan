@@ -1,0 +1,33 @@
+{
+  "release": "2.11",
+  "action": "organization_autocomplete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_autocomplete",
+    "body": {
+      "q": "seeded",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_autocomplete",
+      "success": true,
+      "result": [
+        {
+          "id": "974910a2-6f38-4a6e-a8a3-a015ffbe3c10",
+          "name": "seeded-parent-organization",
+          "title": "Seeded parent organisation"
+        },
+        {
+          "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+          "name": "seeded-organization",
+          "title": "Seeded organisation"
+        }
+      ]
+    }
+  }
+}

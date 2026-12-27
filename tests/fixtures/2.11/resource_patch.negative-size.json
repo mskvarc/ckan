@@ -1,0 +1,43 @@
+{
+  "release": "2.11",
+  "action": "resource_patch",
+  "case": "negative-size",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_patch",
+    "body": {
+      "id": "f8a19966-c16e-4710-8070-39e65a0b2fe9",
+      "size": -1
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=resource_patch",
+      "success": true,
+      "result": {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2026-12-24T17:41:52.423336",
+        "datastore_active": false,
+        "description": null,
+        "format": "CSV",
+        "hash": "",
+        "id": "f8a19966-c16e-4710-8070-39e65a0b2fe9",
+        "last_modified": null,
+        "metadata_modified": "2026-12-24T17:41:52.701410",
+        "mimetype": null,
+        "mimetype_inner": null,
+        "name": null,
+        "package_id": "f25509ed-7292-429b-8e88-1a3bdc09df8a",
+        "position": 0,
+        "resource_type": null,
+        "size": -1,
+        "state": "active",
+        "url": "http://a.csv",
+        "url_type": null
+      }
+    }
+  }
+}

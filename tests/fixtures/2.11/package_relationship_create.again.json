@@ -1,0 +1,26 @@
+{
+  "release": "2.11",
+  "action": "package_relationship_create",
+  "case": "again",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationship_create",
+    "body": {
+      "subject": "7dd6cff8-723e-4a43-bad8-74e362d1199d",
+      "object": "recorded-patched",
+      "type": "derives_from"
+    }
+  },
+  "response": {
+    "status": 500,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_relationship_create",
+      "error": {
+        "__type": "Internal Server Error",
+        "message": "Internal Server Error"
+      },
+      "success": false
+    }
+  }
+}

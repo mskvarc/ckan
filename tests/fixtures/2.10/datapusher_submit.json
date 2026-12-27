@@ -1,0 +1,22 @@
+{
+  "release": "2.10",
+  "action": "datapusher_submit",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datapusher_submit",
+    "body": {
+      "resource_id": "a176d1fe-1423-4fe6-921a-458f71cb776a",
+      "ignore_hash": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datapusher_submit",
+      "success": true,
+      "result": true
+    }
+  }
+}

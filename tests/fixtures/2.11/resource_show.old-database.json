@@ -1,0 +1,39 @@
+{
+  "release": "2.11",
+  "action": "resource_show",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_show",
+    "body": {
+      "id": "a484eb7d-44bc-4664-a9d1-baf049736aab"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=resource_show",
+      "success": true,
+      "result": {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "datastore_active": false,
+        "description": null,
+        "id": "a484eb7d-44bc-4664-a9d1-baf049736aab",
+        "last_modified": null,
+        "metadata_modified": null,
+        "mimetype": null,
+        "mimetype_inner": null,
+        "name": "recorded-old-resource",
+        "package_id": "8ef3679a-b6b5-49e6-98b7-b7236bc44bbb",
+        "position": null,
+        "resource_type": null,
+        "size": null,
+        "state": "active",
+        "url": "https://example.org/old.csv",
+        "url_type": null
+      }
+    }
+  }
+}

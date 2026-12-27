@@ -1,0 +1,49 @@
+{
+  "release": "2.10",
+  "action": "group_update",
+  "case": "without-lists",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_update",
+    "body": {
+      "id": "92280f2a-6771-43a4-961f-218602c81502",
+      "name": "recorded-group-lists"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=group_update",
+      "success": true,
+      "result": {
+        "id": "92280f2a-6771-43a4-961f-218602c81502",
+        "name": "recorded-group-lists",
+        "title": "Recorded",
+        "type": "group",
+        "description": "",
+        "image_url": "",
+        "created": "2026-12-24T17:41:20.513953",
+        "is_organization": false,
+        "approval_status": "approved",
+        "state": "active",
+        "display_name": "Recorded",
+        "extras": [
+          {
+            "id": "ae668b9c-0613-49d2-8863-923dae7c4d72",
+            "group_id": "92280f2a-6771-43a4-961f-218602c81502",
+            "key": "region",
+            "value": "south",
+            "state": "active"
+          }
+        ],
+        "packages": [],
+        "package_count": 0,
+        "tags": [],
+        "groups": [],
+        "users": [],
+        "image_display_url": ""
+      }
+    }
+  }
+}

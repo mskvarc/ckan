@@ -1,0 +1,27 @@
+{
+  "release": "2.11",
+  "action": "package_patch",
+  "case": "after-group-purge",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_patch",
+    "body": {
+      "id": "1b8373b4-f996-43cb-a327-0c941559bc8b",
+      "title": "Changed"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_patch",
+      "error": {
+        "owner_org": [
+          "Organization does not exist"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

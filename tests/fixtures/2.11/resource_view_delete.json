@@ -1,0 +1,23 @@
+{
+  "release": "2.11",
+  "action": "resource_view_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_view_delete",
+    "body": {
+      "id": "90759542-2a87-47d7-9822-9407518f82dd"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=resource_view_delete",
+      "success": true,
+      "result": {
+        "resource_id": "56eeb8aa-adb5-4008-bb28-a3c89e4208fc"
+      }
+    }
+  }
+}

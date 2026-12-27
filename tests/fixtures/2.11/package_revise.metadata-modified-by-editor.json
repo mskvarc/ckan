@@ -1,0 +1,70 @@
+{
+  "release": "2.11",
+  "action": "package_revise",
+  "case": "metadata-modified-by-editor",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/package_revise",
+    "body": {
+      "match": {
+        "id": "ec90ffec-22f9-417f-9aac-1c97e3d4298a"
+      },
+      "update": {
+        "title": "Revised",
+        "metadata_modified": "2020-01-04T00:00:00"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_revise",
+      "success": true,
+      "result": {
+        "package": {
+          "author": null,
+          "author_email": null,
+          "creator_user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+          "id": "ec90ffec-22f9-417f-9aac-1c97e3d4298a",
+          "isopen": false,
+          "license_id": null,
+          "license_title": null,
+          "maintainer": null,
+          "maintainer_email": null,
+          "metadata_created": "2026-12-24T17:41:11.015902",
+          "metadata_modified": "2026-12-24T17:41:11.442618",
+          "name": "recorded-metadata-modified-by-editor",
+          "notes": null,
+          "num_resources": 0,
+          "num_tags": 0,
+          "organization": {
+            "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+            "name": "seeded-organization",
+            "title": "Seeded organisation",
+            "type": "organization",
+            "description": "An invented organisation for tests.",
+            "image_url": "https://example.org/logo.png",
+            "created": "2026-12-24T17:41:03.130887",
+            "is_organization": true,
+            "approval_status": "approved",
+            "state": "active"
+          },
+          "owner_org": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+          "private": false,
+          "state": "active",
+          "title": "Revised",
+          "type": "dataset",
+          "url": null,
+          "version": null,
+          "resources": [],
+          "tags": [],
+          "extras": [],
+          "groups": [],
+          "relationships_as_subject": [],
+          "relationships_as_object": []
+        }
+      }
+    }
+  }
+}

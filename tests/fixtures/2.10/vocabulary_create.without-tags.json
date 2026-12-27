@@ -1,0 +1,25 @@
+{
+  "release": "2.10",
+  "action": "vocabulary_create",
+  "case": "without-tags",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_create",
+    "body": {
+      "name": "recorded-vocabulary-without-tags"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=vocabulary_create",
+      "success": true,
+      "result": {
+        "id": "12cf5913-7fda-49ad-bd75-fed6977d0cd8",
+        "name": "recorded-vocabulary-without-tags",
+        "tags": []
+      }
+    }
+  }
+}

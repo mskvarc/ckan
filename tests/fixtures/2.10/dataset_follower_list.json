@@ -1,0 +1,38 @@
+{
+  "release": "2.10",
+  "action": "dataset_follower_list",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/dataset_follower_list",
+    "body": {
+      "id": "seeded-dataset"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=dataset_follower_list",
+      "success": true,
+      "result": [
+        {
+          "id": "a40c3164-4b89-4b36-9d11-160875ccfc46",
+          "name": "outsider",
+          "fullname": "Otto Outsider",
+          "created": "2026-12-24T17:41:03.330969",
+          "about": "Otto Outsider is invented.",
+          "last_active": "2026-12-24T17:41:06.135415",
+          "activity_streams_email_notifications": false,
+          "sysadmin": false,
+          "state": "active",
+          "image_url": null,
+          "display_name": "Otto Outsider",
+          "email_hash": "15e666d5c82b51c060ac4708fe649f5f",
+          "number_created_packages": 0,
+          "image_display_url": null
+        }
+      ]
+    }
+  }
+}

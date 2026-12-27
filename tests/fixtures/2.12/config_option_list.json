@@ -1,0 +1,30 @@
+{
+  "release": "2.12",
+  "action": "config_option_list",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/config_option_list",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=config_option_list",
+      "success": true,
+      "result": [
+        "ckan.site_title",
+        "ckan.site_logo",
+        "ckan.site_url",
+        "ckan.site_description",
+        "ckan.site_about",
+        "ckan.site_intro_text",
+        "ckan.site_custom_css",
+        "ckan.theme",
+        "logo_upload",
+        "clear_logo_upload"
+      ]
+    }
+  }
+}

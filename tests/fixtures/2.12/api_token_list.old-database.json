@@ -1,0 +1,29 @@
+{
+  "release": "2.12",
+  "action": "api_token_list",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/api_token_list",
+    "body": {
+      "user_id": "recorded-old-user"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=api_token_list",
+      "success": true,
+      "result": [
+        {
+          "id": "ZOlYzi-1rFI-9nfP5v0mq5Xfu_1IsPum0NqjXkxPoiM",
+          "name": null,
+          "user_id": "44aa58c4-ee68-4dd5-864b-bbe4c2e023d9",
+          "created_at": null,
+          "last_access": null
+        }
+      ]
+    }
+  }
+}

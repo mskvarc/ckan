@@ -1,0 +1,5 @@
+# Stable, so the published crate never depends on nightly-only behaviour. rustfmt and the docs.rs build of the docs run on
+# the nightly that CONTRIBUTING.md and the workflows pin.
+[toolchain]
+channel = "1.101.0"
+components = ["clippy"]

@@ -1,0 +1,53 @@
+{
+  "release": "2.10",
+  "action": "license_list",
+  "case": "from-file",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/license_list",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=license_list",
+      "success": true,
+      "result": [
+        {
+          "id": "open-example",
+          "title": "Open example license",
+          "url": "https://example.org/open",
+          "status": "active",
+          "family": "Example",
+          "maintainer": "Example Foundation",
+          "is_generic": false,
+          "domain_content": "True",
+          "domain_data": true,
+          "domain_software": "false",
+          "od_conformance": "approved",
+          "date_created": "2005-01-01T00:00:00",
+          "legacy_ids": [
+            "open-example-1.0"
+          ],
+          "title_fr": "Licence ouverte",
+          "osd_conformance": false
+        },
+        {
+          "id": "bare-example",
+          "od_conformance": false,
+          "osd_conformance": false
+        },
+        {
+          "id": "null-example",
+          "title": null,
+          "url": null,
+          "status": null,
+          "is_generic": null,
+          "od_conformance": null,
+          "osd_conformance": false
+        }
+      ]
+    }
+  }
+}

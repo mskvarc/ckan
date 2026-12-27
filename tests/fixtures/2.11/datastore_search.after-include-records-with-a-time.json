@@ -1,0 +1,54 @@
+{
+  "release": "2.11",
+  "action": "datastore_search",
+  "case": "after-include-records-with-a-time",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "4709708b-eae1-407f-8d76-836d04d422b1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "include_total": true,
+        "limit": 100,
+        "records_format": "objects",
+        "resource_id": "4709708b-eae1-407f-8d76-836d04d422b1",
+        "total_estimation_threshold": null,
+        "records": [
+          {
+            "_id": 1,
+            "station": "North",
+            "opens": "08:30:00"
+          }
+        ],
+        "fields": [
+          {
+            "id": "_id",
+            "type": "int"
+          },
+          {
+            "id": "station",
+            "type": "text"
+          },
+          {
+            "id": "opens",
+            "type": "time"
+          }
+        ],
+        "_links": {
+          "start": "/api/3/action/datastore_search",
+          "next": "/api/3/action/datastore_search?offset=100"
+        },
+        "total": 1,
+        "total_was_estimated": false
+      }
+    }
+  }
+}

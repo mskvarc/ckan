@@ -1,0 +1,38 @@
+{
+  "release": "2.10",
+  "action": "user_show",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_show",
+    "body": {
+      "id": "recorded-old-user"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=user_show",
+      "success": true,
+      "result": {
+        "id": "c4966072-3112-41fc-86cc-989996414297",
+        "name": "recorded-old-user",
+        "fullname": null,
+        "created": null,
+        "about": null,
+        "last_active": null,
+        "activity_streams_email_notifications": null,
+        "sysadmin": null,
+        "state": "active",
+        "image_url": null,
+        "display_name": "recorded-old-user",
+        "email_hash": "d41d8cd98f00b204e9800998ecf8427e",
+        "number_created_packages": 0,
+        "apikey": null,
+        "email": null,
+        "image_display_url": null
+      }
+    }
+  }
+}

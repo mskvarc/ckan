@@ -1,0 +1,33 @@
+{
+  "release": "2.10",
+  "action": "tag_search",
+  "case": "several-texts",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_search",
+    "body": {
+      "query": [
+        "SEED",
+        "ded"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=tag_search",
+      "success": true,
+      "result": {
+        "count": 1,
+        "results": [
+          {
+            "id": "8d6035cc-b61c-4521-b914-aff976613f86",
+            "name": "seeded",
+            "vocabulary_id": null
+          }
+        ]
+      }
+    }
+  }
+}

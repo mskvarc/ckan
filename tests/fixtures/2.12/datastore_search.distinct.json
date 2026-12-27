@@ -1,0 +1,54 @@
+{
+  "release": "2.12",
+  "action": "datastore_search",
+  "case": "distinct",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "af17f5c1-3388-440e-9676-5f5b86a30331",
+      "distinct": true,
+      "fields": [
+        "station"
+      ],
+      "sort": [
+        "\"station\" asc"
+      ],
+      "limit": 2
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "distinct": true,
+        "fields": [
+          {
+            "id": "station",
+            "type": "text"
+          }
+        ],
+        "include_next_page": false,
+        "include_total": true,
+        "limit": 2,
+        "records_format": "objects",
+        "resource_id": "af17f5c1-3388-440e-9676-5f5b86a30331",
+        "sort": [
+          "\"station\" asc"
+        ],
+        "records": [
+          {
+            "station": "a"
+          },
+          {
+            "station": "b"
+          }
+        ],
+        "total": 2
+      }
+    }
+  }
+}

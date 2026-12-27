@@ -1,0 +1,94 @@
+{
+  "release": "2.12",
+  "action": "group_patch",
+  "case": "no-extras",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_patch",
+    "body": {
+      "id": "4f212d01-f8b5-49fa-9f32-b529999c2576",
+      "extras": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=group_patch",
+      "success": true,
+      "result": {
+        "id": "4f212d01-f8b5-49fa-9f32-b529999c2576",
+        "name": "recorded-group-lists",
+        "title": "Recorded",
+        "type": "group",
+        "description": "",
+        "image_url": "",
+        "created": "2026-12-24T17:41:17.889561",
+        "is_organization": false,
+        "approval_status": "approved",
+        "state": "active",
+        "extras": [],
+        "display_name": "Recorded",
+        "packages": [],
+        "package_count": 0,
+        "groups": [
+          {
+            "id": "cff240e9-31ec-49f6-a03f-a834660bec23",
+            "name": "seeded-parent-group",
+            "title": "Seeded parent group",
+            "type": "group",
+            "description": "",
+            "image_url": "",
+            "created": "2026-12-24T17:41:03.854664",
+            "is_organization": false,
+            "approval_status": "approved",
+            "state": "active",
+            "capacity": "public",
+            "display_name": "Seeded parent group",
+            "package_count": 0,
+            "groups": [],
+            "member_count": 1,
+            "image_display_url": ""
+          }
+        ],
+        "users": [
+          {
+            "id": "52e0b3a1-fa6f-45ec-9c41-7abf253ea5f1",
+            "name": "org-editor",
+            "fullname": "Edgar Editor",
+            "created": "2026-12-24T17:41:03.288159",
+            "about": "Edgar Editor is invented.",
+            "last_active": "2026-12-24T17:41:07.069772",
+            "activity_streams_email_notifications": false,
+            "sysadmin": false,
+            "state": "active",
+            "image_url": null,
+            "capacity": "editor",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "number_created_packages": 2,
+            "image_display_url": null
+          },
+          {
+            "id": "dbf7eb20-9459-402c-b972-feee95506298",
+            "name": "site-admin",
+            "fullname": null,
+            "created": "2026-12-24T17:40:54.539183",
+            "about": null,
+            "last_active": "2026-12-24T17:41:03.083657",
+            "activity_streams_email_notifications": false,
+            "sysadmin": true,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "number_created_packages": 10,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": ""
+      }
+    }
+  }
+}

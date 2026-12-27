@@ -1,0 +1,14 @@
+# Throwaway CKAN sites, one for each release in tests/releases.toml. This file has what the sites share, and sites.py
+# adds three services for each release, built on release.yaml. The databases are in memory, so once you remove the sites
+# with their volumes, nothing is left.
+name: ckan-client-sites
+
+services:
+  redis:
+    image: redis:7-alpine
+    command: [redis-server, --save, "", --appendonly, "no"]
+  mail:
+    image: axllent/mailpit:v1.21
+  datapusher:
+    image: ckan/ckan-base-datapusher:0.0.21
+    platform: linux/amd64

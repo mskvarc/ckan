@@ -1,0 +1,21 @@
+{
+  "release": "2.12",
+  "action": "package_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_delete",
+    "body": {
+      "id": "0be42515-bcc6-4345-9be6-1e8778fd2606"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_delete",
+      "success": true,
+      "result": null
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "release": "2.11",
+  "action": "datastore_upsert",
+  "case": "unknown-argument",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_upsert",
+    "body": {
+      "resource_id": "c2b2eaec-d13e-4791-9777-0d8ad49b734d",
+      "records": [],
+      "no_such_argument": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_upsert",
+      "success": true,
+      "result": {
+        "__extras": {
+          "no_such_argument": 1
+        },
+        "resource_id": "c2b2eaec-d13e-4791-9777-0d8ad49b734d"
+      }
+    }
+  }
+}

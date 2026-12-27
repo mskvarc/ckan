@@ -1,0 +1,27 @@
+{
+  "release": "2.12",
+  "action": "datastore_search",
+  "case": "unknown-argument",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "51902edd-55db-44cb-8900-5a2eaa0e8423",
+      "no_such_argument": 1
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_search",
+      "error": {
+        "__extras": [
+          "invalid value \"no_such_argument\""
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

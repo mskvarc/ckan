@@ -1,0 +1,47 @@
+{
+  "release": "2.12",
+  "action": "resource_patch",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_patch",
+    "form": {
+      "id": "9622c087-f838-4fc3-81c9-2a07853b3853",
+      "upload": {
+        "filename": "recorded.csv",
+        "media_type": "text/csv",
+        "content": "station,reading\nNorth,1.5\n"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=resource_patch",
+      "success": true,
+      "result": {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2026-12-24T17:41:14.344936",
+        "datastore_active": false,
+        "description": null,
+        "format": "CSV",
+        "hash": "",
+        "id": "9622c087-f838-4fc3-81c9-2a07853b3853",
+        "last_modified": "2026-12-24T17:41:14.448493",
+        "metadata_modified": "2026-12-24T17:41:14.454763",
+        "mimetype": "text/csv",
+        "mimetype_inner": null,
+        "name": "linked",
+        "package_id": "cbbea2c6-49eb-44c5-b067-9fb52bbb9309",
+        "position": 2,
+        "resource_type": null,
+        "size": 26,
+        "state": "active",
+        "url": "http://localhost:15512/dataset/cbbea2c6-49eb-44c5-b067-9fb52bbb9309/resource/9622c087-f838-4fc3-81c9-2a07853b3853/download/recorded.csv",
+        "url_type": "upload"
+      }
+    }
+  }
+}

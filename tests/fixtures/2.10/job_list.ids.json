@@ -1,0 +1,40 @@
+{
+  "release": "2.10",
+  "action": "job_list",
+  "case": "ids",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/job_list",
+    "body": {
+      "ids_only": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=job_list",
+      "success": true,
+      "result": [
+        {
+          "id": "72871179-5d4e-478b-9fad-56905e3587e0",
+          "title": "A test job",
+          "created": "2026-12-24T17:41:43",
+          "queue": "recorded"
+        },
+        {
+          "id": "436298eb-e15b-4e92-a537-2a5556a0c17f",
+          "title": "A test job",
+          "created": "2026-12-24T17:41:40",
+          "queue": "default"
+        },
+        {
+          "id": "641da3fc-df1a-4003-b04d-c96944b58d22",
+          "title": "A test job",
+          "created": "2026-12-24T17:41:41",
+          "queue": "default"
+        }
+      ]
+    }
+  }
+}

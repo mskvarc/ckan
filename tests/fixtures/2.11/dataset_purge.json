@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "dataset_purge",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/dataset_purge",
+    "body": {
+      "id": "91fbc46c-7739-4006-9dd6-96b80493d812"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=dataset_purge",
+      "success": true,
+      "result": null
+    }
+  }
+}

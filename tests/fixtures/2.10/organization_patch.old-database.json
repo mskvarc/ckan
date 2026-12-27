@@ -1,0 +1,107 @@
+{
+  "release": "2.10",
+  "action": "organization_patch",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_patch",
+    "body": {
+      "id": "recorded-old-organization-shown",
+      "extras": [
+        {
+          "key": "region",
+          "value": "north"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=organization_patch",
+      "success": true,
+      "result": {
+        "id": "25cc2b5a-add4-4491-9ec0-c8fbff5ac29a",
+        "name": "recorded-old-organization-shown",
+        "title": null,
+        "type": "organization",
+        "description": null,
+        "image_url": null,
+        "created": null,
+        "is_organization": true,
+        "approval_status": null,
+        "state": "active",
+        "display_name": "recorded-old-organization-shown",
+        "extras": [
+          {
+            "id": "3a8cccdb-5973-4e61-8a29-a504e534118c",
+            "group_id": "25cc2b5a-add4-4491-9ec0-c8fbff5ac29a",
+            "key": "region",
+            "value": "north",
+            "state": "active"
+          }
+        ],
+        "packages": [],
+        "package_count": 0,
+        "tags": [],
+        "groups": [
+          {
+            "id": "86c41a68-a123-4a48-a07f-a660f89653fe",
+            "name": "recorded-old-parent-organization",
+            "title": null,
+            "type": "organization",
+            "description": null,
+            "image_url": null,
+            "created": null,
+            "is_organization": true,
+            "approval_status": null,
+            "state": "active",
+            "capacity": "public",
+            "display_name": "recorded-old-parent-organization",
+            "package_count": 0,
+            "groups": [],
+            "image_display_url": null
+          }
+        ],
+        "users": [
+          {
+            "id": "ba042f20-27ff-4be2-bb7d-ac796f698f39",
+            "name": "org-member",
+            "fullname": "Mona Member",
+            "created": "2026-12-24T17:41:03.115788",
+            "about": "Mona Member is invented.",
+            "last_active": "2026-12-24T17:41:06.742461",
+            "activity_streams_email_notifications": false,
+            "sysadmin": false,
+            "state": "active",
+            "image_url": null,
+            "capacity": "member",
+            "display_name": "Mona Member",
+            "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+            "number_created_packages": 0,
+            "image_display_url": null
+          },
+          {
+            "id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+            "name": "site-admin",
+            "fullname": null,
+            "created": "2026-12-24T17:40:50.030809",
+            "about": null,
+            "last_active": "2026-12-24T17:41:02.785583",
+            "activity_streams_email_notifications": false,
+            "sysadmin": true,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "number_created_packages": 16,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": null
+      }
+    }
+  }
+}

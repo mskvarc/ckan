@@ -1,0 +1,23 @@
+{
+  "release": "2.11",
+  "action": "config_option_update",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/config_option_update",
+    "body": {
+      "ckan.site_description": "Recorded"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=config_option_update",
+      "success": true,
+      "result": {
+        "ckan.site_description": "Recorded"
+      }
+    }
+  }
+}

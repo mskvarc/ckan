@@ -1,0 +1,48 @@
+{
+  "release": "2.12",
+  "action": "resource_create",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_create",
+    "form": {
+      "package_id": "cbbea2c6-49eb-44c5-b067-9fb52bbb9309",
+      "name": "uploaded",
+      "upload": {
+        "filename": "recorded.csv",
+        "media_type": "text/csv",
+        "content": "station,reading\nNorth,1.5\n"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=resource_create",
+      "success": true,
+      "result": {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2026-12-24T17:41:13.831005",
+        "datastore_active": false,
+        "description": null,
+        "format": "CSV",
+        "hash": "",
+        "id": "f84573c6-6f08-4f88-9c8c-f797579486e2",
+        "last_modified": "2026-12-24T17:41:13.823669",
+        "metadata_modified": "2026-12-24T17:41:13.829481",
+        "mimetype": "text/csv",
+        "mimetype_inner": null,
+        "name": "uploaded",
+        "package_id": "cbbea2c6-49eb-44c5-b067-9fb52bbb9309",
+        "position": 1,
+        "resource_type": null,
+        "size": 26,
+        "state": "active",
+        "url": "http://localhost:15512/dataset/cbbea2c6-49eb-44c5-b067-9fb52bbb9309/resource/f84573c6-6f08-4f88-9c8c-f797579486e2/download/recorded.csv",
+        "url_type": "upload"
+      }
+    }
+  }
+}

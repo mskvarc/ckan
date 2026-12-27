@@ -1,0 +1,52 @@
+{
+  "release": "2.11",
+  "action": "organization_list_for_user",
+  "case": "old-database",
+  "user": "org-member",
+  "request": {
+    "path": "/api/3/action/organization_list_for_user",
+    "body": {
+      "permission": "read"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_list_for_user",
+      "success": true,
+      "result": [
+        {
+          "id": "2ac4feef-6286-44f1-bb88-c2b419b439ca",
+          "name": "recorded-old-organization-shown",
+          "title": null,
+          "type": "organization",
+          "description": null,
+          "image_url": null,
+          "created": null,
+          "is_organization": true,
+          "approval_status": null,
+          "state": "active",
+          "capacity": "member",
+          "display_name": "recorded-old-organization-shown",
+          "image_display_url": null
+        },
+        {
+          "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.130887",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active",
+          "capacity": "member",
+          "display_name": "Seeded organisation",
+          "image_display_url": "https://example.org/logo.png"
+        }
+      ]
+    }
+  }
+}

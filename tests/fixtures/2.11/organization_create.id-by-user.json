@@ -1,0 +1,27 @@
+{
+  "release": "2.11",
+  "action": "organization_create",
+  "case": "id-by-user",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/organization_create",
+    "body": {
+      "name": "recorded-organization-id-by-user",
+      "id": "c9db377d-3a84-4855-aa3b-d8b7b46e949e"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_create",
+      "error": {
+        "id": [
+          "The input field id was not expected."
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

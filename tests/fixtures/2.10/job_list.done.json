@@ -1,0 +1,23 @@
+{
+  "release": "2.10",
+  "action": "job_list",
+  "case": "done",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/job_list",
+    "body": {
+      "queues": [
+        "default"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=job_list",
+      "success": true,
+      "result": []
+    }
+  }
+}

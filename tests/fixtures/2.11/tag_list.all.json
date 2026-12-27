@@ -1,0 +1,24 @@
+{
+  "release": "2.11",
+  "action": "tag_list",
+  "case": "all",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_list",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=tag_list",
+      "success": true,
+      "result": [
+        "air quality",
+        "seeded",
+        "water quality",
+        "recorded"
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "release": "2.11",
+  "action": "package_collaborator_list_for_user",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_collaborator_list_for_user",
+    "body": {
+      "id": "collaborator",
+      "capacity": "editor"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_collaborator_list_for_user",
+      "success": true,
+      "result": [
+        {
+          "package_id": "51698570-3cfd-49b4-b739-c9c6484efc47",
+          "capacity": "editor",
+          "modified": "2026-12-24T17:41:05.621592"
+        }
+      ]
+    }
+  }
+}

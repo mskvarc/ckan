@@ -1,0 +1,28 @@
+{
+  "release": "2.12",
+  "action": "package_relationships_list",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationships_list",
+    "body": {
+      "id": "seeded-dataset"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_relationships_list",
+      "success": true,
+      "result": [
+        {
+          "subject": "seeded-dataset",
+          "type": "depends_on",
+          "object": "seeded-related-dataset",
+          "comment": "Seeded"
+        }
+      ]
+    }
+  }
+}

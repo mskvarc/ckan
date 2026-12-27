@@ -1,0 +1,42 @@
+{
+  "release": "2.10",
+  "action": "package_list",
+  "case": "unknown-argument",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_list",
+    "body": {
+      "no_such_argument": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_list",
+      "success": true,
+      "result": [
+        "recorded-active",
+        "recorded-chosen-id",
+        "recorded-chosen-id-no-uuid",
+        "recorded-extra-id",
+        "recorded-extra-id-by-editor",
+        "recorded-licensed",
+        "recorded-listless",
+        "recorded-member",
+        "recorded-metadata-modified",
+        "recorded-metadata-modified-by-editor",
+        "recorded-patched",
+        "recorded-pushed",
+        "recorded-related",
+        "recorded-resources",
+        "recorded-revised",
+        "recorded-smallest",
+        "recorded-subject",
+        "recorded-tables",
+        "seeded-dataset",
+        "seeded-related-dataset"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "release": "2.11",
+  "action": "datastore_create",
+  "case": "add-field",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_create",
+    "body": {
+      "resource_id": "c2b2eaec-d13e-4791-9777-0d8ad49b734d",
+      "fields": [
+        {
+          "id": "station",
+          "type": "text"
+        },
+        {
+          "id": "count",
+          "type": "int4"
+        },
+        {
+          "id": "added",
+          "type": "bool"
+        }
+      ],
+      "force": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_create",
+      "success": true,
+      "result": {
+        "delete_fields": false,
+        "resource_id": "c2b2eaec-d13e-4791-9777-0d8ad49b734d",
+        "fields": [
+          {
+            "id": "station",
+            "type": "text"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          },
+          {
+            "id": "added",
+            "type": "bool"
+          }
+        ],
+        "method": "insert"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "release": "2.12",
+  "action": "organization_patch",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_patch",
+    "body": {
+      "id": "recorded-old-organization-shown",
+      "extras": [
+        {
+          "key": "region",
+          "value": "north"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_patch",
+      "success": true,
+      "result": {
+        "id": "8ca90374-2314-4945-b0dd-c6bf905dd197",
+        "name": "recorded-old-organization-shown",
+        "title": null,
+        "type": "organization",
+        "description": null,
+        "image_url": null,
+        "created": null,
+        "is_organization": true,
+        "approval_status": null,
+        "state": "active",
+        "extras": [
+          {
+            "key": "region",
+            "value": "north"
+          }
+        ],
+        "display_name": "recorded-old-organization-shown",
+        "packages": [],
+        "package_count": 0,
+        "groups": [
+          {
+            "id": "3627f785-bfe8-431c-99bf-cfa1bf34aad8",
+            "name": "recorded-old-parent-organization",
+            "title": null,
+            "type": "organization",
+            "description": null,
+            "image_url": null,
+            "created": null,
+            "is_organization": true,
+            "approval_status": null,
+            "state": "active",
+            "capacity": "public",
+            "display_name": "recorded-old-parent-organization",
+            "package_count": 0,
+            "groups": [],
+            "member_count": 1,
+            "image_display_url": null
+          }
+        ],
+        "users": [
+          {
+            "id": "7752bf8f-aab9-4411-b280-d100e71197dc",
+            "name": "org-member",
+            "fullname": "Mona Member",
+            "created": "2026-12-24T17:41:03.387694",
+            "about": "Mona Member is invented.",
+            "last_active": "2026-12-24T17:41:06.722922",
+            "activity_streams_email_notifications": false,
+            "sysadmin": false,
+            "state": "active",
+            "image_url": null,
+            "capacity": "member",
+            "display_name": "Mona Member",
+            "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+            "number_created_packages": 0,
+            "image_display_url": null
+          },
+          {
+            "id": "dbf7eb20-9459-402c-b972-feee95506298",
+            "name": "site-admin",
+            "fullname": null,
+            "created": "2026-12-24T17:40:54.539183",
+            "about": null,
+            "last_active": "2026-12-24T17:41:03.083657",
+            "activity_streams_email_notifications": false,
+            "sysadmin": true,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "number_created_packages": 13,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": null
+      }
+    }
+  }
+}

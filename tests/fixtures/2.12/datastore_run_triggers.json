@@ -1,0 +1,21 @@
+{
+  "release": "2.12",
+  "action": "datastore_run_triggers",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_run_triggers",
+    "body": {
+      "resource_id": "95be7050-fa21-43c1-ae53-60b27829bf9e"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_run_triggers",
+      "success": true,
+      "result": 4
+    }
+  }
+}

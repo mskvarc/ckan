@@ -1,0 +1,39 @@
+{
+  "release": "2.12",
+  "action": "organization_list_for_user",
+  "case": null,
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/organization_list_for_user",
+    "body": {
+      "permission": "create_dataset",
+      "include_dataset_count": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_list_for_user",
+      "success": true,
+      "result": [
+        {
+          "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.777294",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active",
+          "capacity": "editor",
+          "display_name": "Seeded organisation",
+          "package_count": 13,
+          "image_display_url": "https://example.org/logo.png"
+        }
+      ]
+    }
+  }
+}

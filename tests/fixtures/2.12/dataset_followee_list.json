@@ -1,0 +1,180 @@
+{
+  "release": "2.12",
+  "action": "dataset_followee_list",
+  "case": null,
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/dataset_followee_list",
+    "body": {
+      "id": "outsider"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=dataset_followee_list",
+      "success": true,
+      "result": [
+        {
+          "id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+          "name": "seeded-dataset",
+          "title": "Seeded dataset",
+          "version": "1.0",
+          "url": "https://example.org/seeded",
+          "author": "Ada Author",
+          "author_email": "ada.author@example.org",
+          "maintainer": "Mika Maintainer",
+          "maintainer_email": "mika.maintainer@example.org",
+          "notes": "An invented dataset for tests.\n\nIt has a link, a file and a table.",
+          "license_id": "cc-by",
+          "type": "dataset",
+          "owner_org": "bfeb306b-a459-458b-9e0a-4d4369340746",
+          "creator_user_id": "dbf7eb20-9459-402c-b972-feee95506298",
+          "metadata_created": "2026-12-24T17:41:04.165359",
+          "metadata_modified": "2026-12-24T17:41:05.497939",
+          "private": false,
+          "state": "active",
+          "extras": [
+            {
+              "key": "contact",
+              "value": "example.org"
+            },
+            {
+              "key": "frequency",
+              "value": "yearly"
+            }
+          ],
+          "resources": [
+            {
+              "id": "b58beaed-bddb-43ea-97a6-71e9c10ec58e",
+              "package_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+              "url": "https://example.org/data.csv",
+              "format": "CSV",
+              "description": "A file kept elsewhere.",
+              "hash": "",
+              "position": 0,
+              "name": "link",
+              "resource_type": null,
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "size": null,
+              "created": "2026-12-24T17:41:04.855481",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:04.848026",
+              "cache_url": null,
+              "cache_last_updated": null,
+              "url_type": null,
+              "state": "active"
+            },
+            {
+              "id": "0ddb0d6f-a1ad-41d8-b7cc-9d0693937628",
+              "package_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+              "url": "http://localhost:15512/dataset/56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd/resource/0ddb0d6f-a1ad-41d8-b7cc-9d0693937628/download/readings.csv",
+              "format": "CSV",
+              "description": null,
+              "hash": "",
+              "position": 1,
+              "name": "file",
+              "resource_type": null,
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "size": 37,
+              "created": "2026-12-24T17:41:05.029355",
+              "last_modified": "2026-12-24T17:41:05.018910",
+              "metadata_modified": "2026-12-24T17:41:05.024946",
+              "cache_url": null,
+              "cache_last_updated": null,
+              "url_type": "upload",
+              "state": "active"
+            },
+            {
+              "id": "51902edd-55db-44cb-8900-5a2eaa0e8423",
+              "package_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+              "url": "http://localhost:15512/datastore/dump/51902edd-55db-44cb-8900-5a2eaa0e8423",
+              "format": "",
+              "description": null,
+              "hash": "",
+              "position": 2,
+              "name": "table",
+              "resource_type": null,
+              "mimetype": null,
+              "mimetype_inner": null,
+              "size": null,
+              "created": "2026-12-24T17:41:05.291711",
+              "last_modified": "2026-12-24T17:41:05.269132",
+              "metadata_modified": "2026-12-24T17:41:05.493911",
+              "cache_url": null,
+              "cache_last_updated": null,
+              "url_type": "datastore",
+              "state": "active",
+              "datastore_active": true
+            }
+          ],
+          "num_resources": 3,
+          "tags": [
+            {
+              "id": "ca14fb6f-32cc-4710-87bb-42c924882cf4",
+              "name": "seeded",
+              "vocabulary_id": null,
+              "state": "active",
+              "display_name": "seeded"
+            },
+            {
+              "id": "fd4bb369-91d3-4473-a0a7-4e6ee6e6b88c",
+              "name": "water quality",
+              "vocabulary_id": null,
+              "state": "active",
+              "display_name": "water quality"
+            }
+          ],
+          "num_tags": 2,
+          "groups": [
+            {
+              "id": "aca434a1-eb11-4d38-bf56-fb4710a96efb",
+              "name": "seeded-group",
+              "title": "Seeded group",
+              "type": "group",
+              "description": "An invented group for tests.",
+              "image_url": "https://example.org/logo.png",
+              "created": "2026-12-24T17:41:03.926861",
+              "is_organization": false,
+              "approval_status": "approved",
+              "state": "active",
+              "capacity": "public",
+              "display_name": "Seeded group",
+              "member_count": 2,
+              "image_display_url": "https://example.org/logo.png"
+            }
+          ],
+          "organization": {
+            "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+            "name": "seeded-organization",
+            "title": "Seeded organisation",
+            "type": "organization",
+            "description": "An invented organisation for tests.",
+            "image_url": "https://example.org/logo.png",
+            "created": "2026-12-24T17:41:03.777294",
+            "is_organization": true,
+            "approval_status": "approved",
+            "state": "active"
+          },
+          "relationships_as_subject": [
+            {
+              "id": "36798a26-f8e4-4cd0-8a80-f87b0c647d45",
+              "subject_package_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+              "object_package_id": "7fe22183-1503-4b1c-8928-85d5c54cbad7",
+              "type": "depends_on",
+              "comment": "Seeded",
+              "state": "active"
+            }
+          ],
+          "relationships_as_object": [],
+          "isopen": true,
+          "license_url": "http://www.opendefinition.org/licenses/cc-by",
+          "license_title": "Creative Commons Attribution"
+        }
+      ]
+    }
+  }
+}

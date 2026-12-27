@@ -1,0 +1,24 @@
+{
+  "release": "2.12",
+  "action": "config_option_update",
+  "case": "homepage-style",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/config_option_update",
+    "body": {
+      "ckan.homepage_style": "1"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=config_option_update",
+      "error": {
+        "message": "Configuration option(s) 'ckan.homepage_style' can not be updated",
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

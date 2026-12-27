@@ -1,0 +1,25 @@
+{
+  "release": "2.10",
+  "action": "bulk_update_public",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/bulk_update_public",
+    "body": {
+      "org_id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+      "datasets": [
+        "8a43e6c2-9b65-4df9-aa0b-e29462f6b463",
+        "0ed03f97-f3b2-4469-8f41-52a24df70e38"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=bulk_update_public",
+      "success": true,
+      "result": null
+    }
+  }
+}

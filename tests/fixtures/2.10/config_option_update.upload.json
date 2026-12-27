@@ -1,0 +1,30 @@
+{
+  "release": "2.10",
+  "action": "config_option_update",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/config_option_update",
+    "form": {
+      "logo_upload": {
+        "filename": "logo.png",
+        "media_type": "image/png",
+        "content": "PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015Ä"
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=config_option_update",
+      "error": {
+        "logo_upload": [
+          "No uploads allowed for object type admin"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

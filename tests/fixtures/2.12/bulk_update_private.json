@@ -1,0 +1,25 @@
+{
+  "release": "2.12",
+  "action": "bulk_update_private",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/bulk_update_private",
+    "body": {
+      "org_id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+      "datasets": [
+        "44712c63-2545-41b2-8b15-7ea2223b3481",
+        "4649dc95-4070-4fb8-8f46-59232c34163d"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=bulk_update_private",
+      "success": true,
+      "result": null
+    }
+  }
+}

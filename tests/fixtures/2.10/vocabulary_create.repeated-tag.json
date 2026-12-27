@@ -1,0 +1,32 @@
+{
+  "release": "2.10",
+  "action": "vocabulary_create",
+  "case": "repeated-tag",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_create",
+    "body": {
+      "name": "recorded-vocabulary-repeated",
+      "tags": [
+        {
+          "name": "one"
+        },
+        {
+          "name": "one"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 500,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=vocabulary_create",
+      "error": {
+        "__type": "Internal Server Error",
+        "message": "Internal Server Error"
+      },
+      "success": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "release": "2.10",
+  "action": "site_read",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/site_read",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=site_read",
+      "success": true,
+      "result": true
+    }
+  }
+}

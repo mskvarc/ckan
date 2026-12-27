@@ -1,0 +1,28 @@
+{
+  "release": "2.12",
+  "action": "package_collaborator_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_collaborator_create",
+    "body": {
+      "id": "seeded-dataset",
+      "user_id": "outsider",
+      "capacity": "member"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_collaborator_create",
+      "success": true,
+      "result": {
+        "package_id": "56d5c8fa-b0b7-4e47-89b9-397ec4f46fdd",
+        "user_id": "91d870e0-a087-4384-869e-5523ed534c51",
+        "capacity": "member",
+        "modified": "2026-12-24T17:41:28.094858"
+      }
+    }
+  }
+}

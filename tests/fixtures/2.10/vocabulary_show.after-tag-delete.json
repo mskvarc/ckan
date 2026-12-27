@@ -1,0 +1,25 @@
+{
+  "release": "2.10",
+  "action": "vocabulary_show",
+  "case": "after-tag-delete",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_show",
+    "body": {
+      "id": "d763d9b5-2e58-4bdf-8da6-af586e7e38be"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=vocabulary_show",
+      "success": true,
+      "result": {
+        "id": "d763d9b5-2e58-4bdf-8da6-af586e7e38be",
+        "name": "recorded-vocabulary-in-use",
+        "tags": []
+      }
+    }
+  }
+}

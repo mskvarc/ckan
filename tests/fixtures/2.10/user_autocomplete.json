@@ -1,0 +1,38 @@
+{
+  "release": "2.10",
+  "action": "user_autocomplete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_autocomplete",
+    "body": {
+      "q": "org",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=user_autocomplete",
+      "success": true,
+      "result": [
+        {
+          "id": "ba042f20-27ff-4be2-bb7d-ac796f698f39",
+          "name": "org-member",
+          "fullname": "Mona Member"
+        },
+        {
+          "id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+          "name": "org-editor",
+          "fullname": "Edgar Editor"
+        },
+        {
+          "id": "5ccdabbb-0f2c-4d2f-91f8-b24e7759f844",
+          "name": "org-admin",
+          "fullname": "Olga Admin"
+        }
+      ]
+    }
+  }
+}

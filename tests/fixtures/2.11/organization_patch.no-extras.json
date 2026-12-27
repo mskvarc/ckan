@@ -1,0 +1,103 @@
+{
+  "release": "2.11",
+  "action": "organization_patch",
+  "case": "no-extras",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_patch",
+    "body": {
+      "id": "9ec5a6b1-3fc5-4fc8-a883-fd7062ef0b03",
+      "extras": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_patch",
+      "success": true,
+      "result": {
+        "id": "9ec5a6b1-3fc5-4fc8-a883-fd7062ef0b03",
+        "name": "recorded-organization-lists",
+        "title": "Recorded",
+        "type": "organization",
+        "description": "",
+        "image_url": "",
+        "created": "2026-12-24T17:41:21.960612",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active",
+        "display_name": "Recorded",
+        "extras": [
+          {
+            "id": "37341936-9217-496b-84b1-9cfbc868cf4c",
+            "group_id": "9ec5a6b1-3fc5-4fc8-a883-fd7062ef0b03",
+            "key": "region",
+            "value": "south",
+            "state": "active"
+          }
+        ],
+        "packages": [],
+        "package_count": 0,
+        "tags": [],
+        "groups": [
+          {
+            "id": "974910a2-6f38-4a6e-a8a3-a015ffbe3c10",
+            "name": "seeded-parent-organization",
+            "title": "Seeded parent organisation",
+            "type": "organization",
+            "description": "",
+            "image_url": "",
+            "created": "2026-12-24T17:41:03.009680",
+            "is_organization": true,
+            "approval_status": "approved",
+            "state": "active",
+            "capacity": "public",
+            "display_name": "Seeded parent organisation",
+            "package_count": 1,
+            "groups": [],
+            "member_count": 1,
+            "image_display_url": ""
+          }
+        ],
+        "users": [
+          {
+            "id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+            "name": "org-editor",
+            "fullname": "Edgar Editor",
+            "created": "2026-12-24T17:41:02.627171",
+            "about": "Edgar Editor is invented.",
+            "last_active": "2026-12-24T17:41:07.188198",
+            "activity_streams_email_notifications": false,
+            "sysadmin": false,
+            "state": "active",
+            "image_url": null,
+            "capacity": "editor",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "number_created_packages": 3,
+            "image_display_url": null
+          },
+          {
+            "id": "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+            "name": "site-admin",
+            "fullname": null,
+            "created": "2026-12-24T17:40:49.263460",
+            "about": null,
+            "last_active": "2026-12-24T17:41:02.458169",
+            "activity_streams_email_notifications": false,
+            "sysadmin": true,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "number_created_packages": 11,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "release": "2.11",
+  "action": "group_patch",
+  "case": "clear-upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_patch",
+    "body": {
+      "id": "ef6c88b0-14b2-4ac4-a3f3-4f9ca2eddac7",
+      "clear_upload": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=group_patch",
+      "success": true,
+      "result": {
+        "id": "ef6c88b0-14b2-4ac4-a3f3-4f9ca2eddac7",
+        "name": "recorded-group-image",
+        "title": "",
+        "type": "group",
+        "description": "",
+        "image_url": "2026-12-24-174120.209607logo.png",
+        "created": "2026-12-24T17:41:20.095799",
+        "is_organization": false,
+        "approval_status": "approved",
+        "state": "active",
+        "display_name": "recorded-group-image",
+        "extras": [],
+        "packages": [],
+        "package_count": 0,
+        "tags": [],
+        "groups": [],
+        "users": [],
+        "image_display_url": "http://localhost:15511/uploads/group/2026-12-24-174120.209607logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "release": "2.11",
+  "action": null,
+  "case": "array",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_show",
+    "content_type": "application/json",
+    "text": "[]"
+  },
+  "response": {
+    "status": 400,
+    "content_type": "application/json;charset=utf-8",
+    "body": "Bad request - JSON Error: Request data JSON decoded to [] but it needs to be a dictionary."
+  }
+}

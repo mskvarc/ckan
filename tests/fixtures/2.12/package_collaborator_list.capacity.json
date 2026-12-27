@@ -1,0 +1,22 @@
+{
+  "release": "2.12",
+  "action": "package_collaborator_list",
+  "case": "capacity",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_collaborator_list",
+    "body": {
+      "id": "seeded-dataset",
+      "capacity": "member"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_collaborator_list",
+      "success": true,
+      "result": []
+    }
+  }
+}

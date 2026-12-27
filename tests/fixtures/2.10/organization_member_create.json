@@ -1,0 +1,30 @@
+{
+  "release": "2.10",
+  "action": "organization_member_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_member_create",
+    "body": {
+      "id": "ca4a197c-e560-4406-9079-3e4b5614761f",
+      "username": "org-member",
+      "role": "member"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=organization_member_create",
+      "success": true,
+      "result": {
+        "id": "7f386030-ebd4-4433-ae61-f53cd34c447d",
+        "table_name": "user",
+        "table_id": "ba042f20-27ff-4be2-bb7d-ac796f698f39",
+        "capacity": "member",
+        "group_id": "ca4a197c-e560-4406-9079-3e4b5614761f",
+        "state": "active"
+      }
+    }
+  }
+}

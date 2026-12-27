@@ -1,0 +1,62 @@
+{
+  "release": "2.10",
+  "action": "package_show",
+  "case": "after-bulk-update-public",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_show",
+    "body": {
+      "id": "8a43e6c2-9b65-4df9-aa0b-e29462f6b463"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_show",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+        "id": "8a43e6c2-9b65-4df9-aa0b-e29462f6b463",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:13.279729",
+        "metadata_modified": "2026-12-24T17:41:13.279733",
+        "name": "recorded-bulk-1",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.529706",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+        "private": false,
+        "state": "active",
+        "title": "recorded-bulk-1",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "resources": [],
+        "tags": [],
+        "extras": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

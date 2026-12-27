@@ -1,0 +1,82 @@
+{
+  "release": "2.12",
+  "action": "organization_patch",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_patch",
+    "body": {
+      "id": "77010f16-05d2-49d0-b769-b5e7a8d8e33f",
+      "description": "Patched."
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_patch",
+      "success": true,
+      "result": {
+        "id": "77010f16-05d2-49d0-b769-b5e7a8d8e33f",
+        "name": "recorded-organization",
+        "title": "Updated",
+        "type": "organization",
+        "description": "Patched.",
+        "image_url": "https://example.org/logo.png",
+        "created": "2026-12-24T17:41:19.780491",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active",
+        "extras": [
+          {
+            "key": "region",
+            "value": "south"
+          }
+        ],
+        "display_name": "Updated",
+        "packages": [],
+        "package_count": 0,
+        "groups": [
+          {
+            "id": "e2b81e48-b305-4bab-b9bc-6922bbd79833",
+            "name": "seeded-parent-organization",
+            "title": "Seeded parent organisation",
+            "type": "organization",
+            "description": "",
+            "image_url": "",
+            "created": "2026-12-24T17:41:03.658841",
+            "is_organization": true,
+            "approval_status": "approved",
+            "state": "active",
+            "capacity": "public",
+            "display_name": "Seeded parent organisation",
+            "package_count": 0,
+            "groups": [],
+            "member_count": 1,
+            "image_display_url": ""
+          }
+        ],
+        "users": [
+          {
+            "id": "52e0b3a1-fa6f-45ec-9c41-7abf253ea5f1",
+            "name": "org-editor",
+            "fullname": "Edgar Editor",
+            "created": "2026-12-24T17:41:03.288159",
+            "about": "Edgar Editor is invented.",
+            "last_active": "2026-12-24T17:41:07.069772",
+            "activity_streams_email_notifications": false,
+            "sysadmin": false,
+            "state": "active",
+            "image_url": null,
+            "capacity": "editor",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "number_created_packages": 2,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": "https://example.org/logo.png"
+      }
+    }
+  }
+}

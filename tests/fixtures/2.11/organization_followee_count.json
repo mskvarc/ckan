@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "organization_followee_count",
+  "case": null,
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/organization_followee_count",
+    "body": {
+      "id": "outsider"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_followee_count",
+      "success": true,
+      "result": 1
+    }
+  }
+}

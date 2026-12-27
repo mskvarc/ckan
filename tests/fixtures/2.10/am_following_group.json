@@ -1,0 +1,21 @@
+{
+  "release": "2.10",
+  "action": "am_following_group",
+  "case": null,
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/am_following_group",
+    "body": {
+      "id": "seeded-parent-group"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=am_following_group",
+      "success": true,
+      "result": false
+    }
+  }
+}

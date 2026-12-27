@@ -1,0 +1,36 @@
+{
+  "release": "2.10",
+  "action": "datastore_search",
+  "case": "list-of-filters",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "b2f9a417-35ab-4154-8cb6-70d0689c8768",
+      "filters": [
+        {
+          "station": "North"
+        },
+        {
+          "count": {
+            "gt": 3
+          }
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_search",
+      "error": {
+        "__junk": [
+          "The input field [('filters', 0, 'station'), ('filters', 1, 'count')] was not expected."
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

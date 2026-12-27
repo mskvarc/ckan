@@ -1,0 +1,25 @@
+{
+  "release": "2.11",
+  "action": "vocabulary_show",
+  "case": "after-patch-of-tagged",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_show",
+    "body": {
+      "id": "98aafa2e-5e19-4f1c-acb2-1ae7a79f8b43"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=vocabulary_show",
+      "success": true,
+      "result": {
+        "id": "98aafa2e-5e19-4f1c-acb2-1ae7a79f8b43",
+        "name": "recorded-vocabulary-in-use",
+        "tags": []
+      }
+    }
+  }
+}

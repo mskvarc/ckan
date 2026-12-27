@@ -1,0 +1,41 @@
+{
+  "release": "2.10",
+  "action": "package_autocomplete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_autocomplete",
+    "body": {
+      "q": "seeded",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_autocomplete",
+      "success": true,
+      "result": [
+        {
+          "name": "seeded-dataset",
+          "title": "Seeded dataset",
+          "match_field": "name",
+          "match_displayed": "seeded-dataset"
+        },
+        {
+          "name": "seeded-related-dataset",
+          "title": "seeded-related-dataset",
+          "match_field": "name",
+          "match_displayed": "seeded-related-dataset"
+        },
+        {
+          "name": "seeded-private-dataset",
+          "title": "seeded-private-dataset",
+          "match_field": "name",
+          "match_displayed": "seeded-private-dataset"
+        }
+      ]
+    }
+  }
+}

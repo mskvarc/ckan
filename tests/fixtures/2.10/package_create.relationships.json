@@ -1,0 +1,78 @@
+{
+  "release": "2.10",
+  "action": "package_create",
+  "case": "relationships",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "name": "recorded-related",
+      "owner_org": "seeded-organization",
+      "relationships_as_subject": [
+        {
+          "object": "seeded-dataset",
+          "type": "links_to"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_create",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+        "id": "2f92a5e7-2ed0-472b-a583-6dacd280f46d",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:15.179511",
+        "metadata_modified": "2026-12-24T17:41:15.179517",
+        "name": "recorded-related",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.529706",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+        "private": false,
+        "state": "active",
+        "title": "recorded-related",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "relationships_as_subject": [
+          {
+            "__extras": {
+              "subject_package_id": "2f92a5e7-2ed0-472b-a583-6dacd280f46d",
+              "object_package_id": null
+            },
+            "id": "938b4c16-35c0-4336-a9b4-4f7dc33e895b",
+            "type": "links_to"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "extras": [],
+        "groups": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

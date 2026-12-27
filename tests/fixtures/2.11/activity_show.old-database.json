@@ -1,0 +1,31 @@
+{
+  "release": "2.11",
+  "action": "activity_show",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/activity_show",
+    "body": {
+      "id": "45b03731-a4cc-45bf-b7df-040475d4b8a6"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=activity_show",
+      "success": true,
+      "result": {
+        "id": "45b03731-a4cc-45bf-b7df-040475d4b8a6",
+        "timestamp": null,
+        "user_id": null,
+        "object_id": null,
+        "activity_type": null,
+        "data": {},
+        "permission_labels": [
+          "public"
+        ]
+      }
+    }
+  }
+}

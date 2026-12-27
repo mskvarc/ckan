@@ -1,0 +1,57 @@
+name: Release Difference
+description: Report an action, argument or answer of a CKAN release that the crate doesn't expect.
+labels: ["bug", "release"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [documentation](https://docs.rs/ckan) of each operation names the differences we already know.
+
+        A plugin can change any action of a site. If the site has plugins that don't ship with CKAN, tell us which.
+  - type: input
+    id: release
+    attributes:
+      label: CKAN release
+      description: The exact version, from `status_show` or from whoever runs the site.
+      placeholder: "2.11.8"
+    validations:
+      required: true
+  - type: input
+    id: action
+    attributes:
+      label: Action
+      placeholder: package_search
+    validations:
+      required: true
+  - type: textarea
+    id: exchange
+    attributes:
+      label: Request and answer
+      description: The arguments you sent, and the status and body that came back. Remove tokens and private data first.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What the crate does
+      description: Your code, and the output or error that shows the difference.
+      render: rust
+    validations:
+      required: true
+  - type: textarea
+    id: plugins
+    attributes:
+      label: Plugins
+      description: The `extensions` that `status_show` returns.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true
+        - label: I removed credentials, tokens and private data from the report.
+          required: true

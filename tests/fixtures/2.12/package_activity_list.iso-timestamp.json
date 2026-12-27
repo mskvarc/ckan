@@ -1,0 +1,27 @@
+{
+  "release": "2.12",
+  "action": "package_activity_list",
+  "case": "iso-timestamp",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_activity_list",
+    "body": {
+      "id": "922d6083-daf5-49a9-8eb0-98144977e28e",
+      "after": "2026-12-24T17:41:53.817699"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_activity_list",
+      "error": {
+        "after": [
+          "Must be a float timestamp"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

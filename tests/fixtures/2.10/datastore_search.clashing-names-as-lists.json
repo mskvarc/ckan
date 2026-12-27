@@ -1,0 +1,55 @@
+{
+  "release": "2.10",
+  "action": "datastore_search",
+  "case": "clashing-names-as-lists",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "44099f7f-b737-4682-bbfc-bd872fcf7167",
+      "records_format": "lists"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "include_total": true,
+        "limit": 100,
+        "records_format": "lists",
+        "resource_id": "44099f7f-b737-4682-bbfc-bd872fcf7167",
+        "total_estimation_threshold": null,
+        "records": [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "fields": [
+          {
+            "id": "_id",
+            "type": "int"
+          },
+          {
+            "id": "j",
+            "type": "int4"
+          },
+          {
+            "id": "select_cols",
+            "type": "int4"
+          }
+        ],
+        "_links": {
+          "start": "/api/3/action/datastore_search",
+          "next": "/api/3/action/datastore_search?offset=100"
+        },
+        "total": 1,
+        "total_was_estimated": false
+      }
+    }
+  }
+}

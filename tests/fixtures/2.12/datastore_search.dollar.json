@@ -1,0 +1,29 @@
+{
+  "release": "2.12",
+  "action": "datastore_search",
+  "case": "dollar",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "42cf3edd-9c90-4a8b-a48e-f090796ec1d1",
+      "filters": {
+        "$price": 1.5
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_search",
+      "error": {
+        "filters": [
+          "Unknown operators (must be one of $or, $and): $price"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

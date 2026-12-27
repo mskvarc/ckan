@@ -1,0 +1,21 @@
+{
+  "release": "2.12",
+  "action": "help_show",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/help_show",
+    "body": {
+      "name": "status_show"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=help_show",
+      "success": true,
+      "result": "Return a dictionary with information about the site's configuration.\n\n:rtype: dictionary\n\n"
+    }
+  }
+}

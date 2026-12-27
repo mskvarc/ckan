@@ -1,0 +1,31 @@
+{
+  "release": "2.12",
+  "action": "resource_patch",
+  "case": "replaced-upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_patch",
+    "form": {
+      "id": "9622c087-f838-4fc3-81c9-2a07853b3853",
+      "upload": {
+        "filename": "recorded.csv",
+        "media_type": "text/csv",
+        "content": "station,reading\nNorth,1.5\n"
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=resource_patch",
+      "error": {
+        "upload": [
+          "File 962/2c0/87-f838-4fc3-81c9-2a07853b3853 already exists inside storage resources"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

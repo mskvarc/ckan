@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "followee_count",
+  "case": "several-by-id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/followee_count",
+    "body": {
+      "id": "eb656c9c-0ef9-405b-bf1d-03fb2fb610c7"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=followee_count",
+      "success": true,
+      "result": 3
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "release": "2.12",
+  "action": "datastore_function_create",
+  "case": "argmode",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_function_create",
+    "body": {
+      "name": "recorded_function",
+      "arguments": [
+        {
+          "argname": "given",
+          "argtype": "int4"
+        },
+        {
+          "argname": "doubled",
+          "argtype": "int4",
+          "argmode": "out"
+        }
+      ],
+      "rettype": "int4",
+      "definition": "BEGIN doubled := given * 2; END;"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_function_create",
+      "success": true,
+      "result": null
+    }
+  }
+}

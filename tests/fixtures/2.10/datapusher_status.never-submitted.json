@@ -1,0 +1,24 @@
+{
+  "release": "2.10",
+  "action": "datapusher_status",
+  "case": "never-submitted",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datapusher_status",
+    "body": {
+      "resource_id": "a176d1fe-1423-4fe6-921a-458f71cb776a"
+    }
+  },
+  "response": {
+    "status": 404,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datapusher_status",
+      "error": {
+        "__type": "Not Found Error",
+        "message": "Not found"
+      },
+      "success": false
+    }
+  }
+}

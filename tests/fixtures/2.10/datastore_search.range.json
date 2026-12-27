@@ -1,0 +1,48 @@
+{
+  "release": "2.10",
+  "action": "datastore_search",
+  "case": "range",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "b2f9a417-35ab-4154-8cb6-70d0689c8768",
+      "filters": {
+        "count": {
+          "gte": 2,
+          "lt": 4
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_search",
+      "error": {
+        "query": [
+          "Invalid query"
+        ],
+        "info": {
+          "statement": [
+            "\n            SELECT array_to_json(array_agg(j))::text FROM (\n                SELECT  \"_id\" as \"_id\", \"station\" as \"station\", \"reading\" as \"reading\", \"count\" as \"count\", to_char(\"measured\", 'YYYY-MM-DD\"T\"HH24:MI:SS') as \"measured\", coalesce((\"details\").json,'null') as \"details\", coalesce(array_to_json(\"labels\"),'null') as \"labels\"\n                FROM (\n                    SELECT * FROM \"b2f9a417-35ab-4154-8cb6-70d0689c8768\" \n                    WHERE (\"count\" = %s) ORDER BY _id LIMIT 100 OFFSET 0\n                ) as z\n            ) AS j"
+          ],
+          "params": [
+            [
+              {
+                "gte": 2,
+                "lt": 4
+              }
+            ]
+          ],
+          "orig": [
+            "can't adapt type 'dict'"
+          ]
+        },
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "release": "2.11",
+  "action": "datastore_records_delete",
+  "case": "include-deleted-records",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_records_delete",
+    "body": {
+      "resource_id": "312d0932-0d3a-4c9a-b5bd-37f3f5b7563b",
+      "filters": {
+        "station": "South"
+      },
+      "include_deleted_records": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_records_delete",
+      "success": true,
+      "result": {
+        "resource_id": "312d0932-0d3a-4c9a-b5bd-37f3f5b7563b",
+        "filters": {
+          "station": "South"
+        }
+      }
+    }
+  }
+}

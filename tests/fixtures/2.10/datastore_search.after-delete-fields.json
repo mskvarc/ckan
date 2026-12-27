@@ -1,0 +1,57 @@
+{
+  "release": "2.10",
+  "action": "datastore_search",
+  "case": "after-delete-fields",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "482734bc-8b08-44c0-bb9d-c932e493b7b7",
+      "limit": 0
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "include_total": true,
+        "limit": 0,
+        "records_format": "objects",
+        "resource_id": "482734bc-8b08-44c0-bb9d-c932e493b7b7",
+        "total_estimation_threshold": null,
+        "records": [],
+        "fields": [
+          {
+            "id": "_id",
+            "type": "int"
+          },
+          {
+            "id": "station",
+            "type": "text",
+            "info": {
+              "label": "Station",
+              "notes": "Its name"
+            }
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          },
+          {
+            "id": "added",
+            "type": "bool"
+          }
+        ],
+        "_links": {
+          "start": "/api/3/action/datastore_search",
+          "next": "/api/3/action/datastore_search?offset=0"
+        },
+        "total": 5,
+        "total_was_estimated": false
+      }
+    }
+  }
+}

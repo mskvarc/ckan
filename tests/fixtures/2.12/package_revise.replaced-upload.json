@@ -1,0 +1,31 @@
+{
+  "release": "2.12",
+  "action": "package_revise",
+  "case": "replaced-upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_revise",
+    "form": {
+      "match__id": "cd870cd1-166a-417c-839f-dc54cad4adc2",
+      "update__resources__-1__upload": {
+        "filename": "third.csv",
+        "media_type": "text/csv",
+        "content": "a,b\n1,2\n"
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_revise",
+      "error": {
+        "upload": [
+          "File e53/cc6/ea-c3e9-44e5-a174-139172108a6d already exists inside storage resources"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

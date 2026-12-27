@@ -1,0 +1,21 @@
+{
+  "release": "2.12",
+  "action": "organization_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_delete",
+    "body": {
+      "id": "77010f16-05d2-49d0-b769-b5e7a8d8e33f"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_delete",
+      "success": true,
+      "result": null
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "release": "2.11",
+  "action": "term_translation_update_many",
+  "case": "refused",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/term_translation_update_many",
+    "body": {
+      "data": [
+        {
+          "term": "earth",
+          "term_translation": "Erde",
+          "lang_code": "de"
+        },
+        {
+          "term": "fire",
+          "term_translation": "",
+          "lang_code": "de"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=term_translation_update_many",
+      "error": {
+        "term_translation": [
+          "Missing value"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

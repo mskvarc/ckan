@@ -1,0 +1,25 @@
+{
+  "release": "2.10",
+  "action": "job_clear",
+  "case": "unknown-queue",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/job_clear",
+    "body": {
+      "queues": [
+        "no-such-queue"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=job_clear",
+      "success": true,
+      "result": [
+        "no-such-queue"
+      ]
+    }
+  }
+}

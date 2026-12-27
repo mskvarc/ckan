@@ -1,0 +1,30 @@
+{
+  "release": "2.12",
+  "action": "user_list",
+  "case": "names",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_list",
+    "body": {
+      "all_fields": false,
+      "include_site_user": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=user_list",
+      "success": true,
+      "result": [
+        "collaborator",
+        "org-editor",
+        "org-member",
+        "org-admin",
+        "outsider",
+        "site-2-12",
+        "site-admin"
+      ]
+    }
+  }
+}

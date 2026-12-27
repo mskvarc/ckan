@@ -1,0 +1,37 @@
+{
+  "release": "2.10",
+  "action": "group_list_authz",
+  "case": "member",
+  "user": "org-member",
+  "request": {
+    "path": "/api/3/action/group_list_authz",
+    "body": {
+      "am_member": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=group_list_authz",
+      "success": true,
+      "result": [
+        {
+          "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+          "name": "seeded-group",
+          "title": "Seeded group",
+          "type": "group",
+          "description": "An invented group for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.705050",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "Seeded group",
+          "package_count": 3,
+          "image_display_url": "https://example.org/logo.png"
+        }
+      ]
+    }
+  }
+}

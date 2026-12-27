@@ -1,0 +1,25 @@
+{
+  "release": "2.12",
+  "action": "activity_delete",
+  "case": "keep",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/activity_delete",
+    "body": {
+      "start_date": "1970-01-01T00:00:00",
+      "end_date": "9999-12-31T00:00:00",
+      "keep": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=activity_delete",
+      "success": true,
+      "result": {
+        "message": "No activities found matching the specified criteria."
+      }
+    }
+  }
+}

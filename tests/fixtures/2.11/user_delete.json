@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "user_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_delete",
+    "body": {
+      "id": "a721b300-fd9b-4161-b508-50199a779995"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=user_delete",
+      "success": true,
+      "result": null
+    }
+  }
+}

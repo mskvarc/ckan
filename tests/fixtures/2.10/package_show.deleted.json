@@ -1,0 +1,83 @@
+{
+  "release": "2.10",
+  "action": "package_show",
+  "case": "deleted",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_show",
+    "body": {
+      "id": "9e44a698-a9a6-4d7a-afa0-1d000c5657b8"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_show",
+      "success": true,
+      "result": {
+        "author": "Ada Author",
+        "author_email": "ada.author@example.org",
+        "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+        "id": "9e44a698-a9a6-4d7a-afa0-1d000c5657b8",
+        "isopen": true,
+        "license_id": "cc-by",
+        "license_title": "Creative Commons Attribution",
+        "license_url": "http://www.opendefinition.org/licenses/cc-by",
+        "maintainer": "Mika Maintainer",
+        "maintainer_email": "mika.maintainer@example.org",
+        "metadata_created": "2026-12-24T17:41:06.922015",
+        "metadata_modified": "2026-12-24T17:41:07.999189",
+        "name": "recorded-dataset",
+        "notes": "An invented dataset.",
+        "num_resources": 0,
+        "num_tags": 2,
+        "organization": {
+          "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.529706",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+        "private": false,
+        "state": "deleted",
+        "title": "Updated title",
+        "type": "dataset",
+        "url": "https://example.org/dataset",
+        "version": "1.0",
+        "extras": [
+          {
+            "key": "frequency",
+            "value": "monthly"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "air quality",
+            "id": "0ae1b534-dbb2-4ff3-9392-fe94198956e1",
+            "name": "air quality",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "recorded",
+            "id": "cde286b6-670a-42b1-a791-5bcc4b5f3533",
+            "name": "recorded",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

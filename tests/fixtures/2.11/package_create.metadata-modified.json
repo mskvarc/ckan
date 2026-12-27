@@ -1,0 +1,64 @@
+{
+  "release": "2.11",
+  "action": "package_create",
+  "case": "metadata-modified",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "name": "recorded-metadata-modified",
+      "owner_org": "seeded-organization",
+      "metadata_modified": "2020-01-01T00:00:00"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_create",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+        "id": "f040d4f0-4d7c-4bb6-8ad5-2fbd4ab3fae6",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:10.537436",
+        "metadata_modified": "2026-12-24T17:41:10.537441",
+        "name": "recorded-metadata-modified",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.130887",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+        "private": false,
+        "state": "active",
+        "title": "recorded-metadata-modified",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "resources": [],
+        "tags": [],
+        "extras": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

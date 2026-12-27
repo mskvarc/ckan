@@ -1,0 +1,46 @@
+{
+  "release": "2.11",
+  "action": "organization_update",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_update",
+    "form": {
+      "id": "bae843bf-4fcd-4701-a416-e2e8b84a5a41",
+      "name": "recorded-organization-image",
+      "image_upload": {
+        "filename": "logo.png",
+        "media_type": "image/png",
+        "content": "PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015Ä"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_update",
+      "success": true,
+      "result": {
+        "id": "bae843bf-4fcd-4701-a416-e2e8b84a5a41",
+        "name": "recorded-organization-image",
+        "title": "",
+        "type": "organization",
+        "description": "",
+        "image_url": "2026-12-24-174122.339858logo.png",
+        "created": "2026-12-24T17:41:22.292186",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active",
+        "display_name": "recorded-organization-image",
+        "extras": [],
+        "packages": [],
+        "package_count": 0,
+        "tags": [],
+        "groups": [],
+        "users": [],
+        "image_display_url": "http://localhost:15511/uploads/group/2026-12-24-174122.339858logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+name: Bug Report
+description: Report a panic, a wrong result, a compile error, or an answer the crate reads incorrectly.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search the existing issues first, in case somebody has already reported this.
+
+        Don't use this form for a security vulnerability. Report it privately, as the [security policy](https://github.com/mskvarc/ckan/security/policy) describes.
+
+        If a CKAN release answers differently from what the crate expects, use the Release Difference form.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: What went wrong, with the exact error, panic message or compiler output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: The smallest program that shows the problem, with the HTTP exchange it reads. Remove credentials and private data first.
+      render: rust
+    validations:
+      required: true
+  - type: textarea
+    id: dependency
+    attributes:
+      label: Dependency line
+      description: The `ckan` line from your `Cargo.toml`, so we can see the version and the features you enabled.
+      placeholder: 'ckan = "1.0.0"'
+      render: toml
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: CKAN release and plugins
+      description: The `ckan_version` and `extensions` that `status_show` returns. Some sites hide the version.
+      placeholder: 2.11.8, with datastore and activity
+    validations:
+      required: true
+  - type: input
+    id: rustc
+    attributes:
+      label: Rust version
+      description: The output of `rustc --version`.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: Your operating system and target, if the problem depends on them. TLS and proxy problems often do.
+      placeholder: x86_64-unknown-linux-gnu
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: "This is not a security vulnerability. I know to report one privately, as the [security policy](https://github.com/mskvarc/ckan/security/policy) describes."
+          required: true
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true
+        - label: I removed credentials, tokens and private data from the report.
+          required: true

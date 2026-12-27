@@ -1,0 +1,59 @@
+{
+  "release": "2.10",
+  "action": "group_create",
+  "case": "id-by-user",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/group_create",
+    "body": {
+      "name": "recorded-group-id-by-user",
+      "id": "41c4147d-6106-4a08-9847-331bddc77e01"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=group_create",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:20.447714",
+        "description": "",
+        "display_name": "recorded-group-id-by-user",
+        "id": "41c4147d-6106-4a08-9847-331bddc77e01",
+        "image_display_url": "",
+        "image_url": "",
+        "is_organization": false,
+        "name": "recorded-group-id-by-user",
+        "num_followers": 0,
+        "package_count": 0,
+        "state": "active",
+        "title": "",
+        "type": "group",
+        "users": [
+          {
+            "about": "Edgar Editor is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:41:03.000466",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "fullname": "Edgar Editor",
+            "id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:07.135675",
+            "name": "org-editor",
+            "number_created_packages": 3,
+            "state": "active",
+            "sysadmin": false
+          }
+        ],
+        "extras": [],
+        "tags": [],
+        "groups": []
+      }
+    }
+  }
+}

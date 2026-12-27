@@ -1,0 +1,23 @@
+{
+  "release": "2.10",
+  "action": "config_option_update",
+  "case": "homepage-style",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/config_option_update",
+    "body": {
+      "ckan.homepage_style": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=config_option_update",
+      "success": true,
+      "result": {
+        "ckan.homepage_style": 1
+      }
+    }
+  }
+}

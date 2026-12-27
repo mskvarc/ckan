@@ -1,0 +1,106 @@
+{
+  "release": "2.10",
+  "action": "package_revise",
+  "case": "flattened",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_revise",
+    "body": {
+      "match__id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+      "update__resources__cd217dc3__description": "Changed by its id",
+      "update__resources__extend": [
+        {
+          "name": "third",
+          "url": "https://example.org/third.csv"
+        }
+      ],
+      "include": [
+        "+package__id",
+        "+package__resources",
+        "-package__*"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_revise",
+      "success": true,
+      "result": {
+        "package": {
+          "id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+          "resources": [
+            {
+              "cache_last_updated": null,
+              "cache_url": null,
+              "created": "2026-12-24T17:41:08.159477",
+              "datastore_active": false,
+              "description": "Changed by its id",
+              "format": "CSV",
+              "hash": "",
+              "id": "cd217dc3-8451-4288-af59-396d5ea359c1",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:08.717592",
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "name": "first",
+              "package_id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+              "position": 0,
+              "resource_type": null,
+              "size": 12,
+              "state": "active",
+              "url": "https://example.org/first.csv",
+              "url_type": null
+            },
+            {
+              "cache_last_updated": null,
+              "cache_url": null,
+              "created": "2026-12-24T17:41:08.159480",
+              "datastore_active": false,
+              "description": null,
+              "format": "JSON",
+              "hash": "",
+              "id": "c4cea698-a695-4bff-bee7-b7c4614ddae8",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:08.408860",
+              "mimetype": null,
+              "mimetype_inner": null,
+              "name": "second",
+              "package_id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+              "portal_field": "kept",
+              "position": 1,
+              "resource_type": null,
+              "size": null,
+              "state": "active",
+              "url": "https://example.org/second.json",
+              "url_type": null
+            },
+            {
+              "cache_last_updated": null,
+              "cache_url": null,
+              "created": "2026-12-24T17:41:08.723941",
+              "datastore_active": false,
+              "description": null,
+              "format": "CSV",
+              "hash": "",
+              "id": "2f7e5243-af06-47a5-bb57-32c38a8f82d9",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:08.717801",
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "name": "third",
+              "package_id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+              "position": 2,
+              "resource_type": null,
+              "size": null,
+              "state": "active",
+              "url": "https://example.org/third.csv",
+              "url_type": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

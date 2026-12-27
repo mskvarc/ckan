@@ -1,0 +1,53 @@
+{
+  "release": "2.10",
+  "action": "user_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_create",
+    "body": {
+      "name": "recorded-user",
+      "email": "recorded-user@example.org",
+      "password": "throwaway-password",
+      "fullname": "Rita Recorded",
+      "about": "Invented.",
+      "image_url": "https://example.org/rita.png",
+      "plugin_extras": {
+        "recorder": {
+          "note": "kept"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=user_create",
+      "success": true,
+      "result": {
+        "id": "189319f2-18c0-419c-ad4d-402a8adc4b67",
+        "name": "recorded-user",
+        "fullname": "Rita Recorded",
+        "created": "2026-12-24T17:41:26.070594",
+        "about": "Invented.",
+        "last_active": null,
+        "activity_streams_email_notifications": false,
+        "sysadmin": false,
+        "state": "active",
+        "image_url": "https://example.org/rita.png",
+        "display_name": "Rita Recorded",
+        "email_hash": "130a0beb155c9cf6c1d9dab30fab88ba",
+        "number_created_packages": 0,
+        "email": "recorded-user@example.org",
+        "apikey": null,
+        "plugin_extras": {
+          "recorder": {
+            "note": "kept"
+          }
+        },
+        "image_display_url": "https://example.org/rita.png"
+      }
+    }
+  }
+}

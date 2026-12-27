@@ -1,0 +1,48 @@
+name: surface
+
+# The weekly run reads the source that the next CKAN release is made from, so we hear about a new action before it's
+# released.
+on:
+  schedule:
+    - cron: "43 5 * * 2"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tests/releases.toml
+      - tests/surface/**
+      - .github/workflows/surface.yaml
+
+concurrency:
+  group: surface-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  supported:
+    name: action lists of the supported releases
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - run: python3 -I tests/surface/generate.py
+      - name: The lists are what the source has
+        run: git diff --exit-code -- tests/surface
+
+  # A difference isn't the crate's fault. The run fails so that somebody takes a look, and passes again once the new
+  # comparison is committed.
+  master:
+    name: changes on the way to the next release
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Compare the source of CKAN with the latest supported release
+        run: |
+          set -euo pipefail
+          latest="$(python3 -I -c 'import tomllib; print(tomllib.load(open("tests/releases.toml", "rb"))["release"][-1]["name"])')"
+          python3 -I tests/surface/generate.py --ref refs/heads/master target/master.json
+          python3 -I tests/surface/compare.py "tests/surface/${latest}.json" target/master.json > tests/surface/master.md
+          cat tests/surface/master.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Nothing is new since somebody looked
+        run: git diff --exit-code -- tests/surface/master.md

@@ -1,0 +1,26 @@
+{
+  "release": "2.11",
+  "action": "vocabulary_update",
+  "case": "no-tags",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_update",
+    "body": {
+      "id": "675d5f6b-7df3-4c90-93b9-7c17a800eeb4",
+      "tags": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=vocabulary_update",
+      "success": true,
+      "result": {
+        "id": "675d5f6b-7df3-4c90-93b9-7c17a800eeb4",
+        "name": "recorded-vocabulary-renamed",
+        "tags": []
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "release": "2.10",
+  "action": "term_translation_show",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/term_translation_show",
+    "body": {
+      "terms": [
+        "water",
+        "air"
+      ],
+      "lang_codes": [
+        "de"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=term_translation_show",
+      "success": true,
+      "result": [
+        {
+          "term": "air",
+          "term_translation": "Luft",
+          "lang_code": "de"
+        },
+        {
+          "term": "water",
+          "term_translation": "Wasser",
+          "lang_code": "de"
+        }
+      ]
+    }
+  }
+}

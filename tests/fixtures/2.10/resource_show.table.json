@@ -1,0 +1,42 @@
+{
+  "release": "2.10",
+  "action": "resource_show",
+  "case": "table",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_show",
+    "body": {
+      "id": "b2f9a417-35ab-4154-8cb6-70d0689c8768"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=resource_show",
+      "success": true,
+      "result": {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2026-12-24T17:41:05.531696",
+        "datastore_active": true,
+        "description": null,
+        "format": "",
+        "hash": "",
+        "id": "b2f9a417-35ab-4154-8cb6-70d0689c8768",
+        "last_modified": null,
+        "metadata_modified": "2026-12-24T17:41:05.702423",
+        "mimetype": null,
+        "mimetype_inner": null,
+        "name": "table",
+        "package_id": "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+        "position": 2,
+        "resource_type": null,
+        "size": null,
+        "state": "active",
+        "url": "http://localhost:15510/datastore/dump/b2f9a417-35ab-4154-8cb6-70d0689c8768",
+        "url_type": "datastore"
+      }
+    }
+  }
+}

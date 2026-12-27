@@ -1,0 +1,29 @@
+{
+  "release": "2.12",
+  "action": "package_revise",
+  "case": "unmatched",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_revise",
+    "body": {
+      "match": {
+        "id": "cd870cd1-166a-417c-839f-dc54cad4adc2",
+        "title": "Another title"
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_revise",
+      "error": {
+        "match": [
+          "title"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

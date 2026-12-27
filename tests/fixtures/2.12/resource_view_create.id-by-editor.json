@@ -1,0 +1,30 @@
+{
+  "release": "2.12",
+  "action": "resource_view_create",
+  "case": "id-by-editor",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/resource_view_create",
+    "body": {
+      "resource_id": "22145462-b43e-497e-886a-5d3fe70e964a",
+      "title": "Recorded view",
+      "description": "The file as text.",
+      "view_type": "text_view",
+      "id": "107d30e6-e765-4bbd-aa71-ab788d4d60f6"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=resource_view_create",
+      "error": {
+        "id": [
+          "The input field id was not expected."
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

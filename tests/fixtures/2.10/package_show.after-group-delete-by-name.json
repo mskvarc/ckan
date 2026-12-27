@@ -1,0 +1,71 @@
+{
+  "release": "2.10",
+  "action": "package_show",
+  "case": "after-group-delete-by-name",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_show",
+    "body": {
+      "id": "0af5da89-b6d3-4b48-9800-926c91af832f"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_show",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+        "id": "0af5da89-b6d3-4b48-9800-926c91af832f",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:21.802269",
+        "metadata_modified": "2026-12-24T17:41:21.802273",
+        "name": "recorded-collected-by-name",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.529706",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+        "private": false,
+        "state": "active",
+        "title": "recorded-collected-by-name",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "groups": [
+          {
+            "description": "",
+            "display_name": "recorded-group-deleted-by-name",
+            "id": "deb10a0e-5ce8-467a-8605-618f187465ec",
+            "image_display_url": "",
+            "name": "recorded-group-deleted-by-name",
+            "title": ""
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "extras": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "release": "2.12",
+  "action": "follow_dataset",
+  "case": null,
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/follow_dataset",
+    "body": {
+      "id": "seeded-related-dataset"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=follow_dataset",
+      "success": true,
+      "result": {
+        "follower_id": "91d870e0-a087-4384-869e-5523ed534c51",
+        "object_id": "7fe22183-1503-4b1c-8928-85d5c54cbad7",
+        "datetime": "2026-12-24T17:41:28.163750"
+      }
+    }
+  }
+}

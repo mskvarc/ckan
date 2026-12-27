@@ -1,0 +1,146 @@
+{
+  "release": "2.10",
+  "action": "package_revise",
+  "case": "nested",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_revise",
+    "body": {
+      "match": {
+        "id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+        "title": "Revised"
+      },
+      "update": {
+        "title": "Revised again"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_revise",
+      "success": true,
+      "result": {
+        "package": {
+          "author": "Ada Author",
+          "author_email": "ada.author@example.org",
+          "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+          "id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+          "isopen": true,
+          "license_id": "cc-by",
+          "license_title": "Creative Commons Attribution",
+          "license_url": "http://www.opendefinition.org/licenses/cc-by",
+          "maintainer": "Mika Maintainer",
+          "maintainer_email": "mika.maintainer@example.org",
+          "metadata_created": "2026-12-24T17:41:08.158742",
+          "metadata_modified": "2026-12-24T17:41:08.564891",
+          "name": "recorded-revised",
+          "notes": null,
+          "num_resources": 2,
+          "num_tags": 2,
+          "organization": {
+            "id": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+            "name": "seeded-organization",
+            "title": "Seeded organisation",
+            "type": "organization",
+            "description": "An invented organisation for tests.",
+            "image_url": "https://example.org/logo.png",
+            "created": "2026-12-24T17:41:03.529706",
+            "is_organization": true,
+            "approval_status": "approved",
+            "state": "active"
+          },
+          "owner_org": "fe52dc9d-ecf2-4a27-ada3-a29397194cc3",
+          "private": false,
+          "state": "active",
+          "title": "Revised again",
+          "type": "dataset",
+          "url": "https://example.org/dataset",
+          "version": "1.0",
+          "extras": [
+            {
+              "key": "frequency",
+              "value": "monthly"
+            }
+          ],
+          "groups": [
+            {
+              "description": "An invented group for tests.",
+              "display_name": "Seeded group",
+              "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+              "image_display_url": "https://example.org/logo.png",
+              "name": "seeded-group",
+              "title": "Seeded group"
+            }
+          ],
+          "resources": [
+            {
+              "cache_last_updated": null,
+              "cache_url": null,
+              "created": "2026-12-24T17:41:08.159477",
+              "datastore_active": false,
+              "description": "The first file.",
+              "format": "CSV",
+              "hash": "",
+              "id": "cd217dc3-8451-4288-af59-396d5ea359c1",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:08.408775",
+              "mimetype": "text/csv",
+              "mimetype_inner": null,
+              "name": "first",
+              "package_id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+              "position": 0,
+              "resource_type": null,
+              "size": 12,
+              "state": "active",
+              "url": "https://example.org/first.csv",
+              "url_type": null
+            },
+            {
+              "cache_last_updated": null,
+              "cache_url": null,
+              "created": "2026-12-24T17:41:08.159480",
+              "datastore_active": false,
+              "description": null,
+              "format": "JSON",
+              "hash": "",
+              "id": "c4cea698-a695-4bff-bee7-b7c4614ddae8",
+              "last_modified": null,
+              "metadata_modified": "2026-12-24T17:41:08.408860",
+              "mimetype": null,
+              "mimetype_inner": null,
+              "name": "second",
+              "package_id": "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+              "portal_field": "kept",
+              "position": 1,
+              "resource_type": null,
+              "size": null,
+              "state": "active",
+              "url": "https://example.org/second.json",
+              "url_type": null
+            }
+          ],
+          "tags": [
+            {
+              "display_name": "air quality",
+              "id": "0ae1b534-dbb2-4ff3-9392-fe94198956e1",
+              "name": "air quality",
+              "state": "active",
+              "vocabulary_id": null
+            },
+            {
+              "display_name": "recorded",
+              "id": "cde286b6-670a-42b1-a791-5bcc4b5f3533",
+              "name": "recorded",
+              "state": "active",
+              "vocabulary_id": null
+            }
+          ],
+          "relationships_as_subject": [],
+          "relationships_as_object": []
+        }
+      }
+    }
+  }
+}

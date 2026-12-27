@@ -1,0 +1,75 @@
+{
+  "release": "2.11",
+  "action": "package_create",
+  "case": "extra-id-by-editor",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "owner_org": "seeded-organization",
+      "name": "recorded-extra-id-by-editor",
+      "extras": [
+        {
+          "id": "d33c5860-52c1-4aba-ae24-a1c70bf9fce0",
+          "key": "frequency",
+          "value": "daily"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_create",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+        "id": "2d407465-021f-4729-8c95-6df7601e4d33",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:12.425428",
+        "metadata_modified": "2026-12-24T17:41:12.425433",
+        "name": "recorded-extra-id-by-editor",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.130887",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+        "private": false,
+        "state": "active",
+        "title": "recorded-extra-id-by-editor",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "extras": [
+          {
+            "key": "frequency",
+            "value": "daily"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

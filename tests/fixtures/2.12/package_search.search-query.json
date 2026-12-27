@@ -1,0 +1,24 @@
+{
+  "release": "2.12",
+  "action": "package_search",
+  "case": "search-query",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_search",
+    "body": {
+      "sort": "name sideways"
+    }
+  },
+  "response": {
+    "status": 400,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_search",
+      "error": {
+        "__type": "Search Query Error",
+        "message": "Search Query is invalid: 'Invalid \"sort\" parameter'"
+      },
+      "success": false
+    }
+  }
+}

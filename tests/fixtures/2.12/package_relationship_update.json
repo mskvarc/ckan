@@ -1,0 +1,29 @@
+{
+  "release": "2.12",
+  "action": "package_relationship_update",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationship_update",
+    "body": {
+      "subject": "recorded-smallest",
+      "object": "seeded-dataset",
+      "type": "derives_from",
+      "comment": "Recorded"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_relationship_update",
+      "success": true,
+      "result": {
+        "subject": "recorded-smallest",
+        "type": "derives_from",
+        "object": "seeded-dataset",
+        "comment": "Recorded"
+      }
+    }
+  }
+}

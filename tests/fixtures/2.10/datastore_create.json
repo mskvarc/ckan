@@ -1,0 +1,103 @@
+{
+  "release": "2.10",
+  "action": "datastore_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_create",
+    "body": {
+      "resource": {
+        "package_id": "5e3f3a73-9afd-4f35-93cc-6e5ff52f48ca",
+        "name": "created"
+      },
+      "aliases": [
+        "recorded_alias"
+      ],
+      "fields": [
+        {
+          "id": "station",
+          "type": "text",
+          "info": {
+            "label": "Station",
+            "notes": "Its name"
+          }
+        },
+        {
+          "id": "count",
+          "type": "int4"
+        }
+      ],
+      "records": [
+        {
+          "station": "North",
+          "count": 1
+        },
+        {
+          "station": "South",
+          "count": 2
+        },
+        {
+          "station": "East",
+          "count": 3
+        },
+        {
+          "station": "West",
+          "count": 4
+        }
+      ],
+      "primary_key": [
+        "station"
+      ],
+      "indexes": [
+        [
+          "count"
+        ]
+      ],
+      "calculate_record_count": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_create",
+      "success": true,
+      "result": {
+        "aliases": [
+          "recorded_alias"
+        ],
+        "calculate_record_count": true,
+        "indexes": [
+          [
+            "count"
+          ]
+        ],
+        "primary_key": [
+          "station"
+        ],
+        "fields": [
+          {
+            "id": "station",
+            "info": {
+              "label": "Station",
+              "notes": "Its name"
+            },
+            "type": "text"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          }
+        ],
+        "resource": {
+          "package_id": "5e3f3a73-9afd-4f35-93cc-6e5ff52f48ca",
+          "name": "created",
+          "url": "_datastore_only_resource",
+          "mimetype": null
+        },
+        "resource_id": "482734bc-8b08-44c0-bb9d-c932e493b7b7",
+        "method": "insert"
+      }
+    }
+  }
+}

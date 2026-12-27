@@ -1,0 +1,63 @@
+{
+  "release": "2.11",
+  "action": "package_create",
+  "case": "smallest",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "name": "recorded-smallest",
+      "owner_org": "seeded-organization"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_create",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+        "id": "24e8cff4-7a47-4822-b387-ecc56fed5750",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:07.200652",
+        "metadata_modified": "2026-12-24T17:41:07.200657",
+        "name": "recorded-smallest",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.130887",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+        "private": false,
+        "state": "active",
+        "title": "recorded-smallest",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "resources": [],
+        "tags": [],
+        "extras": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

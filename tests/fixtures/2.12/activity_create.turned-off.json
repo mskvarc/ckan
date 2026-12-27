@@ -1,0 +1,28 @@
+{
+  "release": "2.12",
+  "action": "activity_create",
+  "case": "turned-off",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/activity_create",
+    "body": {
+      "user_id": "52e0b3a1-fa6f-45ec-9c41-7abf253ea5f1",
+      "object_id": "922d6083-daf5-49a9-8eb0-98144977e28e",
+      "activity_type": "changed package",
+      "data": {
+        "package": {
+          "title": "Invented"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=activity_create",
+      "success": true,
+      "result": null
+    }
+  }
+}

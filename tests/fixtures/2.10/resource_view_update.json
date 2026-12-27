@@ -1,0 +1,30 @@
+{
+  "release": "2.10",
+  "action": "resource_view_update",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_view_update",
+    "body": {
+      "id": "0c442607-2927-40f1-b1a0-d15f86134747",
+      "title": "Changed view",
+      "description": "Changed."
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=resource_view_update",
+      "success": true,
+      "result": {
+        "id": "0c442607-2927-40f1-b1a0-d15f86134747",
+        "resource_id": "c3328b30-6298-4dcd-aaef-7cf48ab90ff2",
+        "title": "Changed view",
+        "description": "Changed.",
+        "view_type": "text_view",
+        "package_id": "88b74d45-fa69-4e91-b7f5-7e414ca66ed0"
+      }
+    }
+  }
+}

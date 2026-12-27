@@ -1,0 +1,52 @@
+{
+  "release": "2.10",
+  "action": "package_patch",
+  "case": "after-group-delete",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_patch",
+    "body": {
+      "id": "433ecceb-d27e-43e5-b4ab-bdd920b415b9",
+      "title": "Changed"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_patch",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+        "id": "433ecceb-d27e-43e5-b4ab-bdd920b415b9",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:24.093062",
+        "metadata_modified": "2026-12-24T17:41:24.341627",
+        "name": "recorded-mistaken-delete-dataset",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": null,
+        "owner_org": "1ae0719d-d1bd-4f8b-b06e-cf6775cf4dd1",
+        "private": false,
+        "state": "active",
+        "title": "Changed",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "resources": [],
+        "tags": [],
+        "extras": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

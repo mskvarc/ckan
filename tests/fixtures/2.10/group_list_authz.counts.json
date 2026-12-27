@@ -1,0 +1,113 @@
+{
+  "release": "2.10",
+  "action": "group_list_authz",
+  "case": "counts",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_list_authz",
+    "body": {
+      "include_dataset_count": true,
+      "include_member_count": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=group_list_authz",
+      "success": true,
+      "result": [
+        {
+          "id": "c043527b-0dc1-4dd8-a394-14dbdf5aaec0",
+          "name": "recorded-group-id",
+          "title": "",
+          "type": "group",
+          "description": "",
+          "image_url": "",
+          "created": "2026-12-24T17:41:20.337964",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "recorded-group-id",
+          "package_count": 0,
+          "image_display_url": ""
+        },
+        {
+          "id": "41c4147d-6106-4a08-9847-331bddc77e01",
+          "name": "recorded-group-id-by-user",
+          "title": "",
+          "type": "group",
+          "description": "",
+          "image_url": "",
+          "created": "2026-12-24T17:41:20.447714",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "recorded-group-id-by-user",
+          "package_count": 0,
+          "image_display_url": ""
+        },
+        {
+          "id": "recorded-group-id-no-uuid",
+          "name": "recorded-group-id-no-uuid",
+          "title": "",
+          "type": "group",
+          "description": "",
+          "image_url": "",
+          "created": "2026-12-24T17:41:20.394014",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "recorded-group-id-no-uuid",
+          "package_count": 0,
+          "image_display_url": ""
+        },
+        {
+          "id": "37be6080-2028-4121-a3d1-e12aa948e19b",
+          "name": "recorded-group-with-logo",
+          "title": "",
+          "type": "group",
+          "description": "",
+          "image_url": "2026-12-24-174120.023915logo.png",
+          "created": "2026-12-24T17:41:20.030023",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "recorded-group-with-logo",
+          "package_count": 0,
+          "image_display_url": "http://localhost:15510/uploads/group/2026-12-24-174120.023915logo.png"
+        },
+        {
+          "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+          "name": "seeded-group",
+          "title": "Seeded group",
+          "type": "group",
+          "description": "An invented group for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.705050",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "Seeded group",
+          "package_count": 3,
+          "image_display_url": "https://example.org/logo.png"
+        },
+        {
+          "id": "5b8001ac-9563-430d-ba13-f6393d57de23",
+          "name": "seeded-parent-group",
+          "title": "Seeded parent group",
+          "type": "group",
+          "description": "",
+          "image_url": "",
+          "created": "2026-12-24T17:41:03.624578",
+          "is_organization": false,
+          "approval_status": "approved",
+          "state": "active",
+          "display_name": "Seeded parent group",
+          "package_count": 0,
+          "image_display_url": ""
+        }
+      ]
+    }
+  }
+}

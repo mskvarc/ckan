@@ -1,0 +1,84 @@
+{
+  "release": "2.11",
+  "action": "datastore_create",
+  "case": "triggers",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_create",
+    "body": {
+      "resource": {
+        "package_id": "e604f22f-5acd-4480-8874-115902a37e09",
+        "name": "triggered"
+      },
+      "fields": [
+        {
+          "id": "station",
+          "type": "text"
+        },
+        {
+          "id": "count",
+          "type": "int4"
+        }
+      ],
+      "records": [
+        {
+          "station": "North",
+          "count": 1
+        },
+        {
+          "station": "South",
+          "count": 2
+        },
+        {
+          "station": "East",
+          "count": 3
+        },
+        {
+          "station": "West",
+          "count": 4
+        }
+      ],
+      "triggers": [
+        {
+          "function": "recorded_trigger"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_create",
+      "success": true,
+      "result": {
+        "delete_fields": false,
+        "fields": [
+          {
+            "id": "station",
+            "type": "text"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          }
+        ],
+        "triggers": [
+          {
+            "for_each": "row",
+            "function": "recorded_trigger",
+            "when": "before insert or update"
+          }
+        ],
+        "resource": {
+          "package_id": "e604f22f-5acd-4480-8874-115902a37e09",
+          "name": "triggered",
+          "url": "_datastore_only_resource",
+          "mimetype": null
+        },
+        "resource_id": "aef180b9-7075-4bd3-ad03-be5e24f67a5e",
+        "method": "insert"
+      }
+    }
+  }
+}

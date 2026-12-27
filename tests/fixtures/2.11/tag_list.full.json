@@ -1,0 +1,35 @@
+{
+  "release": "2.11",
+  "action": "tag_list",
+  "case": "full",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_list",
+    "body": {
+      "vocabulary_id": "seeded-vocabulary",
+      "all_fields": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=tag_list",
+      "success": true,
+      "result": [
+        {
+          "id": "b189ce2c-56e3-4d88-baf5-ba1842aaa78a",
+          "name": "alpha",
+          "vocabulary_id": "d6f8529c-9152-4a49-8eaf-71714c0d0032",
+          "display_name": "alpha"
+        },
+        {
+          "id": "c6abf217-36a3-4a11-bf44-953a177c0307",
+          "name": "beta",
+          "vocabulary_id": "d6f8529c-9152-4a49-8eaf-71714c0d0032",
+          "display_name": "beta"
+        }
+      ]
+    }
+  }
+}

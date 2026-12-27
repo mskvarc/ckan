@@ -1,0 +1,54 @@
+{
+  "release": "2.11",
+  "action": "resource_patch",
+  "case": "empty",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/resource_patch",
+    "body": {
+      "id": "8b079341-7ba7-48c7-b1da-9d08996d40d8",
+      "name": "",
+      "description": "",
+      "format": "",
+      "hash": "",
+      "size": "",
+      "mimetype": "",
+      "mimetype_inner": "",
+      "resource_type": "",
+      "url_type": "",
+      "cache_url": "",
+      "cache_last_updated": "",
+      "last_modified": ""
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=resource_patch",
+      "success": true,
+      "result": {
+        "cache_last_updated": null,
+        "cache_url": "",
+        "created": "2026-12-24T17:41:17.652011",
+        "datastore_active": false,
+        "description": "",
+        "format": "",
+        "hash": "",
+        "id": "8b079341-7ba7-48c7-b1da-9d08996d40d8",
+        "last_modified": null,
+        "metadata_modified": "2026-12-24T17:41:18.345124",
+        "mimetype": "",
+        "mimetype_inner": "",
+        "name": "",
+        "package_id": "b8a742c4-4e8b-403e-b744-df6ce44f794e",
+        "position": 2,
+        "resource_type": "",
+        "size": null,
+        "state": "active",
+        "url": "https://example.org/cleared.csv",
+        "url_type": ""
+      }
+    }
+  }
+}

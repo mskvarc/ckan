@@ -1,0 +1,36 @@
+{
+  "release": "2.12",
+  "action": "user_show",
+  "case": "another-user",
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/user_show",
+    "body": {
+      "id": "org-editor"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=user_show",
+      "success": true,
+      "result": {
+        "id": "52e0b3a1-fa6f-45ec-9c41-7abf253ea5f1",
+        "name": "org-editor",
+        "fullname": "Edgar Editor",
+        "created": "2026-12-24T17:41:03.288159",
+        "about": "Edgar Editor is invented.",
+        "last_active": "2026-12-24T17:41:07.069772",
+        "activity_streams_email_notifications": false,
+        "sysadmin": false,
+        "state": "active",
+        "image_url": null,
+        "display_name": "Edgar Editor",
+        "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+        "number_created_packages": 2,
+        "image_display_url": null
+      }
+    }
+  }
+}

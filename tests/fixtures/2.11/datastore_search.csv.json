@@ -1,0 +1,70 @@
+{
+  "release": "2.11",
+  "action": "datastore_search",
+  "case": "csv",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "3d2aa48d-fdce-4731-83a4-b5aefceac6c9",
+      "records_format": "csv"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "include_total": true,
+        "limit": 100,
+        "records_format": "csv",
+        "resource_id": "3d2aa48d-fdce-4731-83a4-b5aefceac6c9",
+        "total_estimation_threshold": null,
+        "records": "1,North,1.5,1,2025-01-01T00:00:00,\"{\"\"ok\"\": true}\",\"[\"\"a\"\",\"\"b\"\"]\"\n2,South,2.25,2,2025-01-02T00:00:00,null,[]\n3,East,,3,,\"{\"\"ok\"\": false}\",null\n4,West,4,4,2025-01-04T12:30:00,\"{\"\"note\"\": \"\"calm\"\"}\",\"[\"\"c\"\"]\"\n",
+        "fields": [
+          {
+            "id": "_id",
+            "type": "int"
+          },
+          {
+            "id": "station",
+            "type": "text",
+            "info": {
+              "label": "Station",
+              "notes": "Name of the station",
+              "type_override": "text"
+            }
+          },
+          {
+            "id": "reading",
+            "type": "numeric"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          },
+          {
+            "id": "measured",
+            "type": "timestamp"
+          },
+          {
+            "id": "details",
+            "type": "json"
+          },
+          {
+            "id": "labels",
+            "type": "_text"
+          }
+        ],
+        "_links": {
+          "start": "/api/3/action/datastore_search",
+          "next": "/api/3/action/datastore_search?offset=100"
+        },
+        "total": 4,
+        "total_was_estimated": false
+      }
+    }
+  }
+}

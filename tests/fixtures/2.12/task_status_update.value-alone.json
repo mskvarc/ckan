@@ -1,0 +1,35 @@
+{
+  "release": "2.12",
+  "action": "task_status_update",
+  "case": "value-alone",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/task_status_update",
+    "body": {
+      "entity_id": "b58beaed-bddb-43ea-97a6-71e9c10ec58e",
+      "entity_type": "resource",
+      "task_type": "recorded-task",
+      "key": "alone",
+      "value": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=task_status_update",
+      "success": true,
+      "result": {
+        "id": "1949123b-5b8b-4288-9b3c-1465ad265df4",
+        "entity_id": "b58beaed-bddb-43ea-97a6-71e9c10ec58e",
+        "entity_type": "resource",
+        "task_type": "recorded-task",
+        "key": "alone",
+        "value": "1",
+        "state": null,
+        "error": null,
+        "last_updated": "2026-12-24T17:41:47.067575"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "release": "2.10",
+  "action": "package_relationship_update",
+  "case": "changed-comment",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationship_update",
+    "body": {
+      "subject": "recorded-smallest",
+      "object": "seeded-dataset",
+      "type": "derives_from",
+      "comment": "Changed"
+    }
+  },
+  "response": {
+    "status": 500,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_relationship_update",
+      "error": {
+        "__type": "Internal Server Error",
+        "message": "Internal Server Error"
+      },
+      "success": false
+    }
+  }
+}

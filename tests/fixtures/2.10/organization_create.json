@@ -1,0 +1,108 @@
+{
+  "release": "2.10",
+  "action": "organization_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_create",
+    "body": {
+      "name": "recorded-organization",
+      "title": "Recorded",
+      "description": "Invented.",
+      "image_url": "https://example.org/logo.png",
+      "extras": [
+        {
+          "key": "region",
+          "value": "south"
+        }
+      ],
+      "users": [
+        {
+          "name": "org-editor",
+          "capacity": "editor"
+        }
+      ],
+      "groups": [
+        {
+          "name": "seeded-parent-organization"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=organization_create",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:22.581963",
+        "description": "Invented.",
+        "display_name": "Recorded",
+        "id": "ca4a197c-e560-4406-9079-3e4b5614761f",
+        "image_display_url": "https://example.org/logo.png",
+        "image_url": "https://example.org/logo.png",
+        "is_organization": true,
+        "name": "recorded-organization",
+        "num_followers": 0,
+        "package_count": 0,
+        "state": "active",
+        "title": "Recorded",
+        "type": "organization",
+        "extras": [
+          {
+            "group_id": "ca4a197c-e560-4406-9079-3e4b5614761f",
+            "id": "3d31c184-e46b-4616-8bc7-aa0fbbc23ff2",
+            "key": "region",
+            "state": "active",
+            "value": "south"
+          }
+        ],
+        "groups": [
+          {
+            "capacity": "public",
+            "name": "seeded-parent-organization"
+          }
+        ],
+        "users": [
+          {
+            "about": "Edgar Editor is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "editor",
+            "created": "2026-12-24T17:41:03.000466",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "fullname": "Edgar Editor",
+            "id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:07.135675",
+            "name": "org-editor",
+            "number_created_packages": 3,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": null,
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:40:50.030809",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "fullname": null,
+            "id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:02.785583",
+            "name": "site-admin",
+            "number_created_packages": 12,
+            "state": "active",
+            "sysadmin": true
+          }
+        ],
+        "tags": []
+      }
+    }
+  }
+}

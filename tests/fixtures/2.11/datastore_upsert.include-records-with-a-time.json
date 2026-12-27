@@ -1,0 +1,39 @@
+{
+  "release": "2.11",
+  "action": "datastore_upsert",
+  "case": "include-records-with-a-time",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_upsert",
+    "body": {
+      "resource_id": "4709708b-eae1-407f-8d76-836d04d422b1",
+      "records": [
+        {
+          "station": "North",
+          "opens": "08:30"
+        }
+      ],
+      "include_records": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_upsert",
+      "success": true,
+      "result": {
+        "__extras": {
+          "include_records": true
+        },
+        "resource_id": "4709708b-eae1-407f-8d76-836d04d422b1",
+        "records": [
+          {
+            "station": "North",
+            "opens": "08:30"
+          }
+        ]
+      }
+    }
+  }
+}

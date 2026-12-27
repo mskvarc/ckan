@@ -1,0 +1,6052 @@
+{
+  "release": "2.12",
+  "version": "2.12.2",
+  "tag": "ckan-2.12.2",
+  "actions": {
+    "activity_create": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "activity_type": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "data": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "object_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "permission_labels": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "revision_id": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "user_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "activity_data_show": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "object_type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "activity_delete": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "batch_size": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "end_date": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "keep": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset_days": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "start_date": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "activity_delete_all": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "batch_size": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "activity_delete_counts": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {}
+    },
+    "activity_diff": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "diff_type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "object_type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "activity_show": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "am_following_dataset": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "am_following_group": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "am_following_user": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "api_token_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "plugin_extras": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "user": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "api_token_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "user": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "user_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "api_token_revoke": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "jti": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "token": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "bulk_update_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "datasets": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "org_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "bulk_update_private": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "datasets": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "org_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "bulk_update_public": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "datasets": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "org_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "config_option_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {}
+    },
+    "config_option_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "key": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "config_option_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "ckan.site_about": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "ckan.site_custom_css": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "ckan.site_description": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "ckan.site_intro_text": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "ckan.site_logo": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "ckan.site_title": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "ckan.site_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "ckan.theme": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "clear_logo_upload": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "key": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "logo_upload": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        }
+      }
+    },
+    "current_package_list_with_resources": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "page": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "dashboard_activity_list": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "after": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "before": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "dashboard_mark_activities_old": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {}
+    },
+    "dashboard_new_activities_count": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "after": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "before": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "datapusher_hook": {
+      "plugin": "datapusher",
+      "module": "ckanext/datapusher/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "metadata": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "status": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "datapusher_status": {
+      "plugin": "datapusher",
+      "module": "ckanext/datapusher/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "datapusher_submit": {
+      "plugin": "datapusher",
+      "module": "ckanext/datapusher/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "ignore_hash": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "set_url_type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "dataset_followee_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "dataset_followee_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "dataset_follower_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "dataset_follower_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "dataset_purge": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "datastore_create": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "aliases": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "calculate_record_count": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "delete_fields": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "fields": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "info",
+            "type"
+          ]
+        },
+        "force": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "include_records": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "indexes": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "primary_key": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "records": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "resource": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "triggers": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "for_each",
+            "function",
+            "when"
+          ]
+        }
+      }
+    },
+    "datastore_delete": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "calculate_record_count": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "filters": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "force": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "include_deleted_records": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "datastore_function_create": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "arguments": {
+          "found_in": [
+            "code",
+            "schema"
+          ],
+          "members": [
+            "argmode",
+            "argname",
+            "argtype"
+          ]
+        },
+        "definition": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "or_replace": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "rettype": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "datastore_function_delete": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "if_exists": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "datastore_info": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "include_fields_schema": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "include_meta": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "datastore_records_delete": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "calculate_record_count": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "filters": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "force": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "include_deleted_records": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "datastore_run_triggers": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "datastore_search": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "distinct": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "fields": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "filters": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "full_text": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "include_next_page": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "include_total": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "language": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "plain": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "records_format": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "sort": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "datastore_search_sql": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "sql": {
+          "found_in": [
+            "docstring"
+          ]
+        }
+      }
+    },
+    "datastore_upsert": {
+      "plugin": "datastore",
+      "module": "ckanext/datastore/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {
+        "calculate_record_count": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "dry_run": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "force": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "include_records": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "method": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "records": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": false,
+      "arguments": {
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "storage": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "upload": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_owner_scan": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": true,
+      "arguments": {
+        "filters": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "owner_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "owner_type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "rows": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "sort": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "start": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_ownership_transfer": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": false,
+      "arguments": {
+        "force": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "owner_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "owner_type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "pin": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_pin": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_register": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": false,
+      "arguments": {
+        "location": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "storage": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_rename": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "file_unpin": {
+      "plugin": null,
+      "module": "ckan/logic/action/file.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "follow_dataset": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "follow_group": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "follow_user": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "followee_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "followee_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "format_autocomplete": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "ignore_self": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "get_site_user": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "defer_commit": {
+          "found_in": [
+            "docstring"
+          ]
+        }
+      }
+    },
+    "group_activity_list": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "activity_types": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "after": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "before": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "exclude_activity_types": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "include_hidden_activity": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "group_autocomplete": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "group_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "approval_status": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "is_organization": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "packages": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "users": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        }
+      }
+    },
+    "group_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "group_followee_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "group_followee_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "group_follower_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "group_follower_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "group_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "all_fields": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_dataset_count": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_extras": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_groups": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_users": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "order_by": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "sort": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "group_list_authz": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "am_member": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "available_only": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_dataset_count": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "include_member_count": {
+          "found_in": [
+            "code"
+          ]
+        }
+      }
+    },
+    "group_member_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "role": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "username": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "group_member_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "user_id": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "username": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "group_package_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "group_patch": {
+      "plugin": null,
+      "module": "ckan/logic/action/patch.py",
+      "side_effect_free": false,
+      "arguments": {
+        "approval_status": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "is_organization": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "packages": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "users": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        }
+      }
+    },
+    "group_purge": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "group_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_dataset_count": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_datasets": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_extras": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_followers": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_groups": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_member_count": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "include_users": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "group_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "approval_status": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "is_organization": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "packages": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "users": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        }
+      }
+    },
+    "help_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "name": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "job_cancel": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "job_clear": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "queues": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "job_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "ids_only": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "queues": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "job_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "license_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {}
+    },
+    "member_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "capacity": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "object": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "object_type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "member_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "object": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "object_type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "member_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "capacity": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "object_type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "member_roles_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "group_type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "organization_activity_list": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "activity_types": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "after": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "before": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "exclude_activity_types": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "include_hidden_activity": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "organization_autocomplete": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "organization_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "approval_status": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "is_organization": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "packages": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "users": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        }
+      }
+    },
+    "organization_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "organization_followee_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "organization_followee_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "organization_follower_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "organization_follower_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "organization_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "all_fields": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "include_dataset_count": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_extras": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_groups": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_users": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "order_by": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "organizations": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "sort": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "organization_list_for_user": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_dataset_count": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_member_count": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "permission": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "organization_member_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "role": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "username": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "organization_member_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "user_id": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "username": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "organization_patch": {
+      "plugin": null,
+      "module": "ckan/logic/action/patch.py",
+      "side_effect_free": false,
+      "arguments": {
+        "approval_status": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "is_organization": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "packages": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "users": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        }
+      }
+    },
+    "organization_purge": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "organization_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_dataset_count": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_datasets": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_extras": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_followers": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_groups": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_member_count": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "include_users": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "organization_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "approval_status": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "is_organization": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "packages": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "users": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "capacity",
+            "name"
+          ]
+        }
+      }
+    },
+    "package_activity_list": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "activity_types": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "after": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "before": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "exclude_activity_types": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "include_hidden_activity": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "package_autocomplete": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "ignore_self": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "package_collaborator_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "capacity": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "user_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_collaborator_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "user_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_collaborator_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "capacity": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_collaborator_list_for_user": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "capacity": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "author": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "author_email": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "license_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "maintainer": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "maintainer_email": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "metadata_modified": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "notes": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "owner_org": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "plugin_data": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "private": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "relationships_as_object": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "comment",
+            "id",
+            "object",
+            "subject",
+            "type"
+          ]
+        },
+        "relationships_as_subject": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "comment",
+            "id",
+            "object",
+            "subject",
+            "type"
+          ]
+        },
+        "resources": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "cache_last_updated",
+            "cache_url",
+            "created",
+            "datastore_active",
+            "description",
+            "format",
+            "hash",
+            "id",
+            "last_modified",
+            "mimetype",
+            "mimetype_inner",
+            "name",
+            "resource_type",
+            "size",
+            "url",
+            "url_type"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "tag_string": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "tags": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "name",
+            "vocabulary_id"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "url": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "version": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "package_create_default_resource_views": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "create_datastore_views": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "package": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "package_owner_org_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "organization_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_patch": {
+      "plugin": null,
+      "module": "ckan/logic/action/patch.py",
+      "side_effect_free": false,
+      "arguments": {
+        "author": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "author_email": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "license_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "maintainer": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "maintainer_email": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "metadata_modified": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "notes": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "owner_org": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "plugin_data": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "private": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "relationships_as_object": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "comment",
+            "id",
+            "object",
+            "subject",
+            "type"
+          ]
+        },
+        "relationships_as_subject": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "comment",
+            "id",
+            "object",
+            "subject",
+            "type"
+          ]
+        },
+        "resources": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "cache_last_updated",
+            "cache_url",
+            "created",
+            "datastore_active",
+            "description",
+            "format",
+            "hash",
+            "id",
+            "last_modified",
+            "mimetype",
+            "mimetype_inner",
+            "name",
+            "resource_type",
+            "size",
+            "url",
+            "url_type"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "tag_string": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "tags": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "name",
+            "vocabulary_id"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "url": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "version": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "package_relationship_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "comment": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "object": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "subject": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "package_relationship_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "object": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "subject": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_relationship_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "comment": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "object": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "subject": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "package_relationships_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "id2": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "rel": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_resource_reorder": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "order": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_revise": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "filter": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "include": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "match": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "match__": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "update": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "update__": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "package_search": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "extras": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "facet": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "facet.field": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "facet.limit": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "facet.mincount": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "fl": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "fq": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "fq_list": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_deleted": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_drafts": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "include_private": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "qf": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "rows": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "sort": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "start": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "use_default_schema": {
+          "found_in": [
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_plugin_data": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "name_or_id": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "use_default_schema": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "package_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "author": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "author_email": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "deleted",
+            "id",
+            "key",
+            "value"
+          ]
+        },
+        "groups": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "id",
+            "name",
+            "title"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "license_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "maintainer": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "maintainer_email": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "metadata_modified": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "notes": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "owner_org": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "plugin_data": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "private": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "relationships_as_object": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "comment",
+            "id",
+            "object",
+            "subject",
+            "type"
+          ]
+        },
+        "relationships_as_subject": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "comment",
+            "id",
+            "object",
+            "subject",
+            "type"
+          ]
+        },
+        "resources": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "cache_last_updated",
+            "cache_url",
+            "created",
+            "datastore_active",
+            "description",
+            "format",
+            "hash",
+            "id",
+            "last_modified",
+            "mimetype",
+            "mimetype_inner",
+            "name",
+            "resource_type",
+            "size",
+            "url",
+            "url_type"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "tag_string": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "tags": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "name",
+            "vocabulary_id"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "type": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "url": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "version": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "recently_changed_packages_activity_list": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "after": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "before": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "resource_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "cache_last_updated": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "cache_url": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "ckan/lib/uploader.py"
+          ]
+        },
+        "created": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "datastore_active": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "format": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "hash": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "last_modified": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "mimetype": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "mimetype_inner": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "package_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_type": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "size": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "upload": {
+          "found_in": [
+            "ckan/lib/uploader.py",
+            "docstring"
+          ]
+        },
+        "url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "url_type": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "resource_create_default_resource_views": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "create_datastore_views": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "package": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "resource": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "resource_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "resource_patch": {
+      "plugin": null,
+      "module": "ckan/logic/action/patch.py",
+      "side_effect_free": false,
+      "arguments": {
+        "cache_last_updated": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "cache_url": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "ckan/lib/uploader.py"
+          ]
+        },
+        "created": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "datastore_active": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "format": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "hash": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "last_modified": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "mimetype": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "mimetype_inner": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "package_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_type": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "size": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "upload": {
+          "found_in": [
+            "ckan/lib/uploader.py",
+            "docstring"
+          ]
+        },
+        "url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "url_type": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "resource_search": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "fields": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "order_by": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "query": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "resource_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "resource_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "cache_last_updated": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "cache_url": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "ckan/lib/uploader.py"
+          ]
+        },
+        "created": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "datastore_active": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "format": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "hash": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "last_modified": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "mimetype": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "mimetype_inner": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "package_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_type": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "size": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "upload": {
+          "found_in": [
+            "ckan/lib/uploader.py",
+            "docstring"
+          ]
+        },
+        "url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "url_type": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "resource_view_clear": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "view_types": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "resource_view_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "config": {
+          "found_in": [
+            "docstring"
+          ]
+        },
+        "description": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "filter_fields": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "filter_values": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "view_type": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "resource_view_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "resource_view_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "resource_view_reorder": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "order": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "resource_view_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "resource_view_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "description": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "filter_fields": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "filter_values": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "resource_id": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "title": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "send_email_notifications": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": false,
+      "arguments": {}
+    },
+    "status_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {}
+    },
+    "tag_autocomplete": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "fields": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "query": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "vocabulary_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "tag_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "vocabulary_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "tag_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "vocabulary_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "tag_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "all_fields": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "fields": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "query": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "vocabulary_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "tag_search": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "fields": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "query": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "vocabulary_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "tag_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_datasets": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "vocabulary_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "task_status_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "task_status_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "entity_id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "key": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "task_type": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "task_status_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "entity_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "entity_type": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "error": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "key": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "last_updated": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "task_type": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "value": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "task_status_update_many": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "data": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "term_translation_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "lang_codes": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "terms": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "term_translation_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "lang_code": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "term": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "term_translation": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "term_translation_update_many": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "data": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "unfollow_dataset": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "unfollow_group": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "unfollow_user": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "user_activity_list": {
+      "plugin": "activity",
+      "module": "ckanext/activity/logic/action.py",
+      "side_effect_free": true,
+      "arguments": {
+        "activity_types": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "after": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "before": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "exclude_activity_types": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "include_hidden_activity": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "offset": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "user_autocomplete": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "ignore_self": {
+          "found_in": [
+            "code",
+            "schema"
+          ]
+        },
+        "limit": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "user_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "about": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "activity_streams_email_notifications": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "email": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "fullname": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "password": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "password_hash": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "plugin_extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "sysadmin": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "with_apitoken": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "user_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "user_followee_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "user_followee_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "user_follower_count": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "user_follower_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "schema"
+          ]
+        }
+      }
+    },
+    "user_invite": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "email": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "group_id": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "role": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        }
+      }
+    },
+    "user_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "all_fields": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "email": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_site_user": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "order_by": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "q": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "user_patch": {
+      "plugin": null,
+      "module": "ckan/logic/action/patch.py",
+      "side_effect_free": false,
+      "arguments": {
+        "about": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "activity_streams_email_notifications": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "email": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "fullname": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "password": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "password_hash": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "plugin_extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "sysadmin": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "with_apitoken": {
+          "found_in": [
+            "docstring"
+          ]
+        }
+      }
+    },
+    "user_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_datasets": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_num_followers": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_password_hash": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        },
+        "include_plugin_extras": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "user_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "about": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "activity_streams_email_notifications": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "clear_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "email": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "fullname": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "image_display_url": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "image_upload": {
+          "found_in": [
+            "code"
+          ]
+        },
+        "image_url": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "password": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "password_hash": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "plugin_extras": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "state": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "sysadmin": {
+          "found_in": [
+            "schema"
+          ]
+        },
+        "with_apitoken": {
+          "found_in": [
+            "docstring"
+          ]
+        }
+      }
+    },
+    "vocabulary_create": {
+      "plugin": null,
+      "module": "ckan/logic/action/create.py",
+      "side_effect_free": false,
+      "arguments": {
+        "name": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ]
+        },
+        "tags": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "name",
+            "vocabulary_id"
+          ]
+        }
+      }
+    },
+    "vocabulary_delete": {
+      "plugin": null,
+      "module": "ckan/logic/action/delete.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "vocabulary_list": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {}
+    },
+    "vocabulary_show": {
+      "plugin": null,
+      "module": "ckan/logic/action/get.py",
+      "side_effect_free": true,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring"
+          ]
+        }
+      }
+    },
+    "vocabulary_update": {
+      "plugin": null,
+      "module": "ckan/logic/action/update.py",
+      "side_effect_free": false,
+      "arguments": {
+        "id": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "name": {
+          "found_in": [
+            "code",
+            "docstring",
+            "schema"
+          ]
+        },
+        "tags": {
+          "found_in": [
+            "docstring",
+            "schema"
+          ],
+          "members": [
+            "name",
+            "vocabulary_id"
+          ]
+        }
+      }
+    }
+  }
+}

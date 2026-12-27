@@ -1,0 +1,38 @@
+{
+  "release": "2.12",
+  "action": "package_create",
+  "case": "extra-id-by-editor",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "owner_org": "seeded-organization",
+      "name": "recorded-extra-id-by-editor",
+      "extras": [
+        {
+          "id": "39ca7e3f-bf9c-4ebf-adcb-271ae545e633",
+          "key": "frequency",
+          "value": "daily"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_create",
+      "error": {
+        "extras": [
+          {
+            "id": [
+              "The input field id was not expected."
+            ]
+          }
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

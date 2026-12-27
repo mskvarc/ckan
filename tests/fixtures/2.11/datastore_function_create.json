@@ -1,0 +1,24 @@
+{
+  "release": "2.11",
+  "action": "datastore_function_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_function_create",
+    "body": {
+      "name": "recorded_trigger",
+      "rettype": "trigger",
+      "definition": "BEGIN NEW.count := NEW.count + 1; RETURN NEW; END;",
+      "or_replace": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_function_create",
+      "success": true,
+      "result": null
+    }
+  }
+}

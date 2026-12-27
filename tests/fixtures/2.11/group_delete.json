@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "group_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_delete",
+    "body": {
+      "id": "391fb519-6369-4008-8d08-a3d318c116d6"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=group_delete",
+      "success": true,
+      "result": null
+    }
+  }
+}

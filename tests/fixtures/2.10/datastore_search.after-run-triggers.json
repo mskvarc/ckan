@@ -1,0 +1,69 @@
+{
+  "release": "2.10",
+  "action": "datastore_search",
+  "case": "after-run-triggers",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "3ed4bbc2-a0f7-4aea-b90d-c6bc7a32431c"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_search",
+      "success": true,
+      "result": {
+        "include_total": true,
+        "limit": 100,
+        "records_format": "objects",
+        "resource_id": "3ed4bbc2-a0f7-4aea-b90d-c6bc7a32431c",
+        "total_estimation_threshold": null,
+        "records": [
+          {
+            "_id": 1,
+            "station": "North",
+            "count": 3
+          },
+          {
+            "_id": 2,
+            "station": "South",
+            "count": 4
+          },
+          {
+            "_id": 3,
+            "station": "East",
+            "count": 5
+          },
+          {
+            "_id": 4,
+            "station": "West",
+            "count": 6
+          }
+        ],
+        "fields": [
+          {
+            "id": "_id",
+            "type": "int"
+          },
+          {
+            "id": "station",
+            "type": "text"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          }
+        ],
+        "_links": {
+          "start": "/api/3/action/datastore_search",
+          "next": "/api/3/action/datastore_search?offset=100"
+        },
+        "total": 4,
+        "total_was_estimated": false
+      }
+    }
+  }
+}

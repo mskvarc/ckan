@@ -1,0 +1,47 @@
+{
+  "release": "2.12",
+  "action": "package_create",
+  "case": "invalid",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "name": "Not A Name",
+      "owner_org": "no-such-organization",
+      "resources": [
+        {
+          "url": "https://example.org/a"
+        },
+        {
+          "url": "",
+          "size": "large"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_create",
+      "error": {
+        "name": [
+          "Must be purely lowercase alphanumeric (ascii) characters and these symbols: -_"
+        ],
+        "owner_org": [
+          "Organization does not exist"
+        ],
+        "resources": [
+          {},
+          {
+            "size": [
+              "Invalid integer"
+            ]
+          }
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "release": "2.10",
+  "action": "organization_list",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_list",
+    "body": {
+      "limit": 5,
+      "offset": 0,
+      "sort": "name asc"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=organization_list",
+      "success": true,
+      "result": [
+        "seeded-organization",
+        "seeded-parent-organization"
+      ]
+    }
+  }
+}

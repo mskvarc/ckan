@@ -1,0 +1,21 @@
+{
+  "release": "2.10",
+  "action": "user_autocomplete",
+  "case": "email",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_autocomplete",
+    "body": {
+      "q": "outsider@example.org"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=user_autocomplete",
+      "success": true,
+      "result": []
+    }
+  }
+}

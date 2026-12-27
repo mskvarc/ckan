@@ -1,0 +1,33 @@
+{
+  "release": "2.10",
+  "action": "group_autocomplete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_autocomplete",
+    "body": {
+      "q": "seeded",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=group_autocomplete",
+      "success": true,
+      "result": [
+        {
+          "id": "5b8001ac-9563-430d-ba13-f6393d57de23",
+          "name": "seeded-parent-group",
+          "title": "Seeded parent group"
+        },
+        {
+          "id": "bfa5ed24-25e1-463f-8904-8cc2702cbade",
+          "name": "seeded-group",
+          "title": "Seeded group"
+        }
+      ]
+    }
+  }
+}

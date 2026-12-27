@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "am_following_dataset",
+  "case": "yes",
+  "user": "outsider",
+  "request": {
+    "path": "/api/3/action/am_following_dataset",
+    "body": {
+      "id": "seeded-related-dataset"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=am_following_dataset",
+      "success": true,
+      "result": true
+    }
+  }
+}

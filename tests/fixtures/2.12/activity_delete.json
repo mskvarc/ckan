@@ -1,0 +1,23 @@
+{
+  "release": "2.12",
+  "action": "activity_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/activity_delete",
+    "body": {
+      "id": "4081c6a2-c8b0-4115-a657-3f8919ebe223"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=activity_delete",
+      "success": true,
+      "result": {
+        "message": "Activity purged"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "release": "2.11",
+  "action": "package_relationships_list",
+  "case": "null-comment",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationships_list",
+    "body": {
+      "id": "recorded-odd"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_relationships_list",
+      "success": true,
+      "result": [
+        {
+          "subject": "recorded-odd",
+          "type": "links_to",
+          "object": "recorded-odd-other",
+          "comment": null
+        }
+      ]
+    }
+  }
+}

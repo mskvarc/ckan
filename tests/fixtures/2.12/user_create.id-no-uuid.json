@@ -1,0 +1,29 @@
+{
+  "release": "2.12",
+  "action": "user_create",
+  "case": "id-no-uuid",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_create",
+    "body": {
+      "name": "recorded-user-id-no-uuid",
+      "email": "recorded-user-id-no-uuid@example.org",
+      "password": "throwaway-password",
+      "id": "recorded-user-id-no-uuid"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=user_create",
+      "error": {
+        "id": [
+          "Invalid id provided"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

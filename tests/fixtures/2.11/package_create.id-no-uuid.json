@@ -1,0 +1,28 @@
+{
+  "release": "2.11",
+  "action": "package_create",
+  "case": "id-no-uuid",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "owner_org": "seeded-organization",
+      "name": "recorded-chosen-id-no-uuid",
+      "id": "recorded-chosen-id-no-uuid"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_create",
+      "error": {
+        "id": [
+          "Invalid id provided"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

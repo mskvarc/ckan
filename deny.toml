@@ -1,0 +1,32 @@
+# We allow permissive licences only. A licence is added when a dependency first brings it in, and one that no dependency
+# uses is a warning.
+
+[graph]
+all-features = true
+
+[licenses]
+confidence-threshold = 0.93
+# ISC and BSD-3-Clause come with the rustls stack.
+allow = ["MIT", "Apache-2.0", "BSD-3-Clause", "ISC", "Unicode-3.0", "Zlib"]
+
+# CDLA-Permissive-2.0 covers data, not code: this crate is the Mozilla root certificate bundle, which we get through
+# reqwest -> rustls-platform-verifier. It's permissive and puts no obligation on the crate's own source.
+[[licenses.exceptions]]
+name = "webpki-root-certs"
+allow = ["CDLA-Permissive-2.0"]
+
+[advisories]
+db-urls = ["https://github.com/rustsec/advisory-db"]
+yanked = "deny"
+# Reports an unmaintained crate wherever it sits in the graph, including transitive ones. From 0.22 on, cargo-deny looks
+# only at the workspace's direct dependencies by default.
+unmaintained = "all"
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

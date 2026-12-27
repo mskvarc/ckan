@@ -1,0 +1,122 @@
+{
+  "release": "2.11",
+  "action": "organization_show",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_show",
+    "body": {
+      "id": "seeded-organization"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_show",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:03.130887",
+        "description": "An invented organisation for tests.",
+        "display_name": "Seeded organisation",
+        "id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+        "image_display_url": "https://example.org/logo.png",
+        "image_url": "https://example.org/logo.png",
+        "is_organization": true,
+        "name": "seeded-organization",
+        "num_followers": 1,
+        "package_count": 13,
+        "state": "active",
+        "title": "Seeded organisation",
+        "type": "organization",
+        "extras": [
+          {
+            "group_id": "07f9e649-6681-4e35-a48c-71bc1bce9892",
+            "id": "a77914e9-27ba-40e8-823f-5e67aceda1ff",
+            "key": "region",
+            "state": "active",
+            "value": "north"
+          }
+        ],
+        "groups": [
+          {
+            "capacity": "public",
+            "name": "seeded-parent-organization"
+          }
+        ],
+        "users": [
+          {
+            "about": "Olga Admin is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:41:02.522506",
+            "display_name": "Olga Admin",
+            "email_hash": "071c016209b09036a75c6ede71bb63de",
+            "fullname": "Olga Admin",
+            "id": "59e9aac5-717e-41b3-a225-b88855a9a00f",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": null,
+            "name": "org-admin",
+            "number_created_packages": 0,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": "Edgar Editor is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "editor",
+            "created": "2026-12-24T17:41:02.627171",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "fullname": "Edgar Editor",
+            "id": "e35c103a-cc5d-4392-be48-b97500482bd2",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:07.188198",
+            "name": "org-editor",
+            "number_created_packages": 3,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": "Mona Member is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "member",
+            "created": "2026-12-24T17:41:02.736490",
+            "display_name": "Mona Member",
+            "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+            "fullname": "Mona Member",
+            "id": "34038812-7470-4518-b40b-2f7d5b4fb62d",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:06.723639",
+            "name": "org-member",
+            "number_created_packages": 0,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": null,
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:40:49.263460",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "fullname": null,
+            "id": "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:02.458169",
+            "name": "site-admin",
+            "number_created_packages": 11,
+            "state": "active",
+            "sysadmin": true
+          }
+        ],
+        "tags": []
+      }
+    }
+  }
+}

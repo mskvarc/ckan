@@ -1,0 +1,33 @@
+{
+  "release": "2.12",
+  "action": "user_autocomplete",
+  "case": "without-self",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/user_autocomplete",
+    "body": {
+      "q": "org-",
+      "ignore_self": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=user_autocomplete",
+      "success": true,
+      "result": [
+        {
+          "id": "7752bf8f-aab9-4411-b280-d100e71197dc",
+          "name": "org-member",
+          "fullname": "Mona Member"
+        },
+        {
+          "id": "d83c68c5-ba7e-4f87-8891-7808033f9bf0",
+          "name": "org-admin",
+          "fullname": "Olga Admin"
+        }
+      ]
+    }
+  }
+}

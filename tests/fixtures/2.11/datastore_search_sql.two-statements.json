@@ -1,0 +1,24 @@
+{
+  "release": "2.11",
+  "action": "datastore_search_sql",
+  "case": "two-statements",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search_sql",
+    "body": {
+      "sql": "SELECT 1; SELECT 2"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_search_sql",
+      "error": {
+        "message": "Query is not a single statement",
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

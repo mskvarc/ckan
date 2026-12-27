@@ -1,0 +1,52 @@
+{
+  "release": "2.10",
+  "action": "member_list",
+  "case": "every-type",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/member_list",
+    "body": {
+      "id": "seeded-group"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=member_list",
+      "success": true,
+      "result": [
+        [
+          "5b8001ac-9563-430d-ba13-f6393d57de23",
+          "group",
+          "public"
+        ],
+        [
+          "41bb20c3-3641-44cb-957c-b261ea604b4e",
+          "user",
+          "Admin"
+        ],
+        [
+          "ba042f20-27ff-4be2-bb7d-ac796f698f39",
+          "user",
+          "Member"
+        ],
+        [
+          "296ebd4b-6013-44d8-b8a9-3ba7442d5fff",
+          "package",
+          "public"
+        ],
+        [
+          "cfceb03e-9f95-427b-aa92-a6fe613ba73e",
+          "package",
+          "public"
+        ],
+        [
+          "92751cd5-b58e-48fc-9197-aa458e0902fd",
+          "package",
+          "public"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "release": "2.12",
+  "action": "user_invite",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_invite",
+    "body": {
+      "email": "recorded-invited@example.org",
+      "group_id": "seeded-organization",
+      "role": "member"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=user_invite",
+      "success": true,
+      "result": {
+        "id": "07b82a0e-8525-4783-ab1a-669c2d10a420",
+        "name": "recorded-invited-5250",
+        "fullname": null,
+        "created": "2026-12-24T17:41:23.505933",
+        "about": null,
+        "last_active": null,
+        "activity_streams_email_notifications": false,
+        "sysadmin": false,
+        "state": "pending",
+        "image_url": null,
+        "display_name": "recorded-invited-5250",
+        "email_hash": "16b4400b2d747e651bdafd4e07fbf46e",
+        "number_created_packages": 0,
+        "apikey": null,
+        "email": "recorded-invited@example.org",
+        "image_display_url": null
+      }
+    }
+  }
+}

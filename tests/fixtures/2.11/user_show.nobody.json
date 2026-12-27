@@ -1,0 +1,22 @@
+{
+  "release": "2.11",
+  "action": "user_show",
+  "case": "nobody",
+  "user": null,
+  "request": {
+    "path": "/api/3/action/user_show",
+    "body": {}
+  },
+  "response": {
+    "status": 404,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=user_show",
+      "error": {
+        "__type": "Not Found Error",
+        "message": "Not found"
+      },
+      "success": false
+    }
+  }
+}

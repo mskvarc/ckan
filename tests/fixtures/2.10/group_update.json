@@ -1,0 +1,105 @@
+{
+  "release": "2.10",
+  "action": "group_update",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_update",
+    "body": {
+      "name": "recorded-group",
+      "title": "Updated",
+      "description": "Invented.",
+      "image_url": "https://example.org/logo.png",
+      "extras": [
+        {
+          "key": "region",
+          "value": "south"
+        }
+      ],
+      "users": [
+        {
+          "name": "org-editor",
+          "capacity": "editor"
+        }
+      ],
+      "groups": [
+        {
+          "name": "seeded-parent-group"
+        }
+      ],
+      "id": "bdf66892-d610-4ccd-ae3f-31869be8d1a7"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=group_update",
+      "success": true,
+      "result": {
+        "id": "bdf66892-d610-4ccd-ae3f-31869be8d1a7",
+        "name": "recorded-group",
+        "title": "Updated",
+        "type": "group",
+        "description": "Invented.",
+        "image_url": "https://example.org/logo.png",
+        "created": "2026-12-24T17:41:19.959875",
+        "is_organization": false,
+        "approval_status": "approved",
+        "state": "active",
+        "display_name": "Updated",
+        "extras": [
+          {
+            "id": "3108c985-8cb7-4365-a3fb-c4dbb95a58f5",
+            "group_id": "bdf66892-d610-4ccd-ae3f-31869be8d1a7",
+            "key": "region",
+            "value": "south",
+            "state": "active"
+          }
+        ],
+        "packages": [],
+        "package_count": 0,
+        "tags": [],
+        "groups": [
+          {
+            "id": "5b8001ac-9563-430d-ba13-f6393d57de23",
+            "name": "seeded-parent-group",
+            "title": "Seeded parent group",
+            "type": "group",
+            "description": "",
+            "image_url": "",
+            "created": "2026-12-24T17:41:03.624578",
+            "is_organization": false,
+            "approval_status": "approved",
+            "state": "active",
+            "capacity": "public",
+            "display_name": "Seeded parent group",
+            "package_count": 0,
+            "groups": [],
+            "image_display_url": ""
+          }
+        ],
+        "users": [
+          {
+            "id": "9b2dcaee-07bf-4625-93c5-16ddb23aca32",
+            "name": "org-editor",
+            "fullname": "Edgar Editor",
+            "created": "2026-12-24T17:41:03.000466",
+            "about": "Edgar Editor is invented.",
+            "last_active": "2026-12-24T17:41:07.135675",
+            "activity_streams_email_notifications": false,
+            "sysadmin": false,
+            "state": "active",
+            "image_url": null,
+            "capacity": "editor",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "number_created_packages": 3,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": "https://example.org/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "user_list",
+  "case": "email-in-capitals",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_list",
+    "body": {
+      "email": "ORG-EDITOR@example.org"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=user_list",
+      "success": true,
+      "result": []
+    }
+  }
+}

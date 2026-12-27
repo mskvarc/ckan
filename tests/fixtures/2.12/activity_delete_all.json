@@ -1,0 +1,23 @@
+{
+  "release": "2.12",
+  "action": "activity_delete_all",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/activity_delete_all",
+    "body": {
+      "batch_size": 100
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=activity_delete_all",
+      "success": true,
+      "result": {
+        "message": "Deleted 59 rows from the activity table."
+      }
+    }
+  }
+}

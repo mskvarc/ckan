@@ -1,0 +1,45 @@
+{
+  "release": "2.11",
+  "action": "user_create",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_create",
+    "form": {
+      "name": "recorded-user-with-picture",
+      "email": "recorded-user-with-picture@example.org",
+      "password": "throwaway-password",
+      "image_upload": {
+        "filename": "logo.png",
+        "media_type": "image/png",
+        "content": "PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015Ä"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=user_create",
+      "success": true,
+      "result": {
+        "id": "d8cf4390-0d7b-4385-82c5-17278932519e",
+        "name": "recorded-user-with-picture",
+        "fullname": null,
+        "created": "2026-12-24T17:41:25.077564",
+        "about": null,
+        "last_active": null,
+        "activity_streams_email_notifications": false,
+        "sysadmin": false,
+        "state": "active",
+        "image_url": "2026-12-24-174125.034005logo.png",
+        "display_name": "recorded-user-with-picture",
+        "email_hash": "aca90cfec34982daff0b115f911cc8d3",
+        "number_created_packages": 0,
+        "email": "recorded-user-with-picture@example.org",
+        "apikey": null,
+        "image_display_url": "http://localhost:15511/uploads/user/2026-12-24-174125.034005logo.png"
+      }
+    }
+  }
+}

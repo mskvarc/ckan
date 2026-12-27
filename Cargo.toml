@@ -1,6 +1,156 @@
 [package]
-name = "ckan-v1"
-version = "0.1.0"
+name = "ckan"
+version = "1.0.0"
+authors = ["Matej Škvarč <matej@skvarc.com>"]
 edition = "2024"
+rust-version = "1.89.0"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/mskvarc/ckan"
+documentation = "https://docs.rs/ckan"
+readme = "README.md"
+description = "Typed client for the CKAN Action API: search and publish datasets, transfer files, query the DataStore, and manage organizations and users on open data portals running CKAN 2.10, 2.11 or 2.12, over reqwest or any other HTTP library."
+keywords = ["ckan", "open-data", "dataset", "datastore", "api-client"]
+categories = ["api-bindings", "web-programming::http-client"]
+include = ["/src", "/examples", "/README.md", "/CHANGELOG.md", "/LICENSE-APACHE.md", "/LICENSE-MIT.md"]
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
 
 [dependencies]
+bon = "3.11.0"
+bytes = { version = "1.12.2", optional = true }
+derive_more = { version = "2.1.1", features = ["debug", "display", "is_variant"] }
+futures-core = { version = "0.3.34", default-features = false, optional = true }
+http = { version = "1.6.0", optional = true }
+http-body = { version = "1.1.0", optional = true }
+http-body-util = { version = "0.1.5", default-features = false, optional = true }
+hyper = { version = "1.13.1", default-features = false, features = ["http1", "server"], optional = true }
+hyper-util = { version = "0.1.22", default-features = false, features = ["tokio"], optional = true }
+indexmap = { version = "2.15.0", features = ["serde"] }
+jiff = { version = "1.1.1", default-features = false, features = ["serde", "std"] }
+jstrict = { version = "1.0.0", features = ["serde"] }
+mediatype = "0.23.0"
+reqwest = { version = "0.13.5", default-features = false, optional = true }
+serde = { version = "1.0.230", features = ["derive"] }
+sync_wrapper = { version = "1.0.3", optional = true }
+thiserror = "2.0.24"
+tokio = { version = "1.55.0", default-features = false, features = ["net", "rt"], optional = true }
+url = { version = "2.5.9", features = ["serde"] }
+
+[features]
+default = ["reqwest", "rustls"]
+http = ["dep:bytes", "dep:futures-core", "dep:http", "dep:http-body", "dep:sync_wrapper"]
+native-tls = ["reqwest?/native-tls"]
+reqwest = ["http", "dep:reqwest"]
+reqwest-http2 = ["reqwest", "reqwest/http2"]
+reqwest-system-proxy = ["reqwest", "reqwest/system-proxy"]
+rustls = ["reqwest?/rustls"]
+scripted = ["http", "dep:http-body-util"]
+scripted-server = ["scripted", "dep:hyper", "dep:hyper-util", "dep:tokio"]
+
+[dev-dependencies]
+anyhow = "1.0.105"
+futures-util = { version = "0.3.34", default-features = false }
+peak_alloc = "0.3.0"
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+tokio = { version = "1.55.0", features = ["io-util", "macros", "net", "rt-multi-thread", "sync"] }
+tokio-util = { version = "0.7.20", default-features = false, features = ["io"] }
+toml = { version = "1.2.3", default-features = false, features = ["parse", "serde", "std"] }
+wiremock = "0.6.5"
+
+[[example]]
+name = "change_dataset"
+required-features = ["reqwest"]
+
+[[example]]
+name = "datastore"
+required-features = ["reqwest"]
+
+[[example]]
+name = "download"
+required-features = ["reqwest"]
+
+[[example]]
+name = "organization_members"
+required-features = ["reqwest"]
+
+[[example]]
+name = "plugin_action"
+required-features = ["reqwest"]
+
+[[example]]
+name = "publish_dataset"
+required-features = ["reqwest"]
+
+[[example]]
+name = "search"
+required-features = ["reqwest"]
+
+[[example]]
+name = "several_portals"
+required-features = ["reqwest"]
+
+[[example]]
+name = "site_status"
+required-features = ["reqwest"]
+
+[[test]]
+name = "live"
+path = "tests/live.rs"
+required-features = ["reqwest"]
+
+[[test]]
+name = "memory"
+path = "tests/memory.rs"
+required-features = ["reqwest"]
+
+[[test]]
+name = "releases"
+path = "tests/releases.rs"
+required-features = ["http"]
+
+[[test]]
+name = "scripted"
+path = "tests/scripted.rs"
+required-features = ["reqwest", "scripted-server"]
+
+[[test]]
+name = "wire"
+path = "tests/wire.rs"
+required-features = ["reqwest"]
+
+[lints.rust]
+missing_docs = "deny"
+unreachable_pub = "deny"
+unsafe_code = "forbid"
+unused_qualifications = "deny"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+absolute_paths = "deny"
+allow_attributes_without_reason = "deny"
+arc_with_non_send_sync = "deny"
+await_holding_lock = "deny"
+branches_sharing_code = "warn"
+cast_possible_truncation = "deny"
+cast_possible_wrap = "deny"
+cast_sign_loss = "deny"
+cloned_instead_of_copied = "warn"
+expect_used = "deny"
+future_not_send = "deny"
+get_unwrap = "deny"
+map_unwrap_or = "deny"
+missing_const_for_fn = "warn"
+needless_collect = "warn"
+panic = "deny"
+redundant_clone = "warn"
+todo = "deny"
+unimplemented = "deny"
+unnecessary_self_imports = "warn"
+unreachable = "deny"
+unwrap_used = "deny"
+used_underscore_binding = "warn"
+wildcard_dependencies = "deny"
+wildcard_enum_match_arm = "deny"
+wildcard_imports = "deny"

@@ -1,0 +1,53 @@
+{
+  "release": "2.12",
+  "action": "organization_list_for_user",
+  "case": "another-user",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_list_for_user",
+    "body": {
+      "id": "org-admin",
+      "permission": "manage_group"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_list_for_user",
+      "success": true,
+      "result": [
+        {
+          "id": "6e8c2b8b-ae7c-4e91-8763-513679c4873a",
+          "name": "recorded-managed",
+          "title": "",
+          "type": "organization",
+          "description": "",
+          "image_url": "",
+          "created": "2026-12-24T17:41:21.935308",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active",
+          "capacity": "admin",
+          "display_name": "recorded-managed",
+          "image_display_url": ""
+        },
+        {
+          "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.777294",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active",
+          "capacity": "admin",
+          "display_name": "Seeded organisation",
+          "image_display_url": "https://example.org/logo.png"
+        }
+      ]
+    }
+  }
+}

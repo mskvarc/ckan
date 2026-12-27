@@ -1,0 +1,49 @@
+{
+  "release": "2.11",
+  "action": "organization_update",
+  "case": "without-lists",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_update",
+    "body": {
+      "id": "9ec5a6b1-3fc5-4fc8-a883-fd7062ef0b03",
+      "name": "recorded-organization-lists"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_update",
+      "success": true,
+      "result": {
+        "id": "9ec5a6b1-3fc5-4fc8-a883-fd7062ef0b03",
+        "name": "recorded-organization-lists",
+        "title": "Recorded",
+        "type": "organization",
+        "description": "",
+        "image_url": "",
+        "created": "2026-12-24T17:41:21.960612",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active",
+        "display_name": "Recorded",
+        "extras": [
+          {
+            "id": "ea2e6ff3-77c3-4c1e-8443-5785902fb5be",
+            "group_id": "9ec5a6b1-3fc5-4fc8-a883-fd7062ef0b03",
+            "key": "region",
+            "value": "south",
+            "state": "active"
+          }
+        ],
+        "packages": [],
+        "package_count": 0,
+        "tags": [],
+        "groups": [],
+        "users": [],
+        "image_display_url": ""
+      }
+    }
+  }
+}

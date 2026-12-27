@@ -1,0 +1,27 @@
+{
+  "release": "2.12",
+  "action": "group_create",
+  "case": "id-no-uuid",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_create",
+    "body": {
+      "name": "recorded-group-id-no-uuid",
+      "id": "recorded-group-id-no-uuid"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=group_create",
+      "error": {
+        "id": [
+          "Invalid id provided"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

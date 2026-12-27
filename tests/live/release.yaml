@@ -1,0 +1,53 @@
+# What the services of every release have in common. sites.py extends these three for each release and adds the images,
+# the port, the plugins and the addresses. The credentials are only for these sites, and every port is bound to the
+# loopback address.
+services:
+  database:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: throwaway-password
+    tmpfs: [/var/lib/postgresql/data]
+    volumes: ["./init-db.sql:/docker-entrypoint-initdb.d/init.sql:ro"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ckan -d datastore"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+
+  solr:
+    platform: linux/amd64
+
+  site:
+    platform: linux/amd64
+    volumes: ["./datapusher-token.sh:/docker-entrypoint.d/datapusher-token.sh:ro"]
+    environment:
+      CKAN_STORAGE_PATH: /var/lib/ckan
+      CKAN__STORAGE_PATH: /var/lib/ckan
+      CKAN_SYSADMIN_NAME: site-admin
+      CKAN_SYSADMIN_PASSWORD: throwaway-password
+      CKAN_SYSADMIN_EMAIL: site-admin@example.org
+      # Sysadmins still see the version, so one site can answer both ways.
+      CKAN__HIDE_VERSION: "true"
+      CKAN__AUTH__ALLOW_DATASET_COLLABORATORS: "true"
+      CKAN__ACTIVITY_STREAMS_EMAIL_NOTIFICATIONS: "true"
+      CKAN__DATASTORE__SQLSEARCH__ENABLED: "true"
+      CKAN__DATAPUSHER__URL: http://datapusher:8800/
+      # CKAN submits a new resource in one of these formats by itself, and the job then changes the dataset while a test
+      # is using it. The tests don't upload any such file, and submit what they want pushed themselves.
+      CKAN__DATAPUSHER__FORMATS: xlsx
+      # A search that asks for more only gets this many datasets, so a paging test needs only a few.
+      CKAN__SEARCH__ROWS_MAX: "20"
+      # The same for a table's records. A dump also reads this many at a time.
+      CKAN__DATASTORE__SEARCH__ROWS_MAX: "400"
+      # In megabytes. One test uploads a file so large that we'd notice if it were held in memory.
+      CKAN__MAX_RESOURCE_SIZE: "200"
+      CKAN_SMTP_SERVER: mail:1025
+      CKAN_SMTP_MAIL_FROM: ckan@example.org
+      TZ: UTC
+    healthcheck:
+      # We use Python because the 2.11 image has no curl.
+      test: ["CMD", "python3", "-c", "import urllib.request as u; u.urlopen('http://localhost:5000/api/3/action/status_show', timeout=8)"]
+      interval: 3s
+      timeout: 10s
+      retries: 80
+      start_period: 20s

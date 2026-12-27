@@ -1,0 +1,34 @@
+{
+  "release": "2.11",
+  "action": "member_list",
+  "case": "capacity",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/member_list",
+    "body": {
+      "id": "seeded-organization",
+      "object_type": "user",
+      "capacity": "admin"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=member_list",
+      "success": true,
+      "result": [
+        [
+          "59e9aac5-717e-41b3-a225-b88855a9a00f",
+          "user",
+          "Admin"
+        ],
+        [
+          "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+          "user",
+          "Admin"
+        ]
+      ]
+    }
+  }
+}

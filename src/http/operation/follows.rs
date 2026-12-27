@@ -1,0 +1,29 @@
+//! Operations for following things, and for seeing who follows what.
+
+pub(super) mod am_following_dataset;
+pub(super) mod am_following_group;
+pub(super) mod am_following_user;
+pub(super) mod dataset_followee_count;
+pub(super) mod dataset_followee_list;
+pub(super) mod dataset_follower_count;
+pub(super) mod dataset_follower_list;
+pub(super) mod follow_dataset;
+pub(super) mod follow_group;
+pub(super) mod follow_user;
+pub(super) mod followee_count;
+pub(super) mod followee_list;
+pub(super) mod group_followee_count;
+pub(super) mod group_followee_list;
+pub(super) mod group_follower_count;
+pub(super) mod group_follower_list;
+pub(super) mod organization_followee_count;
+pub(super) mod organization_followee_list;
+pub(super) mod organization_follower_count;
+pub(super) mod organization_follower_list;
+pub(super) mod unfollow_dataset;
+pub(super) mod unfollow_group;
+pub(super) mod unfollow_user;
+pub(super) mod user_followee_count;
+pub(super) mod user_followee_list;
+pub(super) mod user_follower_count;
+pub(super) mod user_follower_list;

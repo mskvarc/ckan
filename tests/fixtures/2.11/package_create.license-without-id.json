@@ -1,0 +1,26 @@
+{
+  "release": "2.11",
+  "action": "package_create",
+  "case": "license-without-id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_create",
+    "body": {
+      "name": "recorded-licensed",
+      "owner_org": "seeded-organization",
+      "license_id": "open-example"
+    }
+  },
+  "response": {
+    "status": 500,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_create",
+      "error": {
+        "__type": "Internal Server Error",
+        "message": "Internal Server Error"
+      },
+      "success": false
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "release": "2.11",
+  "action": "user_autocomplete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_autocomplete",
+    "body": {
+      "q": "org",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=user_autocomplete",
+      "success": true,
+      "result": [
+        {
+          "id": "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+          "name": "site-admin",
+          "fullname": null
+        },
+        {
+          "id": "8f42726b-0a76-48a1-a7ee-b08a10865915",
+          "name": "collaborator",
+          "fullname": "Cole Collaborator"
+        },
+        {
+          "id": "0700a91d-cb5a-463c-93e0-94906ee859af",
+          "name": "outsider",
+          "fullname": "Otto Outsider"
+        }
+      ]
+    }
+  }
+}

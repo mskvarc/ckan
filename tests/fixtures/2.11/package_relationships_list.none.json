@@ -1,0 +1,25 @@
+{
+  "release": "2.11",
+  "action": "package_relationships_list",
+  "case": "none",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationships_list",
+    "body": {
+      "id": "seeded-dataset",
+      "rel": "child_of"
+    }
+  },
+  "response": {
+    "status": 404,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=package_relationships_list",
+      "error": {
+        "__type": "Not Found Error",
+        "message": "Not found: Relationship \"seeded-dataset child_of None\" not found."
+      },
+      "success": false
+    }
+  }
+}

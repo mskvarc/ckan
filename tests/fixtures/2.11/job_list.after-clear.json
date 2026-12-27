@@ -1,0 +1,19 @@
+{
+  "release": "2.11",
+  "action": "job_list",
+  "case": "after-clear",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/job_list",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=job_list",
+      "success": true,
+      "result": []
+    }
+  }
+}

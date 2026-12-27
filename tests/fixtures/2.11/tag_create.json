@@ -1,0 +1,28 @@
+{
+  "release": "2.11",
+  "action": "tag_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_create",
+    "body": {
+      "name": "three",
+      "vocabulary_id": "675d5f6b-7df3-4c90-93b9-7c17a800eeb4"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=tag_create",
+      "success": true,
+      "result": {
+        "id": "19331a61-7144-4c70-bcbe-8cc9e05ec80d",
+        "name": "three",
+        "vocabulary_id": "675d5f6b-7df3-4c90-93b9-7c17a800eeb4",
+        "display_name": "three",
+        "packages": []
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "release": "2.12",
+  "action": "package_relationships_list",
+  "case": "after-patch",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_relationships_list",
+    "body": {
+      "id": "fe1898b6-4ff2-450a-a2f7-6da53d7e91af"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_relationships_list",
+      "success": true,
+      "result": []
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "release": "2.10",
+  "action": "vocabulary_create",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_create",
+    "body": {
+      "name": "recorded-vocabulary",
+      "tags": [
+        {
+          "name": "one"
+        },
+        {
+          "name": "two"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=vocabulary_create",
+      "success": true,
+      "result": {
+        "id": "fc0605b4-ac52-41fa-81ed-638f19f58cbb",
+        "name": "recorded-vocabulary",
+        "tags": [
+          {
+            "id": "48886c86-a41a-47f1-88fd-19f1cffa0367",
+            "name": "one",
+            "vocabulary_id": "fc0605b4-ac52-41fa-81ed-638f19f58cbb",
+            "display_name": "one"
+          },
+          {
+            "id": "22b6df5e-7afc-496c-a913-7790d7a40430",
+            "name": "two",
+            "vocabulary_id": "fc0605b4-ac52-41fa-81ed-638f19f58cbb",
+            "display_name": "two"
+          }
+        ]
+      }
+    }
+  }
+}

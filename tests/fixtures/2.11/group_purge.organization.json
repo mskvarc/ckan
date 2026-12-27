@@ -1,0 +1,21 @@
+{
+  "release": "2.11",
+  "action": "group_purge",
+  "case": "organization",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_purge",
+    "body": {
+      "id": "d1860c58-12c1-4653-941b-f50f14d3d392"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=group_purge",
+      "success": true,
+      "result": null
+    }
+  }
+}

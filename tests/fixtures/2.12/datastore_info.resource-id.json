@@ -1,0 +1,106 @@
+{
+  "release": "2.12",
+  "action": "datastore_info",
+  "case": "resource-id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_info",
+    "body": {
+      "resource_id": "51902edd-55db-44cb-8900-5a2eaa0e8423"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_info",
+      "success": true,
+      "result": {
+        "fields": [
+          {
+            "id": "station",
+            "type": "text",
+            "info": {
+              "label": "Station",
+              "notes": "Name of the station",
+              "type_override": "text"
+            },
+            "schema": {
+              "native_type": "text",
+              "notnull": false,
+              "index_name": "ddb3b11b0f2bfdd724608ae7d177b44f53718c98",
+              "is_index": true,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "reading",
+            "type": "numeric",
+            "schema": {
+              "native_type": "numeric",
+              "notnull": false,
+              "index_name": null,
+              "is_index": false,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "count",
+            "type": "int4",
+            "schema": {
+              "native_type": "integer",
+              "notnull": false,
+              "index_name": "670f39fc820ec18c976b803999c8be515a61c848",
+              "is_index": true,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "measured",
+            "type": "timestamp",
+            "schema": {
+              "native_type": "timestamp without time zone",
+              "notnull": false,
+              "index_name": null,
+              "is_index": false,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "details",
+            "type": "nested",
+            "schema": {
+              "native_type": "nested",
+              "notnull": false,
+              "index_name": null,
+              "is_index": false,
+              "uniquekey": false
+            }
+          },
+          {
+            "id": "labels",
+            "type": "_text",
+            "schema": {
+              "native_type": "text[]",
+              "notnull": false,
+              "index_name": null,
+              "is_index": false,
+              "uniquekey": false
+            }
+          }
+        ],
+        "meta": {
+          "id": "51902edd-55db-44cb-8900-5a2eaa0e8423",
+          "count": 4,
+          "table_type": "BASE TABLE",
+          "size": 8192,
+          "db_size": 8059927,
+          "idx_size": 57344,
+          "aliases": [
+            "seeded_readings"
+          ]
+        }
+      }
+    }
+  }
+}

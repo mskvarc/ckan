@@ -1,0 +1,27 @@
+{
+  "release": "2.12",
+  "action": "organization_create",
+  "case": "id-no-uuid",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_create",
+    "body": {
+      "name": "recorded-organization-id-no-uuid",
+      "id": "recorded-organization-id-no-uuid"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_create",
+      "error": {
+        "id": [
+          "Invalid id provided"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

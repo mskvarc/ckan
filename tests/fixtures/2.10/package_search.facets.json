@@ -1,0 +1,67 @@
+{
+  "release": "2.10",
+  "action": "package_search",
+  "case": "facets",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_search",
+    "body": {
+      "rows": 0,
+      "facet.field": [
+        "organization",
+        "tags"
+      ],
+      "facet.limit": 5,
+      "facet.mincount": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_search",
+      "success": true,
+      "result": {
+        "count": 2,
+        "facets": {
+          "organization": {
+            "seeded-organization": 2
+          },
+          "tags": {
+            "seeded": 1,
+            "water quality": 1
+          }
+        },
+        "results": [],
+        "sort": "score desc, metadata_modified desc",
+        "search_facets": {
+          "organization": {
+            "title": "organization",
+            "items": [
+              {
+                "name": "seeded-organization",
+                "display_name": "Seeded organisation",
+                "count": 2
+              }
+            ]
+          },
+          "tags": {
+            "title": "tags",
+            "items": [
+              {
+                "name": "water quality",
+                "display_name": "water quality",
+                "count": 1
+              },
+              {
+                "name": "seeded",
+                "display_name": "seeded",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

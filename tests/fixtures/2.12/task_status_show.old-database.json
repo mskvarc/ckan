@@ -1,0 +1,31 @@
+{
+  "release": "2.12",
+  "action": "task_status_show",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/task_status_show",
+    "body": {
+      "id": "6b8bc2ba-dccc-4e73-af28-62ed385d2044"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=task_status_show",
+      "success": true,
+      "result": {
+        "id": "6b8bc2ba-dccc-4e73-af28-62ed385d2044",
+        "entity_id": "recorded-old-entity",
+        "entity_type": "resource",
+        "task_type": "recorded",
+        "key": "old",
+        "value": "1",
+        "state": null,
+        "error": null,
+        "last_updated": null
+      }
+    }
+  }
+}

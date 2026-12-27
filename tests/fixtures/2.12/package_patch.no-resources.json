@@ -1,0 +1,93 @@
+{
+  "release": "2.12",
+  "action": "package_patch",
+  "case": "no-resources",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_patch",
+    "body": {
+      "id": "6de11b00-f0b7-4779-986b-aaa754506bcd",
+      "resources": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=package_patch",
+      "success": true,
+      "result": {
+        "author": "Ada Author",
+        "author_email": "ada.author@example.org",
+        "creator_user_id": "dbf7eb20-9459-402c-b972-feee95506298",
+        "id": "6de11b00-f0b7-4779-986b-aaa754506bcd",
+        "isopen": true,
+        "license_id": "cc-by",
+        "license_title": "Creative Commons Attribution",
+        "license_url": "http://www.opendefinition.org/licenses/cc-by",
+        "maintainer": "Mika Maintainer",
+        "maintainer_email": "mika.maintainer@example.org",
+        "metadata_created": "2026-12-24T17:41:09.252472",
+        "metadata_modified": "2026-12-24T17:41:09.525138",
+        "name": "recorded-patched",
+        "notes": "An invented dataset.",
+        "num_resources": 0,
+        "num_tags": 2,
+        "organization": {
+          "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+          "name": "seeded-organization",
+          "title": "Seeded organisation",
+          "type": "organization",
+          "description": "An invented organisation for tests.",
+          "image_url": "https://example.org/logo.png",
+          "created": "2026-12-24T17:41:03.777294",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "bfeb306b-a459-458b-9e0a-4d4369340746",
+        "private": false,
+        "state": "active",
+        "title": "Kept",
+        "type": "dataset",
+        "url": "https://example.org/dataset",
+        "version": "1.0",
+        "extras": [
+          {
+            "key": "frequency",
+            "value": "monthly"
+          }
+        ],
+        "groups": [
+          {
+            "description": "An invented group for tests.",
+            "display_name": "Seeded group",
+            "id": "aca434a1-eb11-4d38-bf56-fb4710a96efb",
+            "image_display_url": "https://example.org/logo.png",
+            "name": "seeded-group",
+            "title": "Seeded group"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "air quality",
+            "id": "2b38bcaf-3096-4fb7-93e2-00a10d1f7be0",
+            "name": "air quality",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "recorded",
+            "id": "529a133a-c955-4020-9118-2b268953baa7",
+            "name": "recorded",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

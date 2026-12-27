@@ -1,0 +1,30 @@
+{
+  "release": "2.12",
+  "action": "api_token_create",
+  "case": "without-lifetime",
+  "user": "org-editor",
+  "request": {
+    "path": "/api/3/action/api_token_create",
+    "body": {
+      "user": "org-editor",
+      "name": "recorded"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=api_token_create",
+      "error": {
+        "expires_in": [
+          "Missing value"
+        ],
+        "unit": [
+          "Missing value"
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

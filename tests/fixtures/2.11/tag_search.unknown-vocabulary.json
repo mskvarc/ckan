@@ -1,0 +1,25 @@
+{
+  "release": "2.11",
+  "action": "tag_search",
+  "case": "unknown-vocabulary",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/tag_search",
+    "body": {
+      "vocabulary_id": "no-such-vocabulary",
+      "query": "seeded"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=tag_search",
+      "success": true,
+      "result": {
+        "count": 0,
+        "results": []
+      }
+    }
+  }
+}

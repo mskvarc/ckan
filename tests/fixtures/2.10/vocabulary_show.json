@@ -1,0 +1,38 @@
+{
+  "release": "2.10",
+  "action": "vocabulary_show",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/vocabulary_show",
+    "body": {
+      "id": "seeded-vocabulary"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=vocabulary_show",
+      "success": true,
+      "result": {
+        "id": "9d9e2219-6df6-4ef6-b327-d5ed9352389f",
+        "name": "seeded-vocabulary",
+        "tags": [
+          {
+            "id": "fd9d5bac-918d-49dd-b131-5fc2b8efad39",
+            "name": "alpha",
+            "vocabulary_id": "9d9e2219-6df6-4ef6-b327-d5ed9352389f",
+            "display_name": "alpha"
+          },
+          {
+            "id": "b98a8938-d32c-45fd-8b37-6b7de0edf266",
+            "name": "beta",
+            "vocabulary_id": "9d9e2219-6df6-4ef6-b327-d5ed9352389f",
+            "display_name": "beta"
+          }
+        ]
+      }
+    }
+  }
+}

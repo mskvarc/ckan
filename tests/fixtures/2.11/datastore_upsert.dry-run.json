@@ -1,0 +1,39 @@
+{
+  "release": "2.11",
+  "action": "datastore_upsert",
+  "case": "dry-run",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_upsert",
+    "body": {
+      "resource_id": "c2b2eaec-d13e-4791-9777-0d8ad49b734d",
+      "records": [
+        {
+          "station": "Dry",
+          "count": 7
+        }
+      ],
+      "method": "insert",
+      "dry_run": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_upsert",
+      "success": true,
+      "result": {
+        "dry_run": true,
+        "method": "insert",
+        "resource_id": "c2b2eaec-d13e-4791-9777-0d8ad49b734d",
+        "records": [
+          {
+            "station": "Dry",
+            "count": 7
+          }
+        ]
+      }
+    }
+  }
+}

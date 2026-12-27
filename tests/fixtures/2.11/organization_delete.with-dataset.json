@@ -1,0 +1,24 @@
+{
+  "release": "2.11",
+  "action": "organization_delete",
+  "case": "with-dataset",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_delete",
+    "body": {
+      "id": "23dc11cf-0a6e-4fef-a545-f1da90c379ad"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_delete",
+      "error": {
+        "message": "Organization cannot be deleted while it still has datasets",
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

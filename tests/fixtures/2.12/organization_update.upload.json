@@ -1,0 +1,63 @@
+{
+  "release": "2.12",
+  "action": "organization_update",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_update",
+    "form": {
+      "id": "7c9a7a54-dbb4-4946-99fd-3563b459f934",
+      "name": "recorded-organization-image",
+      "image_upload": {
+        "filename": "logo.png",
+        "media_type": "image/png",
+        "content": "PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015Ä"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_update",
+      "success": true,
+      "result": {
+        "id": "7c9a7a54-dbb4-4946-99fd-3563b459f934",
+        "name": "recorded-organization-image",
+        "title": "",
+        "type": "organization",
+        "description": "",
+        "image_url": "2026-12-24-174120.583618logo.png",
+        "created": "2026-12-24T17:41:20.535681",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active",
+        "extras": [],
+        "display_name": "recorded-organization-image",
+        "packages": [],
+        "package_count": 0,
+        "groups": [],
+        "users": [
+          {
+            "id": "dbf7eb20-9459-402c-b972-feee95506298",
+            "name": "site-admin",
+            "fullname": null,
+            "created": "2026-12-24T17:40:54.539183",
+            "about": null,
+            "last_active": "2026-12-24T17:41:03.083657",
+            "activity_streams_email_notifications": false,
+            "sysadmin": true,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "number_created_packages": 10,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": "http://localhost:15512/file/public-download/groups/2026-12-24-174120.583618logo.png"
+      }
+    }
+  }
+}

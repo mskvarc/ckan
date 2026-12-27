@@ -1,0 +1,87 @@
+{
+  "release": "2.10",
+  "action": "package_show",
+  "case": "old-database",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_show",
+    "body": {
+      "id": "recorded-old"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=package_show",
+      "success": true,
+      "result": {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+        "id": "abf7f33c-3254-4575-ade6-4114b7be91f6",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-12-24T17:41:59.447128",
+        "metadata_modified": "2026-12-24T17:41:59.447132",
+        "name": "recorded-old",
+        "notes": null,
+        "num_resources": 1,
+        "num_tags": 0,
+        "organization": {
+          "id": "e738854b-a376-4b49-9d4b-a04d366c405b",
+          "name": "recorded-old-organization",
+          "title": null,
+          "type": "organization",
+          "description": null,
+          "image_url": null,
+          "created": null,
+          "is_organization": null,
+          "approval_status": null,
+          "state": "active"
+        },
+        "owner_org": "e738854b-a376-4b49-9d4b-a04d366c405b",
+        "private": null,
+        "state": "active",
+        "title": "recorded-old",
+        "type": "dataset",
+        "url": null,
+        "version": null,
+        "extras": [
+          {
+            "key": "empty",
+            "value": null
+          }
+        ],
+        "resources": [
+          {
+            "cache_last_updated": null,
+            "cache_url": null,
+            "datastore_active": false,
+            "description": null,
+            "id": "03b2ad43-2611-49a3-bb0a-76238756768b",
+            "last_modified": null,
+            "metadata_modified": null,
+            "mimetype": null,
+            "mimetype_inner": null,
+            "name": "recorded-old-resource",
+            "package_id": "abf7f33c-3254-4575-ade6-4114b7be91f6",
+            "position": null,
+            "resource_type": null,
+            "size": null,
+            "state": "active",
+            "url": "https://example.org/old.csv",
+            "url_type": null
+          }
+        ],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "release": "2.10",
+  "action": "task_status_delete",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/task_status_delete",
+    "body": {
+      "id": "55d07185-2207-4610-a192-5d2f7a7b24dc"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=task_status_delete",
+      "success": true,
+      "result": null
+    }
+  }
+}

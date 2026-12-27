@@ -1,0 +1,29 @@
+{
+  "release": "2.11",
+  "action": "datastore_search",
+  "case": "doubled-dollar",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "d06cd5ad-666b-4db7-b305-cecfdb3ae871",
+      "filters": {
+        "$$price": 1.5
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_search",
+      "error": {
+        "filters": [
+          "invalid value \"$$price\""
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

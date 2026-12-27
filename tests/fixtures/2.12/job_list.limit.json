@@ -1,0 +1,28 @@
+{
+  "release": "2.12",
+  "action": "job_list",
+  "case": "limit",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/job_list",
+    "body": {
+      "limit": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=job_list",
+      "success": true,
+      "result": [
+        {
+          "id": "5d0abdb7-85e3-4aea-847a-4bfdf3214dc9",
+          "title": "A test job",
+          "created": "2026-12-24T17:41:41",
+          "queue": "recorded"
+        }
+      ]
+    }
+  }
+}

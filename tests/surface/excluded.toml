@@ -1,0 +1,256 @@
+# What the typed operations leave out. The coverage test fails on an entry that no supported release has.
+
+# Actions with no typed operation. You can still call them through the public `Operation` trait.
+[actions]
+site_read = "exists only in 2.10, and only returns true"
+get_site_user = "internal to CKAN, and returns the API key of a sysadmin"
+datapusher_hook = "the callback the DataPusher service calls, not a call a client makes"
+
+# Arguments that an operation doesn't offer. It has to offer every other argument that its action has on some release.
+
+[[arguments]]
+actions = ["group_list", "organization_list"]
+names = ["order_by"]
+reason = "deprecated by CKAN: `sort` replaces it"
+
+[[arguments]]
+actions = ["group_list", "group_show", "organization_list", "organization_show"]
+names = ["include_tags"]
+reason = "deprecated by CKAN, and gone in 2.12: a group has no tags"
+
+[[arguments]]
+actions = ["current_package_list_with_resources"]
+names = ["page"]
+reason = "deprecated by CKAN: `offset` replaces it"
+
+[[arguments]]
+actions = ["tag_autocomplete", "tag_list", "tag_search"]
+names = ["fields"]
+reason = "deprecated by CKAN: `query` replaces it"
+
+[[arguments]]
+actions = ["tag_autocomplete", "tag_list", "tag_search"]
+names = ["q"]
+reason = "another name of `query`"
+
+[[arguments]]
+actions = ["tag_list"]
+names = ["limit", "offset"]
+reason = "not documented, and ignored without a `query`: `tag_search` takes them"
+
+[[arguments]]
+actions = ["config_option_update"]
+names = ["key"]
+reason = "it stands for the name of a setting in the documentation, and CKAN refuses it"
+
+[[arguments]]
+actions = ["config_option_update"]
+names = ["clear_logo_upload"]
+reason = "CKAN takes it and does nothing: an empty `ckan.site_logo` removes the logo"
+
+[[arguments]]
+actions = ["file_owner_scan"]
+names = ["filters"]
+reason = "CKAN makes it from the owner"
+
+[[arguments]]
+actions = ["package_show", "resource_show"]
+names = ["include_tracking"]
+reason = "deprecated by CKAN, and gone in 2.11"
+
+[[arguments]]
+actions = ["datastore_search"]
+names = ["total_estimation_threshold"]
+reason = "deprecated by CKAN: 2.12 ignores it"
+
+[[arguments]]
+actions = ["datapusher_status", "datapusher_submit", "datastore_create", "datastore_delete", "datastore_records_delete", "datastore_search", "datastore_upsert"]
+names = ["id"]
+reason = "another name of `resource_id`"
+
+[[arguments]]
+actions = ["datastore_info"]
+names = ["resource_id"]
+reason = "2.10 documents it and then refuses the call: it reads only `id`, which every release takes"
+
+[[arguments]]
+actions = ["package_show"]
+names = ["name_or_id"]
+reason = "another name of `id`"
+
+[[arguments]]
+actions = ["api_token_list"]
+names = ["user"]
+reason = "another name of `user_id`"
+
+[[arguments]]
+actions = ["group_member_delete", "organization_member_delete"]
+names = ["user_id"]
+reason = "another name of `username`"
+
+[[arguments]]
+actions = ["group_activity_list", "organization_activity_list", "user_activity_list"]
+names = ["exclude_activity_types"]
+reason = "part of a schema shared with `package_activity_list`, which alone reads it"
+
+[[arguments]]
+actions = ["user_activity_list"]
+names = ["activity_types", "include_hidden_activity"]
+reason = "part of a schema shared with the lists of other records: it is not read for a user"
+
+[[arguments]]
+actions = ["recently_changed_packages_activity_list"]
+names = ["after", "before"]
+reason = "part of a schema shared with `dashboard_activity_list`: it is not read here"
+
+[[arguments]]
+actions = ["activity_create"]
+names = ["revision_id"]
+reason = "CKAN removes it unread"
+
+[[arguments]]
+actions = ["user_patch", "user_update"]
+names = ["with_apitoken"]
+reason = "documented by reference to `user_create`, which alone reads it"
+
+[[arguments]]
+actions = [
+    "am_following_user",
+    "dataset_followee_count",
+    "dataset_followee_list",
+    "follow_user",
+    "followee_count",
+    "group_followee_count",
+    "group_followee_list",
+    "organization_followee_count",
+    "organization_followee_list",
+    "unfollow_user",
+    "user_followee_count",
+    "user_followee_list",
+    "user_follower_count",
+    "user_follower_list",
+]
+names = ["q"]
+reason = "part of a schema shared with `followee_list`, which alone reads it"
+
+[[arguments]]
+actions = ["format_autocomplete", "package_autocomplete"]
+names = ["ignore_self"]
+reason = "part of a schema shared with `user_autocomplete`, which alone reads it"
+
+[[arguments]]
+actions = ["package_search"]
+names = ["fq"]
+reason = "`fq_list` takes the same filters one by one"
+
+[[arguments]]
+actions = ["package_search"]
+names = ["facet"]
+reason = "values are counted when `facet.field` names a field, and not otherwise"
+
+[[arguments]]
+actions = ["package_search"]
+names = ["fl"]
+reason = "returns the fields of the search index in place of datasets"
+
+[[arguments]]
+actions = ["package_create", "package_patch", "package_update"]
+names = ["relationships_as_object", "relationships_as_subject"]
+reason = "2.10 and 2.11 lose the other dataset, and 2.12 fails: `package_relationship_create` creates a relationship"
+
+[[arguments]]
+actions = ["package_create", "package_patch", "package_update"]
+names = ["tag_string"]
+reason = "another way to write `tags`, for the form of the web interface"
+
+[[arguments]]
+actions = ["package_revise"]
+names = ["match", "update"]
+reason = "the flattened keys `match__` and `update__` say the same, and reach every field"
+
+[[arguments]]
+actions = ["package_relationship_update"]
+names = ["id"]
+reason = "CKAN does not read it: the datasets and the type say which relationship is meant"
+
+[[arguments]]
+actions = ["resource_search"]
+names = ["fields"]
+reason = "part of the schema that CKAN does not read"
+
+[[arguments]]
+actions = ["resource_create", "resource_patch", "resource_update"]
+names = ["datastore_active", "tracking_summary"]
+reason = "CKAN writes it. A draft made from a resource sends `datastore_active` back"
+
+[[arguments]]
+actions = ["resource_create"]
+names = ["clear_upload"]
+reason = "a new resource has no file to remove"
+
+[[arguments]]
+actions = ["resource_patch", "resource_update"]
+names = ["package_id"]
+reason = "CKAN ignores it: a resource stays in its dataset"
+
+[[arguments]]
+actions = ["resource_view_create"]
+names = ["config"]
+reason = "CKAN documents it and refuses it: the configuration stands beside the other arguments"
+
+[[arguments]]
+actions = ["resource_view_update"]
+names = ["resource_id"]
+reason = "a view stays with its resource, and CKAN refuses any other"
+
+[[arguments]]
+actions = ["organization_list"]
+names = ["groups"]
+reason = "CKAN writes `organizations` over it"
+
+[[arguments]]
+actions = ["group_create", "group_patch", "group_update", "organization_create", "organization_patch", "organization_update"]
+names = ["is_organization"]
+reason = "CKAN sets it: the action says which of the two it is"
+
+[[arguments]]
+actions = ["group_patch", "group_update", "organization_patch", "organization_update"]
+names = ["type"]
+reason = "CKAN refuses any other than the group has"
+
+[[arguments]]
+actions = ["organization_create", "organization_patch", "organization_update"]
+names = ["packages"]
+reason = "it does not make the organization the owner of a dataset: `owner_org` of the dataset does"
+
+[[arguments]]
+actions = ["group_create", "group_patch", "group_update", "organization_create", "organization_patch", "organization_update", "user_create", "user_patch", "user_update"]
+names = ["image_display_url"]
+reason = "CKAN makes it from `image_url`"
+
+[[arguments]]
+actions = ["group_create", "group_patch", "group_update", "organization_create", "organization_patch", "organization_update", "user_create", "user_patch", "user_update"]
+names = ["clear_upload"]
+reason = "CKAN takes it and does nothing: an empty `image_url` removes the image"
+
+[[arguments]]
+actions = ["group_list_authz"]
+names = ["available_only"]
+reason = "it leaves out the groups of a dataset that only a plugin can name, and does nothing in a call"
+
+[[arguments]]
+actions = ["api_token_create"]
+names = ["plugin_extras"]
+reason = "CKAN checks it and does not store it"
+
+# Arguments the generator doesn't find. An operation has to offer these too.
+
+[[unlisted]]
+actions = ["package_search"]
+names = ["bf", "boost", "defType", "mm", "tie"]
+reason = "named only in the text of the documentation, and allowed by VALID_SOLR_PARAMETERS in ckan/lib/search/query.py"
+
+[[unlisted]]
+actions = ["api_token_create"]
+names = ["expires_in", "unit"]
+reason = "added by the bundled `expire_api_token` plugin, which registers no action"

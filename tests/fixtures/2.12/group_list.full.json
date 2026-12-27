@@ -1,0 +1,93 @@
+{
+  "release": "2.12",
+  "action": "group_list",
+  "case": "full",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_list",
+    "body": {
+      "groups": [
+        "seeded-group"
+      ],
+      "all_fields": true,
+      "include_dataset_count": true,
+      "include_extras": true,
+      "include_users": true,
+      "include_groups": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=group_list",
+      "success": true,
+      "result": [
+        {
+          "approval_status": "approved",
+          "created": "2026-12-24T17:41:03.926861",
+          "description": "An invented group for tests.",
+          "display_name": "Seeded group",
+          "id": "aca434a1-eb11-4d38-bf56-fb4710a96efb",
+          "image_display_url": "https://example.org/logo.png",
+          "image_url": "https://example.org/logo.png",
+          "is_organization": false,
+          "name": "seeded-group",
+          "num_followers": 0,
+          "package_count": 4,
+          "state": "active",
+          "title": "Seeded group",
+          "type": "group",
+          "extras": [
+            {
+              "key": "region",
+              "value": "north"
+            }
+          ],
+          "groups": [
+            {
+              "capacity": "public",
+              "name": "seeded-parent-group"
+            }
+          ],
+          "users": [
+            {
+              "about": "Mona Member is invented.",
+              "activity_streams_email_notifications": false,
+              "capacity": "member",
+              "created": "2026-12-24T17:41:03.387694",
+              "display_name": "Mona Member",
+              "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+              "fullname": "Mona Member",
+              "id": "7752bf8f-aab9-4411-b280-d100e71197dc",
+              "image_display_url": null,
+              "image_url": null,
+              "last_active": "2026-12-24T17:41:06.722922",
+              "name": "org-member",
+              "number_created_packages": 0,
+              "state": "active",
+              "sysadmin": false
+            },
+            {
+              "about": null,
+              "activity_streams_email_notifications": false,
+              "capacity": "admin",
+              "created": "2026-12-24T17:40:54.539183",
+              "display_name": "site-admin",
+              "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+              "fullname": null,
+              "id": "dbf7eb20-9459-402c-b972-feee95506298",
+              "image_display_url": null,
+              "image_url": null,
+              "last_active": "2026-12-24T17:41:03.083657",
+              "name": "site-admin",
+              "number_created_packages": 10,
+              "state": "active",
+              "sysadmin": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

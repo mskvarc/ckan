@@ -1,0 +1,90 @@
+{
+  "release": "2.11",
+  "action": "organization_patch",
+  "case": "extra-id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_patch",
+    "body": {
+      "id": "47f422f5-9fcd-4101-a642-f81abce31de0",
+      "extras": [
+        {
+          "id": "82be259a-e119-44ef-ad9a-a32bc60d0c70",
+          "key": "region",
+          "value": "north"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=organization_patch",
+      "success": true,
+      "result": {
+        "id": "47f422f5-9fcd-4101-a642-f81abce31de0",
+        "name": "recorded-managed",
+        "title": "",
+        "type": "organization",
+        "description": "",
+        "image_url": "",
+        "created": "2026-12-24T17:41:23.763047",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active",
+        "display_name": "recorded-managed",
+        "extras": [
+          {
+            "id": "fd447d16-387b-4861-b20f-813a5d84cc55",
+            "group_id": "47f422f5-9fcd-4101-a642-f81abce31de0",
+            "key": "region",
+            "value": "north",
+            "state": "active"
+          }
+        ],
+        "packages": [],
+        "package_count": 0,
+        "tags": [],
+        "groups": [],
+        "users": [
+          {
+            "id": "59e9aac5-717e-41b3-a225-b88855a9a00f",
+            "name": "org-admin",
+            "fullname": "Olga Admin",
+            "created": "2026-12-24T17:41:02.522506",
+            "about": "Olga Admin is invented.",
+            "last_active": null,
+            "activity_streams_email_notifications": false,
+            "sysadmin": false,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "Olga Admin",
+            "email_hash": "071c016209b09036a75c6ede71bb63de",
+            "number_created_packages": 0,
+            "image_display_url": null
+          },
+          {
+            "id": "a80822a8-59e0-4255-9c1b-ac9fd51667e8",
+            "name": "site-admin",
+            "fullname": null,
+            "created": "2026-12-24T17:40:49.263460",
+            "about": null,
+            "last_active": "2026-12-24T17:41:02.458169",
+            "activity_streams_email_notifications": false,
+            "sysadmin": true,
+            "state": "active",
+            "image_url": null,
+            "capacity": "admin",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "number_created_packages": 11,
+            "image_display_url": null
+          }
+        ],
+        "image_display_url": ""
+      }
+    }
+  }
+}

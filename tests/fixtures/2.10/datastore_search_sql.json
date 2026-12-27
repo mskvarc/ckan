@@ -1,0 +1,43 @@
+{
+  "release": "2.10",
+  "action": "datastore_search_sql",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search_sql",
+    "body": {
+      "sql": "SELECT station, count FROM \"b2f9a417-35ab-4154-8cb6-70d0689c8768\" ORDER BY count LIMIT 2"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=datastore_search_sql",
+      "success": true,
+      "result": {
+        "sql": "SELECT station, count FROM \"b2f9a417-35ab-4154-8cb6-70d0689c8768\" ORDER BY count LIMIT 2",
+        "records": [
+          {
+            "station": "North",
+            "count": 1
+          },
+          {
+            "station": "South",
+            "count": 2
+          }
+        ],
+        "fields": [
+          {
+            "id": "station",
+            "type": "text"
+          },
+          {
+            "id": "count",
+            "type": "int4"
+          }
+        ]
+      }
+    }
+  }
+}

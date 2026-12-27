@@ -1,0 +1,58 @@
+name: live
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: live-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_PROFILE_DEV_DEBUG: line-tables-only
+  CARGO_PROFILE_TEST_DEBUG: line-tables-only
+
+jobs:
+  releases:
+    name: read the supported releases
+    runs-on: ubuntu-24.04
+    outputs:
+      names: ${{ steps.read.outputs.names }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - id: read
+        run: |
+          set -euo pipefail
+          names="$(python3 -I -c 'import json, tomllib; print(json.dumps([release["name"] for release in tomllib.load(open("tests/releases.toml", "rb"))["release"]]))')"
+          echo "names=${names}" >> "$GITHUB_OUTPUT"
+
+  live:
+    name: CKAN ${{ matrix.release }}
+    needs: releases
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        release: ${{ fromJSON(needs.releases.outputs.names) }}
+    env:
+      CKAN_LIVE_RELEASES: ${{ matrix.release }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Install pinned toolchain
+        run: rustup toolchain install --profile minimal
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+        with:
+          save-if: ${{ github.ref == 'refs/heads/main' }}
+      # Built before the site starts, because a site that shares the machine with a busy compiler can miss its health
+      # check.
+      - run: cargo test --all-features --locked --test live --no-run
+      - run: bash tests/live/sites.sh up
+      - run: cargo test --all-features --locked --test live -- --ignored
+      - name: Show the log of the site
+        if: failure()
+        run: docker logs --tail 300 "ckan-client-sites-site-${CKAN_LIVE_RELEASES//./-}-1"

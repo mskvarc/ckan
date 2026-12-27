@@ -1,0 +1,19 @@
+{
+  "release": "2.11",
+  "action": "dashboard_mark_activities_old",
+  "case": null,
+  "user": "collaborator",
+  "request": {
+    "path": "/api/3/action/dashboard_mark_activities_old",
+    "body": {}
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=dashboard_mark_activities_old",
+      "success": true,
+      "result": null
+    }
+  }
+}

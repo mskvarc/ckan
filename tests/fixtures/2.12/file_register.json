@@ -1,0 +1,36 @@
+{
+  "release": "2.12",
+  "action": "file_register",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/file_register",
+    "body": {
+      "location": "recorded-untracked.txt",
+      "storage": "default"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=file_register",
+      "success": true,
+      "result": {
+        "name": "recorded-untracked.txt",
+        "location": "recorded-untracked.txt",
+        "storage": "default",
+        "content_type": "text/plain",
+        "size": 18,
+        "hash": "826f5637eb0b3944a8d695735daebd7d",
+        "algorithm": "md5",
+        "created": "2026-12-24T17:41:47.616169+00:00",
+        "storage_data": {},
+        "id": "98775ea3-ae74-4a5e-a7c3-fa1b65cca4d3",
+        "owner_type": "user",
+        "owner_id": "dbf7eb20-9459-402c-b972-feee95506298",
+        "pinned": false
+      }
+    }
+  }
+}

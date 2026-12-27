@@ -1,0 +1,63 @@
+{
+  "release": "2.10",
+  "action": "group_create",
+  "case": "upload",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_create",
+    "form": {
+      "name": "recorded-group-with-logo",
+      "image_upload": {
+        "filename": "logo.png",
+        "media_type": "image/png",
+        "content": "PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\b\u0006\u0000\u0000\u0000\u001f\u0015Ä"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=group_create",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:20.030023",
+        "description": "",
+        "display_name": "recorded-group-with-logo",
+        "id": "37be6080-2028-4121-a3d1-e12aa948e19b",
+        "image_display_url": "http://localhost:15510/uploads/group/2026-12-24-174120.023915logo.png",
+        "image_url": "2026-12-24-174120.023915logo.png",
+        "is_organization": false,
+        "name": "recorded-group-with-logo",
+        "num_followers": 0,
+        "package_count": 0,
+        "state": "active",
+        "title": "",
+        "type": "group",
+        "users": [
+          {
+            "about": null,
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:40:50.030809",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "fullname": null,
+            "id": "41bb20c3-3641-44cb-957c-b261ea604b4e",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:02.785583",
+            "name": "site-admin",
+            "number_created_packages": 12,
+            "state": "active",
+            "sysadmin": true
+          }
+        ],
+        "extras": [],
+        "tags": [],
+        "groups": []
+      }
+    }
+  }
+}

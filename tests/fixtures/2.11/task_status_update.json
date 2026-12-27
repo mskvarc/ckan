@@ -1,0 +1,38 @@
+{
+  "release": "2.11",
+  "action": "task_status_update",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/task_status_update",
+    "body": {
+      "entity_id": "b50b3313-b078-413c-9056-352848ac3a93",
+      "entity_type": "resource",
+      "task_type": "recorded-task",
+      "key": "recorded",
+      "value": "1",
+      "state": "pending",
+      "error": "none",
+      "last_updated": "2025-01-01T00:00:00"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=task_status_update",
+      "success": true,
+      "result": {
+        "id": "e75a563a-9757-458a-b0ed-54170c9310e7",
+        "entity_id": "b50b3313-b078-413c-9056-352848ac3a93",
+        "entity_type": "resource",
+        "task_type": "recorded-task",
+        "key": "recorded",
+        "value": "1",
+        "state": "pending",
+        "error": "none",
+        "last_updated": "2025-01-01T00:00:00"
+      }
+    }
+  }
+}

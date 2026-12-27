@@ -1,0 +1,27 @@
+{
+  "release": "2.10",
+  "action": "user_patch",
+  "case": "name",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_patch",
+    "body": {
+      "id": "189319f2-18c0-419c-ad4d-402a8adc4b67",
+      "name": "recorded-user-renamed"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15510/api/3/action/help_show?name=user_patch",
+      "error": {
+        "name": [
+          "That login name can not be modified."
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

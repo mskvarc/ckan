@@ -1,0 +1,33 @@
+{
+  "release": "2.12",
+  "action": "datastore_upsert",
+  "case": "wrong-type",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_upsert",
+    "body": {
+      "resource_id": "214215bf-e119-427f-9192-066084429409",
+      "records": [
+        {
+          "station": "x",
+          "count": "many"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=datastore_upsert",
+      "error": {
+        "records": [
+          "invalid input syntax for type integer: \"many\""
+        ],
+        "records_row": 0,
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

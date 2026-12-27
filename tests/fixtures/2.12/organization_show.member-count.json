@@ -1,0 +1,120 @@
+{
+  "release": "2.12",
+  "action": "organization_show",
+  "case": "member-count",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/organization_show",
+    "body": {
+      "id": "seeded-organization",
+      "include_member_count": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=organization_show",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:03.777294",
+        "description": "An invented organisation for tests.",
+        "display_name": "Seeded organisation",
+        "id": "bfeb306b-a459-458b-9e0a-4d4369340746",
+        "image_display_url": "https://example.org/logo.png",
+        "image_url": "https://example.org/logo.png",
+        "is_organization": true,
+        "member_count": 4,
+        "name": "seeded-organization",
+        "num_followers": 1,
+        "package_count": 13,
+        "state": "active",
+        "title": "Seeded organisation",
+        "type": "organization",
+        "extras": [
+          {
+            "key": "region",
+            "value": "north"
+          }
+        ],
+        "groups": [
+          {
+            "capacity": "public",
+            "name": "seeded-parent-organization"
+          }
+        ],
+        "users": [
+          {
+            "about": "Olga Admin is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:41:03.181150",
+            "display_name": "Olga Admin",
+            "email_hash": "071c016209b09036a75c6ede71bb63de",
+            "fullname": "Olga Admin",
+            "id": "d83c68c5-ba7e-4f87-8891-7808033f9bf0",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": null,
+            "name": "org-admin",
+            "number_created_packages": 0,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": "Edgar Editor is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "editor",
+            "created": "2026-12-24T17:41:03.288159",
+            "display_name": "Edgar Editor",
+            "email_hash": "3ca676ea001e6066e190f860c7dc651e",
+            "fullname": "Edgar Editor",
+            "id": "52e0b3a1-fa6f-45ec-9c41-7abf253ea5f1",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:07.069772",
+            "name": "org-editor",
+            "number_created_packages": 2,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": "Mona Member is invented.",
+            "activity_streams_email_notifications": false,
+            "capacity": "member",
+            "created": "2026-12-24T17:41:03.387694",
+            "display_name": "Mona Member",
+            "email_hash": "b47d4af0308f8cd75c0ad32e8adcf02f",
+            "fullname": "Mona Member",
+            "id": "7752bf8f-aab9-4411-b280-d100e71197dc",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:06.722922",
+            "name": "org-member",
+            "number_created_packages": 0,
+            "state": "active",
+            "sysadmin": false
+          },
+          {
+            "about": null,
+            "activity_streams_email_notifications": false,
+            "capacity": "admin",
+            "created": "2026-12-24T17:40:54.539183",
+            "display_name": "site-admin",
+            "email_hash": "2219f0d924464ba753f0e1720956aa8b",
+            "fullname": null,
+            "id": "dbf7eb20-9459-402c-b972-feee95506298",
+            "image_display_url": null,
+            "image_url": null,
+            "last_active": "2026-12-24T17:41:03.083657",
+            "name": "site-admin",
+            "number_created_packages": 10,
+            "state": "active",
+            "sysadmin": true
+          }
+        ]
+      }
+    }
+  }
+}

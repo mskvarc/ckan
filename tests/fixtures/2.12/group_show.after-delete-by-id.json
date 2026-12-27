@@ -1,0 +1,39 @@
+{
+  "release": "2.12",
+  "action": "group_show",
+  "case": "after-delete-by-id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/group_show",
+    "body": {
+      "id": "179571ed-93bf-4cb3-bc57-07565fe3fd11"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=group_show",
+      "success": true,
+      "result": {
+        "approval_status": "approved",
+        "created": "2026-12-24T17:41:18.713410",
+        "description": "",
+        "display_name": "recorded-group-deleted-by-id",
+        "id": "179571ed-93bf-4cb3-bc57-07565fe3fd11",
+        "image_display_url": "",
+        "image_url": "",
+        "is_organization": false,
+        "name": "recorded-group-deleted-by-id",
+        "num_followers": 0,
+        "package_count": 1,
+        "state": "deleted",
+        "title": "",
+        "type": "group",
+        "extras": [],
+        "groups": [],
+        "users": []
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "release": "2.12",
+  "action": null,
+  "case": "bad-json",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/package_show",
+    "content_type": "application/json",
+    "text": "{\"id\": "
+  },
+  "response": {
+    "status": 400,
+    "content_type": "application/json;charset=utf-8",
+    "body": "Bad request: JSON Error: Error decoding JSON data. Error: <BadRequest '400: Bad Request'> JSON data extracted from the request: {}"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "release": "2.11",
+  "action": "config_option_update",
+  "case": "unknown",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/config_option_update",
+    "body": {
+      "no.such.option": "x"
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=config_option_update",
+      "error": {
+        "message": "Configuration option(s) 'no.such.option' can not be updated",
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}

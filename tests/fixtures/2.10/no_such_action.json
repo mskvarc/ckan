@@ -1,0 +1,15 @@
+{
+  "release": "2.10",
+  "action": "no_such_action",
+  "case": null,
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/no_such_action",
+    "body": {}
+  },
+  "response": {
+    "status": 400,
+    "content_type": "application/json;charset=utf-8",
+    "body": "Bad request - Action name not known: no_such_action"
+  }
+}

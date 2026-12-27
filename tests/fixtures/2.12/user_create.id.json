@@ -1,0 +1,41 @@
+{
+  "release": "2.12",
+  "action": "user_create",
+  "case": "id",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/user_create",
+    "body": {
+      "name": "recorded-user-id",
+      "email": "recorded-user-id@example.org",
+      "password": "throwaway-password",
+      "id": "96aa608b-571f-48bc-b157-973e9b79e993"
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15512/api/3/action/help_show?name=user_create",
+      "success": true,
+      "result": {
+        "id": "96aa608b-571f-48bc-b157-973e9b79e993",
+        "name": "recorded-user-id",
+        "fullname": null,
+        "created": "2026-12-24T17:41:23.239606",
+        "about": null,
+        "last_active": null,
+        "activity_streams_email_notifications": false,
+        "sysadmin": false,
+        "state": "active",
+        "image_url": null,
+        "display_name": "recorded-user-id",
+        "email_hash": "ab44c6fce3234089b076385266727143",
+        "number_created_packages": 0,
+        "email": "recorded-user-id@example.org",
+        "apikey": null,
+        "image_display_url": null
+      }
+    }
+  }
+}

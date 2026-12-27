@@ -1,0 +1,38 @@
+{
+  "release": "2.11",
+  "action": "datastore_search",
+  "case": "or",
+  "user": "site-admin",
+  "request": {
+    "path": "/api/3/action/datastore_search",
+    "body": {
+      "resource_id": "3d2aa48d-fdce-4731-83a4-b5aefceac6c9",
+      "filters": {
+        "$or": [
+          {
+            "station": "North"
+          },
+          {
+            "count": {
+              "gt": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "response": {
+    "status": 409,
+    "content_type": "application/json;charset=utf-8",
+    "body": {
+      "help": "http://localhost:15511/api/3/action/help_show?name=datastore_search",
+      "error": {
+        "filters": [
+          "invalid value \"$or\""
+        ],
+        "__type": "Validation Error"
+      },
+      "success": false
+    }
+  }
+}
